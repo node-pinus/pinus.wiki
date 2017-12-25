@@ -1,12 +1,12 @@
 #Treasures
 ##Description
 
-[Treasures](https://github.com/NetEase/treasures) game which extracted from the game [LordOfPinus](https://github.com/NetEase/lordofpinus) and remove a lot of game logic, in order to show the working principle and usage of the [Pinus](https://github.com/NetEase/pinus) framework more clearly.
+[Treasures](https://github.com/node-pinus/treasures) game which extracted from the game [LordOfPinus](https://github.com/node-pinus/lordofpinus) and remove a lot of game logic, in order to show the working principle and usage of the [Pinus](https://github.com/node-pinus/pinus) framework more clearly.
 
 Treasures is very simple, just enter a name, a game character will be randomly generated, and then enter the game scene. Some treasures scattered ground in the game scene , each treasure have score, the player operate the game characters to pick up the treasures, and then will be able to get the scores.
 
 ##설명
-[Pinus](https://github.com/NetEase/pinus) 프레임워크의 보다 명확한 사용법과 동작 원리를 보여주기 위해서 [LordOfPinus](https://github.com/NetEase/lordofpinus) 게임에서 많은 게임 로직을 제거하고 추출한 [Treasures](https://github.com/NetEase/treasures) 게임입니다.
+[Pinus](https://github.com/node-pinus/pinus) 프레임워크의 보다 명확한 사용법과 동작 원리를 보여주기 위해서 [LordOfPinus](https://github.com/node-pinus/lordofpinus) 게임에서 많은 게임 로직을 제거하고 추출한 [Treasures](https://github.com/node-pinus/treasures) 게임입니다.
 
 이름을 입력하고, 램덤으로 게임 캐릭터가 생성되고, 게임 화면이 시작되는 Treasures는 아주 간단합니다. 게임 화면에는 보물들이 흩어져 있고 각 보물에는 점수가 있는데, 플레이어는 게임 캐릭터를 조종해서 보물을 찾고 점수를 획득 할 수 있습니다.
 
@@ -18,7 +18,7 @@ npm install -g pinus
 ```
 Get the source code
 ```bash
-git clone git@github.com:NetEase/treasures.git
+git clone git@github.com:node-pinus/treasures.git
 ```
 Install the dependencies (enter the project directory first)
 ```bash
@@ -34,9 +34,9 @@ pinus start
 ```
 visit [http://localhost:3001](http://localhost:3001) in your modern brower(the latest chrome is best), and enter the game.
 
-You can get more details with Pinus's [quick start guide](https://github.com/NetEase/pinus/wiki/Quick-start-guide)
+You can get more details with Pinus's [quick start guide](https://github.com/node-pinus/pinus/wiki/Quick-start-guide)
 
-And another [tutorial](https://github.com/NetEase/pinus/wiki/Distributed%20Chat) for study.
+And another [tutorial](https://github.com/node-pinus/pinus/wiki/Distributed%20Chat) for study.
 
 ##설치와 실행
 `npm`으로 `pinus`설치
@@ -45,7 +45,7 @@ npm install -g pinus
 ```
 소스 코드 얻기
 ```bash
-git clone git@github.com:NetEase/treasures.git
+git clone git@github.com:node-pinus/treasures.git
 ```
 의존 관련 설치(dependencies) (프로젝트 디렉토리로 이동 후에)
 ```bash
@@ -61,9 +61,9 @@ pinus start
 ```
 모던한 브라우져(최신 크롬이 가장 적합함)로 [http://localhost:3001](http://localhost:3001) 접속하고, 게임을 시작합니다.
 
-Pinus's [quick start guide](https://github.com/NetEase/pinus/wiki/Quick-start-guide) 에서 자세한 사항을 확인 할 수 있습니다.
+Pinus's [quick start guide](https://github.com/node-pinus/pinus/wiki/Quick-start-guide) 에서 자세한 사항을 확인 할 수 있습니다.
 
-그리도 또 다른 [tutorial](https://github.com/NetEase/pinus/wiki/Distributed%20Chat) 스터디 자료가 있습니다.
+그리도 또 다른 [tutorial](https://github.com/node-pinus/pinus/wiki/Distributed%20Chat) 스터디 자료가 있습니다.
 
 ##Architecture
 Treasures  has 2 parts which are `web-Server` and `game-Server`.

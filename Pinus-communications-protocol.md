@@ -175,4 +175,4 @@ As we can see in the above picture:
 * For a compressed route, the route is a uInt16.
 * For a original route, we use an uInt8 to identify it's length(0~255), which followed by route content encoded with utf8.
 
-For more information of route compression, see at [Pinus data compression protocol](https://github.com/NetEase/pinus/wiki/Pinus-data-compression-protocol).
+For more information of route compression, see at [Pinus data compression protocol](https://github.com/node-pinus/pinus/wiki/Pinus-data-compression-protocol).

@@ -1,5 +1,5 @@
 使用得心应手的IDE来开发应用程序，可以使我们的工作事半功倍。而调试则更可以让我们准确的定位BUG，发现问题。<br/>
-本文讲述如何使用 [WebStorm](http://www.jetbrains.com/webstorm/) 这个怪兽级JavaScript IDE来调试 [Chat of Pinus](https://github.com/NetEase/chatofpinus)。<br/>
+本文讲述如何使用 [WebStorm](http://www.jetbrains.com/webstorm/) 这个怪兽级JavaScript IDE来调试 [Chat of Pinus](https://github.com/node-pinus/chatofpinus)。<br/>
 如果你更喜欢 [Eclipse](http://www.eclipse.org/) 等其他IDE，希望本文也可以有一些帮助。
 
 ## 前言
@@ -46,7 +46,7 @@
 
 ## 准备调试
 ### 一、分别启动Web、Chat服务器
-如果你有做过运行Chat和Web服务器的配置，现在就可以从运行、调试按钮前面的配置下拉菜单中，分别选择`Chat`以及`Web`后，点击[►]运行按钮。运行后，可以从IDE下方的控制台输出中查看日志输出，可以检查一下这两个服务器的启动是否成功。如果出现红字，多半表示启动失败。你可以根据提示的报错信息Google或者 [提交Issue](https://github.com/NetEase/pinus-cn/issues/new) ，以查找解决方案。
+如果你有做过运行Chat和Web服务器的配置，现在就可以从运行、调试按钮前面的配置下拉菜单中，分别选择`Chat`以及`Web`后，点击[►]运行按钮。运行后，可以从IDE下方的控制台输出中查看日志输出，可以检查一下这两个服务器的启动是否成功。如果出现红字，多半表示启动失败。你可以根据提示的报错信息Google或者 [提交Issue](https://github.com/node-pinus/pinus-cn/issues/new) ，以查找解决方案。
 
 ![运行、调试配置选择](https://f.cloud.github.com/assets/1926860/306179/2d03b5e6-9672-11e2-929e-df99fc90104c.png)
 
@@ -56,7 +56,7 @@
 ![调试器已连接](https://f.cloud.github.com/assets/1926860/306250/2c299dd6-9675-11e2-9861-b5096dcee5d2.png)
 
 ### 三、设置断点
-由于我们想调试`gate`服务器中，与connector分配相关的代码，所以在IDE中，打开`app/servers/gate/handler/gateHandler.js`。定位到 [第30行](https://github.com/NetEase/chatofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L30) ，在此处下一个断点。
+由于我们想调试`gate`服务器中，与connector分配相关的代码，所以在IDE中，打开`app/servers/gate/handler/gateHandler.js`。定位到 [第30行](https://github.com/node-pinus/chatofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L30) ，在此处下一个断点。
 
 ![gateHandler.js 中的断点](https://f.cloud.github.com/assets/1926860/306168/b6d2c916-9671-11e2-93fe-99634c124810.png)
 
@@ -84,7 +84,7 @@ Web服务器启动成功后我们可以看到它提示说可以访问`http://127
 
 而`3014`端口刚好是`gate`服务器，问题就出在这里，还是继续调试一下吧。
 
-在经过一番断点切换后，可以发现`gateHandler.queryEntry`最后跑到了 [第39行](https://github.com/NetEase/chatofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L39) 的 `next`函数上。
+在经过一番断点切换后，可以发现`gateHandler.queryEntry`最后跑到了 [第39行](https://github.com/node-pinus/chatofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L39) 的 `next`函数上。
 
     var res = dispatcher.dispatch(uid, connectors);
     next(null, {
@@ -95,7 +95,7 @@ Web服务器启动成功后我们可以看到它提示说可以访问`http://127
 
 可以看到，返回内容的 `host` 使用了`res.host`，`res`又来自`connectors`，`connectors`来自配置文件。
 
-而`game-server/config/servers.json`下`connector`服务器的 [配置条目](https://github.com/NetEase/chatofpinus/blob/master/game-server/config/servers.json#L4L6) ，可以清楚的看见`"host":"127.0.0.1"`。
+而`game-server/config/servers.json`下`connector`服务器的 [配置条目](https://github.com/node-pinus/chatofpinus/blob/master/game-server/config/servers.json#L4L6) ，可以清楚的看见`"host":"127.0.0.1"`。
 
 ### 解决问题
 源头找到了，立刻将这里的`127.0.0.1`全部替换成我本机`192.168.1.61`。并且重启`Chat`服务器。

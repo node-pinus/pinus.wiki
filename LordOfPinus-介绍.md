@@ -1,5 +1,5 @@
 #LordOfPinus介绍
-[LordOfPinus](https://github.com/NetEase/lordofpinus)是一个基于Pinus框架开发的分布式MMORPG游戏[Demo](http://pinus.netease.com/lordofpinus/).
+[LordOfPinus](https://github.com/node-pinus/lordofpinus)是一个基于Pinus框架开发的分布式MMORPG游戏[Demo](http://pinus.netease.com/lordofpinus/).
 
 ##LordOfPinus的主要内容
 涵盖了主流MMORPG的核心内容: 多个不同游戏场景, 两种职业, 多种类型的任务, 丰富多彩的道具和武器, 组队, 副本, 以及与各种怪物和Boss的战斗. 玩家可以在多个虚拟场景中穿梭, 完成各种任务, 提升等级, 并和其他玩家互动.
@@ -22,7 +22,7 @@ LordOfPinus采用了基于分区的场景管理, 一张地图表示一个游戏�
 
 ##LordOfPinus分析
 * [LordOfPinus服务器介绍](LordOfPinus-服务器介绍)
-* [LordOfPinus中的数据压缩](https://github.com/NetEase/pinus/wiki/Pinus-%E6%95%B0%E6%8D%AE%E5%8E%8B%E7%BC%A9%E5%8D%8F%E8%AE%AE)
+* [LordOfPinus中的数据压缩](https://github.com/node-pinus/pinus/wiki/Pinus-%E6%95%B0%E6%8D%AE%E5%8E%8B%E7%BC%A9%E5%8D%8F%E8%AE%AE)
 * [LordOfPinus代码组织](LordOfPinus-代码组织)
 * [LordOfPinus启动流程](LordOfPinus-启动流程)
 

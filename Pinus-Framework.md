@@ -219,4 +219,4 @@ app.load([name], comp, [opts])
 * opts 是一个可选的附加参数，将被传递给comp工厂方法。
 
 # 总结
-以上内容详细阐述了pinus框架服务器类型划分、请求/响应流程、Channel广播机制和RPC框架以及服务器的扩展等核心部分的设计细想和方案。它们很好的解决了服务器的抽象与扩展、请求响应和服务器间通讯等问题，保证了框架的可扩展、灵活易用性及高性能等特性。在此基础上，游戏开发者就可以避免枯燥乏味的底层逻辑和重复劳动，专注于游戏业务逻辑的开发，按照pinus框架提供的[api文档](http://pinus.netease.com/api.html)，结合[pinus快速使用指南](https://github.com/NetEase/pinus/wiki/pinus快速使用指南)，[架构概览](https://github.com/NetEase/pinus/wiki/pinus%E6%9E%B6%E6%9E%84%E6%A6%82%E8%A7%88)等文档，便可以轻松的进行游戏开发工作。
+以上内容详细阐述了pinus框架服务器类型划分、请求/响应流程、Channel广播机制和RPC框架以及服务器的扩展等核心部分的设计细想和方案。它们很好的解决了服务器的抽象与扩展、请求响应和服务器间通讯等问题，保证了框架的可扩展、灵活易用性及高性能等特性。在此基础上，游戏开发者就可以避免枯燥乏味的底层逻辑和重复劳动，专注于游戏业务逻辑的开发，按照pinus框架提供的[api文档](http://pinus.netease.com/api.html)，结合[pinus快速使用指南](https://github.com/node-pinus/pinus/wiki/pinus快速使用指南)，[架构概览](https://github.com/node-pinus/pinus/wiki/pinus%E6%9E%B6%E6%9E%84%E6%A6%82%E8%A7%88)等文档，便可以轻松的进行游戏开发工作。

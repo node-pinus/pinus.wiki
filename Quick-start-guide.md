@@ -4,7 +4,7 @@ Pinus comes with a command line utility which provides a range of commands to si
 
 ## Installing Pinus
 
-The following process is somewhat misleading, refer to this page instead. [Installation](https://github.com/NetEase/pinus/wiki/Installation)
+The following process is somewhat misleading, refer to this page instead. [Installation](https://github.com/node-pinus/pinus/wiki/Installation)
 
 > This guide assumes you have already installed `node` & `npm`.
 
@@ -121,7 +121,7 @@ sysstat tool is required for AdminConsole on linux, so you should install syssta
 
 ### Install adminConsole
 
->git clone https://github.com/NetEase/pinus-admin-web.git
+>git clone https://github.com/node-pinus/pinus-admin-web.git
 
 >cd pinus-admin-web
 

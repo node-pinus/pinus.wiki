@@ -8,7 +8,7 @@ Source Code Structure
 
 The source code of the distributed chat application is on github, using the following commands to clone:
 
-    $ git clone https://github.com/NetEase/chatofpinus-websocket.git
+    $ git clone https://github.com/node-pinus/chatofpinus-websocket.git
     $ cd chatofpinus-websocket/
     $ git checkout tutorial-starter
 
@@ -199,11 +199,11 @@ All the configuration information is in game-server/config directory. Here, we o
 
 For iOS development, you need to use the chatofpinus without the websocket:
 
-    $ git clone https://github.com/NetEase/chatofpinus.git
+    $ git clone https://github.com/node-pinus/chatofpinus.git
 
 and this client will work with this server. It won't work with the chatofpinus-websocket server.
 
-    $ git clone https://github.com/NetEase/chatofpinus.git
+    $ git clone https://github.com/node-pinus/chatofpinus.git
 
 
 Summary

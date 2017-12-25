@@ -13,11 +13,11 @@ Pinus provides a command-line tool to help developers develop more conviently an
 
 ### Plugin 
 
-Pinus provides a plugin-based extension mechanism, a plugin can contain some related components and a set of event handlers for internal events of pinus, more detail is presented at [plugin reference documentation] (https://github.com/NetEase/pinus/wiki/plugin).
+Pinus provides a plugin-based extension mechanism, a plugin can contain some related components and a set of event handlers for internal events of pinus, more detail is presented at [plugin reference documentation] (https://github.com/node-pinus/pinus/wiki/plugin).
 
 ### IDE 
 
-While developing, a handy IDE may be required. For pinus, [here] (https://github.com/NetEase/pinus/wiki/Debugging-Pinus-ServerApps-With-WebStorm-IDE) introduces a powerful IDE for javascript.
+While developing, a handy IDE may be required. For pinus, [here] (https://github.com/node-pinus/pinus/wiki/Debugging-Pinus-ServerApps-With-WebStorm-IDE) introduces a powerful IDE for javascript.
 
 ### Server Configuration
 

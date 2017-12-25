@@ -131,7 +131,7 @@ In general, most administration command execution by client is similar to be sho
 
 In Module console, since there is no request/notify sended from monitor to master, so console's `masterHandler` callback is omitted, so is the  `start` callback.
 
-Note: For the command-line tool, command `add` is obsolete now. When you need to add server, it is recommended to use [pinus-cli](NetEase/pinus-cli), which is a powerful interactive command-line tool, pinus-cli use more Modules that implemented in [pinus-admin](), including watchServer, Script and so on. In pinus application, using `app.enable ('systemMonitor')` makes application register these Modules implemented in pinus-admin. Otherwise, only console and watchdog will be registered by default. There is also a web-based monitoring tool [pinus-admin-web], which provides server administration through web pages, of course it plays as a client role too. 
+Note: For the command-line tool, command `add` is obsolete now. When you need to add server, it is recommended to use [pinus-cli](node-pinus/pinus-cli), which is a powerful interactive command-line tool, pinus-cli use more Modules that implemented in [pinus-admin](), including watchServer, Script and so on. In pinus application, using `app.enable ('systemMonitor')` makes application register these Modules implemented in pinus-admin. Otherwise, only console and watchdog will be registered by default. There is also a web-based monitoring tool [pinus-admin-web], which provides server administration through web pages, of course it plays as a client role too. 
 
 Access Control
 ==============

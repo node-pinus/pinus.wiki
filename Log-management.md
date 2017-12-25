@@ -1,7 +1,7 @@
 Log Management
 ====================
 
-Log in pinus is maintained by [pinus-logger] (https://github.com/NetEase/pinus-logger), which is a simple wrapper of [log4js] (https://github.com/nomiddlename/log4js-node) and provides some very useful additional features.
+Log in pinus is maintained by [pinus-logger] (https://github.com/node-pinus/pinus-logger), which is a simple wrapper of [log4js] (https://github.com/nomiddlename/log4js-node) and provides some very useful additional features.
 
 Logs can be divided into categories to maintain, and categories can be configured in log4js.json file, Here is an example as follows: 
 
@@ -106,7 +106,7 @@ There are several categories configured in the configuration file, each category
 * pinus: logger for pinus framework;
 * admin-log: logger for server management framework;
 * crash-log: logger for server exception; 
-* rpc-debug: logger for RPC invocation, it is required to enable [rpc-debug feature] (https://github.com/NetEase/pinus/wiki/Pinus%27s-new-features-in-version-0.6) first;
+* rpc-debug: logger for RPC invocation, it is required to enable [rpc-debug feature] (https://github.com/node-pinus/pinus/wiki/Pinus%27s-new-features-in-version-0.6) first;
 * forward-log: logger for frontend servers forwarding requests from clients to backend servers; 
 * rpc-log: logger for RPC filter; 
 * con-log: logger for handler filter. 

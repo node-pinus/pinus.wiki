@@ -271,4 +271,4 @@ We break the whole game server into small services to clean up the architecture 
 
 Enjoy the game develop and Pinus!
 
-More information please refer to [API DOC](http://pinus.netease.com/api.html), [quick start](https://github.com/NetEase/pinus/wiki/Quick-start-guide) and [architecture overview](https://github.com/NetEase/pinus/wiki/Architecture-overview-of-pinus)
+More information please refer to [API DOC](http://pinus.netease.com/api.html), [quick start](https://github.com/node-pinus/pinus/wiki/Quick-start-guide) and [architecture overview](https://github.com/node-pinus/pinus/wiki/Architecture-overview-of-pinus)

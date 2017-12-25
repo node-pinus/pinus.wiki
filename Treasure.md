@@ -1,7 +1,7 @@
 #Tutorial 2 -- Treasures
 ##Description
 
-[Treasures](https://github.com/NetEase/treasures) game which extracted from the game [LordOfPinus](https://github.com/NetEase/lordofpinus) and remove a lot of game logic, in order to show the working principle and usage of the [Pinus](https://github.com/NetEase/pinus) framework more clearly.
+[Treasures](https://github.com/node-pinus/treasures) game which extracted from the game [LordOfPinus](https://github.com/node-pinus/lordofpinus) and remove a lot of game logic, in order to show the working principle and usage of the [Pinus](https://github.com/node-pinus/pinus) framework more clearly.
 
 Treasures is very simple, just enter a name, a game character will be randomly generated, and then enter the game scene. Some treasures scattered ground in the game scene , each treasure have score, the player operate the game characters to pick up the treasures, and then will be able to get the scores.
 
@@ -13,7 +13,7 @@ npm install -g pinus
 ```
 Get the source code
 ```bash
-git clone git://github.com/NetEase/treasures.git
+git clone git://github.com/node-pinus/treasures.git
 ```
 Install the dependencies (enter the project directory first)
 ```bash
@@ -29,9 +29,9 @@ pinus start
 ```
 visit [http://localhost:3001](http://localhost:3001) in your modern browser(the latest chrome is best), and enter the game.
 
-You can get more details with Pinus's [quick start guide](https://github.com/NetEase/pinus/wiki/Quick-start-guide)
+You can get more details with Pinus's [quick start guide](https://github.com/node-pinus/pinus/wiki/Quick-start-guide)
 
-And another [tutorial](https://github.com/NetEase/pinus/wiki/Distributed%20Chat) for study.
+And another [tutorial](https://github.com/node-pinus/pinus/wiki/Distributed%20Chat) for study.
 
 ##Architecture
 Treasures  has 2 parts which are `web-Server` and `game-Server`.

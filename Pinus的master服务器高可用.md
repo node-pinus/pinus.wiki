@@ -26,7 +26,7 @@ $ zkServer.sh start
 }
 ```
 
-注: 如果是在[分布式部署的环境](https://github.com/NetEase/pinus/wiki/Pinus%E7%9A%84%E5%88%86%E5%B8%83%E5%BC%8F%E9%83%A8%E7%BD%B2%E6%96%B9%E6%B3%95)下使用`master高可用`, 则上面的`host`应填写相应机器的IP地址, 如: `pinus16.server.163.org`, 注意: 这时不要填写`127.0.0.1`或者`localhost`.
+注: 如果是在[分布式部署的环境](https://github.com/node-pinus/pinus/wiki/Pinus%E7%9A%84%E5%88%86%E5%B8%83%E5%BC%8F%E9%83%A8%E7%BD%B2%E6%96%B9%E6%B3%95)下使用`master高可用`, 则上面的`host`应填写相应机器的IP地址, 如: `pinus16.server.163.org`, 注意: 这时不要填写`127.0.0.1`或者`localhost`.
 
 * 在文件`lordofpinus/game-server/app.js`中添加`master高可用`相关代码:
 
@@ -44,7 +44,7 @@ var masterhaPlugin = require('pinus-masterha-plugin');
 ...
 ```
 
-注: 如果是在[分布式部署的环境](https://github.com/NetEase/pinus/wiki/Pinus%E7%9A%84%E5%88%86%E5%B8%83%E5%BC%8F%E9%83%A8%E7%BD%B2%E6%96%B9%E6%B3%95)下使用`master高可用`, 则上面的`server`应填写`zookeeper服务`所在机器的IP地址和端口, 如: `pinus17.server.163.org:2181`, 注意: 这时不要填写`127.0.0.1:2181`或者`localhost:2181`.
+注: 如果是在[分布式部署的环境](https://github.com/node-pinus/pinus/wiki/Pinus%E7%9A%84%E5%88%86%E5%B8%83%E5%BC%8F%E9%83%A8%E7%BD%B2%E6%96%B9%E6%B3%95)下使用`master高可用`, 则上面的`server`应填写`zookeeper服务`所在机器的IP地址和端口, 如: `pinus17.server.163.org:2181`, 注意: 这时不要填写`127.0.0.1:2181`或者`localhost:2181`.
 
 至此, 相关配置就完成了.
 
@@ -73,5 +73,5 @@ pinus masterha /config/masterha.json
 
 #### 5. 说明
 
-* 具体代码可以参考[lordofpinus](https://github.com/NetEase/lordofpinus)的`master`分支.
+* 具体代码可以参考[lordofpinus](https://github.com/node-pinus/lordofpinus)的`master`分支.
 * 该功能需要 [pinus](https://npmjs.org/package/pinus)@`0.7.2`及以上版本, [pinus-masterha-plugin](https://npmjs.org/package/pinus-masterha-plugin)@`0.0.4`及以上版本支持.

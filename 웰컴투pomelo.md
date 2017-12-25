@@ -5,9 +5,9 @@ Pinus는 사용하기 쉽고, 빠르고, 확장성 있는 Node.js를 위한 게�
 게다가, Pinus는 여러 클라이언트 SDK들을 지원하며, 게임 서버 breeze로 커뮤니케이션을 만들어 다양한 플랫폼들을 설정할 수 있게 했습니다:
 
 - 자바스크립트: 코어 pinus init이 설정되면 자동적으로 생성됩니다.
-- [.Net](https://github.com/NetEase/pinus-unityclient-socket)
-- [Android](https://github.com/NetEase/pinus-androidclient)
-- [iOS](https://github.com/NetEase/pinus-ioschat)
+- [.Net](https://github.com/node-pinus/pinus-unityclient-socket)
+- [Android](https://github.com/node-pinus/pinus-androidclient)
+- [iOS](https://github.com/node-pinus/pinus-ioschat)
 
 이것들이 개발되는 동안, 그것들은 예제 코드로 사용될 수 있습니다. 우리는 또한 기여자를 찾고 있습니다.
 
@@ -28,9 +28,9 @@ Pinus는 JavaScript, C, C#, Android, iOS, 그리고 Unity3D와 같은 주요 플
 
 * #### 데모
 Pinus는 개발자들을 돕기 위해 몇가지 데모를 제공합니다:
-- [Chat of Pinus](https://github.com/NetEase/chatofpinus): 모든 주요 플랫폼에서 실행되는 채팅 메도를 제공합니다. 채널, 멀티 접속 서버 등이 포함되어있습니다.
-- [Treasures](https://github.com/NetEase/treasures): HTML5기반의 간단한 게임 데모 입니다.
-- [Lord of Pinus] (http://pinus.netease.com/lordofpinus/ "Lordofpinus"): 풀 HTML5 기반의 MMO 게임 데모입니다  ([source code] (https://github.com/NetEase/lordofpinus "Lordofpinus source")) .
+- [Chat of Pinus](https://github.com/node-pinus/chatofpinus): 모든 주요 플랫폼에서 실행되는 채팅 메도를 제공합니다. 채널, 멀티 접속 서버 등이 포함되어있습니다.
+- [Treasures](https://github.com/node-pinus/treasures): HTML5기반의 간단한 게임 데모 입니다.
+- [Lord of Pinus] (http://pinus.netease.com/lordofpinus/ "Lordofpinus"): 풀 HTML5 기반의 MMO 게임 데모입니다  ([source code] (https://github.com/node-pinus/lordofpinus "Lordofpinus source")) .
 
 왜 Pinus 인가?
 ===========
@@ -50,7 +50,7 @@ Node.js의 마이크로 모듈을 지향한다, Pinus는 자기의 작은 코어
 모든 주요 기능은 여기에 위키에 문서화 되었다. 우리는 어떤 제안이나 질문도 환영하며, 그래서 우리는 프레임워크의 사용환경을 향상시킬수 있습니다.
 
 * #### 완벽한 MMO 데모
-Pinus는 완벽한 오픈 소스 MMO 게임 데모 [Lord of Pinus] (http://pinus.netease.com/lordofpinus/ "Lord of pinus online") ([Source Code](https://github.com/NetEase/lordofpinus "Lordofpinus source " )) 를 포함하고 있습니다. 이것은 10만 라인 이상의 자바스크립트로 만들어졌습니다.
+Pinus는 완벽한 오픈 소스 MMO 게임 데모 [Lord of Pinus] (http://pinus.netease.com/lordofpinus/ "Lord of pinus online") ([Source Code](https://github.com/node-pinus/lordofpinus "Lordofpinus source " )) 를 포함하고 있습니다. 이것은 10만 라인 이상의 자바스크립트로 만들어졌습니다.
 
 Pinus의 목적
 ==============

@@ -1,5 +1,5 @@
 ##pinus-cli 交互式命令行
-pinus-cli 提供了一个交互式命令行，开发者可以使用这个工具对使用[pinus](https://github.com/NetEase/pinus)框架开发的应用和服务进行运维  
+pinus-cli 提供了一个交互式命令行，开发者可以使用这个工具对使用[pinus](https://github.com/node-pinus/pinus)框架开发的应用和服务进行运维  
 
 ### 安装
 ```
@@ -18,7 +18,7 @@ pinus-cli -h 127.0.0.1 -P 3005 -u monitor -p monitor
 ```
 
 登录用户的用户名密码权限等级是在config/adminUser.json里面进行配置的  
-具体可以参考[admin user](https://github.com/NetEase/pinus-admin#user-level-control)  
+具体可以参考[admin user](https://github.com/node-pinus/pinus-admin#user-level-control)  
 
 对于kill, stop, add ,enable, disable 等命令是受权限限制的，非admin用户将无权进行操作  
 
@@ -45,7 +45,7 @@ example: kill
 #### exec
 
 具体操作请看 : 
-https://github.com/NetEase/pinus/wiki/pinus-cli-exec%E5%91%BD%E4%BB%A4%E4%BD%BF%E7%94%A8
+https://github.com/node-pinus/pinus/wiki/pinus-cli-exec%E5%91%BD%E4%BB%A4%E4%BD%BF%E7%94%A8
 
 执行脚本文件  
 在这之前, 需要设置app ****master****服务器配置: 

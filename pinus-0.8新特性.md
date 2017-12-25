@@ -1,6 +1,6 @@
 ## pinus-cocos2d-jsb
 对 cocos2d-x javaScript binding 环境有了支持，开发者可以很方便的使用 javaScript 来完成前后端的开发，并发布到   ios,android,web平台上    
-详细请看 [pinus-cocos2d-jsb](https://github.com/NetEase/pinus-cocos2d-jsb)
+详细请看 [pinus-cocos2d-jsb](https://github.com/node-pinus/pinus-cocos2d-jsb)
 ## pinus命令行重构
 
 ### 执行pinus命令时，去除了对特定目录的依赖。
@@ -295,7 +295,7 @@ app.configure('production|development', function() {
 同时在采用pinus-cli进行动态增加服务器的时候，同样可以使用add host=127.0.0.1 port=9000++ serverType=chat clusterCount=3 这样的形式同时增加多台服务器。
 
 ##pinus-logger支持动态日志级别
-在[pinus-logger](https://github.com/NetEase/pinus-logger)0.1.2中，增加了动态改变日志级别的功能，开发者可以在原有的config/log4js.json中配置reloadSecs参数，该参数表示定期检查配置文件是否有更新，如果有更新则重新装载并根据配置文件，更改日志级别。log4js.json配置如下：
+在[pinus-logger](https://github.com/node-pinus/pinus-logger)0.1.2中，增加了动态改变日志级别的功能，开发者可以在原有的config/log4js.json中配置reloadSecs参数，该参数表示定期检查配置文件是否有更新，如果有更新则重新装载并根据配置文件，更改日志级别。log4js.json配置如下：
 
 ```
 
@@ -363,7 +363,7 @@ app.configure('production|development', function() {
 }
 ```
 
-* 具体请参考[lordofpinus](https://github.com/NetEase/lordofpinus/tree/dev)
+* 具体请参考[lordofpinus](https://github.com/node-pinus/lordofpinus/tree/dev)
 
 ### pinus-admin的IP白名单
 
@@ -404,7 +404,7 @@ app.configure('production|development', function() {
 }
 ```
 
-* 具体请参考[lordofpinus](https://github.com/NetEase/lordofpinus/tree/dev)
+* 具体请参考[lordofpinus](https://github.com/node-pinus/lordofpinus/tree/dev)
 
 
 ## csv配置文件自动热加载插件pinus-data-plugin
@@ -457,4 +457,4 @@ var teamConf = app.get('dataService').get('team');
 
 上面代码中的`dir`即为需要监控的配置文件夹; `idx`为`所有`csv配置文件的主键列名(如:`team.csv`所示的`id`); `interval`为`fs.watchFile`函数测试其所监控文件改变的时间间隔, 单位为毫秒. 
 
-* 具体请参考[pinus-data-plugin](https://github.com/NetEase/pinus-data-plugin)和[pinus-data-plugin-demo](https://github.com/NetEase/pinus-data-plugin-demo)
+* 具体请参考[pinus-data-plugin](https://github.com/node-pinus/pinus-data-plugin)和[pinus-data-plugin-demo](https://github.com/node-pinus/pinus-data-plugin-demo)

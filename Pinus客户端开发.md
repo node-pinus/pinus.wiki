@@ -16,7 +16,7 @@ Web端JavaScript开发库
     $ component install
     $ component build
 
-component会自动寻找依赖，完成客户端js的打包。用户只需要引用编译后的build.js即可，然后就可以使用pinus的调用了。关于component的使用，请参考component的wiki。我们的例子[chatofpinus-websocket](https://github.com/NetEase/chatofpinus-websocket/tree/master/web-server/public/js/lib)，这里就是使用了component来管理前端js的，可以作为用户使用的一个参考。
+component会自动寻找依赖，完成客户端js的打包。用户只需要引用编译后的build.js即可，然后就可以使用pinus的调用了。关于component的使用，请参考component的wiki。我们的例子[chatofpinus-websocket](https://github.com/node-pinus/chatofpinus-websocket/tree/master/web-server/public/js/lib)，这里就是使用了component来管理前端js的，可以作为用户使用的一个参考。
 
 <a name="clientAPI"/>
 #### web端API简介
@@ -46,7 +46,7 @@ component会自动寻找依赖，完成客户端js的打包。用户只需要引
 libpinus
 ===============
 
-libpinus 是 [pinus](https://github.com/NetEase/pinus) 的 c 客户端，支持pinus 0.3版本以后的协议  
+libpinus 是 [pinus](https://github.com/node-pinus/pinus) 的 c 客户端，支持pinus 0.3版本以后的协议  
 
 ### 依赖
 * [libuv](https://github.com/joyent/libuv) 跨平台开发库，主要使用了网络I/O和线程  

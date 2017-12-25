@@ -231,7 +231,7 @@ Although we use long connection, but the request/response api looks like web. He
 ![request example](http://pinus.netease.com/resource/documentImage/request.png)
 
 The api looks like ajax request, although it's actually a long connection cross server request. Based on convention over configuration rules, there is no config.
-Pinus also have filter, broadcast and other mechanisms, you make see the details in [pinus framework reference](https://github.com/NetEase/pinus/wiki/Pinus-Framework)
+Pinus also have filter, broadcast and other mechanisms, you make see the details in [pinus framework reference](https://github.com/node-pinus/pinus/wiki/Pinus-Framework)
 
 api는 ajax 요청처럼 보이는데, 실제로는 롱 커넥션 크로스 서버 요청입니다. 환경 설정보다는 관례를 따르고 있습니다.
 포멜로는 필터, 브로드캐스트, 그리고 다른 메커니즘을 가지고 있으며, 포멜로 프레임워크 레퍼런스에서 세부사항을 볼 수 있습니다.
@@ -265,7 +265,7 @@ Notice the session parameter, it's crucial for router. The framework will help y
 세션 파라메터를 공지하는 것은 라우터에게 중요합니다. 프레임워크는 특정 서버로 메시지를 보내는데 도움이 될 것입니다.
 
 ### The pluggable component architecture
-Component is pluggable module in pinus, developers can implement their own component, and just load it. The [framework reference of pinus](https://github.com/NetEase/pinus/wiki/Framework-reference-of-pinus) will discuss it detail. Following are the life cycle of components:
+Component is pluggable module in pinus, developers can implement their own component, and just load it. The [framework reference of pinus](https://github.com/node-pinus/pinus/wiki/Framework-reference-of-pinus) will discuss it detail. Following are the life cycle of components:
 
 ### 플러그 컴포넌트 아키텍처
 포멜로에서 플러그처럼 사용 가능한 모듈은 컴포넌트 이며, 개발자는 자신의 컴포넌트를 가질 수 있고 로드 할 수도 있습니다. 포멜로 프레임워크 레퍼런스는 세부사항을 다룹니다. 컴포넌트의 라이프 사이클은 다음과 같습니다.
@@ -283,7 +283,7 @@ app.load([name], comp, [opts])
 ```
 
 ## conclusion
-The above framework mechanisms construct the base of pinus framework.  Above these, we can construct libraries and tools, or framework in another abstract level. The following [tutorial](https://github.com/NetEase/pinus/wiki/Tutorial) will help us use it in real cases. 
+The above framework mechanisms construct the base of pinus framework.  Above these, we can construct libraries and tools, or framework in another abstract level. The following [tutorial](https://github.com/node-pinus/pinus/wiki/Tutorial) will help us use it in real cases. 
 
 ## 결론
 위의 프레임워크 메커니즘은 포멜로 프레임워크를 기반으로 구성합니다. 우리는 위와 같이 라이브러리와 툴로 또는 다른 추상 레벨의 프로임워크를 구성할 수 있습니다. 이어지는 학습은 실제 사례에서 사용하는 것을 돕습니다.

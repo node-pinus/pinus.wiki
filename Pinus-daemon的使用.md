@@ -41,7 +41,7 @@ start all
 * pinus 集群启动起来了  
 
 #### daemon rpc 日志收集  
-pinus-daemon 提供了 pinus rpc 日志收集同步到 mongodb，然后可以通过 [pinus-admin-web](https://github.com/NetEase/pinus-admin-web) 来进行分析查看  
+pinus-daemon 提供了 pinus rpc 日志收集同步到 mongodb，然后可以通过 [pinus-admin-web](https://github.com/node-pinus/pinus-admin-web) 来进行分析查看  
 * 添加 mongo.json 文件到 config 文件夹下面  
 mongo.json 例子  
 ```json

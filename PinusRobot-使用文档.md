@@ -87,7 +87,7 @@ if (mode === 'master') {
 }
 // ...
 ``` 
-具体代码可参考[工程](https://github.com/NetEase/pinus-robot-demo). <br/>
+具体代码可参考[工程](https://github.com/node-pinus/pinus-robot-demo). <br/>
 
 ###运行测试
 运行如下命令, 启动"master"服务: <br/>
@@ -106,4 +106,4 @@ WEB界面会显示连接到"master"的"client"数量, 可以在"Per Agent Users"
 ![](https://raw.github.com/palmtoy/ImageBucket/master/Pinus/Robot/4.jpg) 
 
 ###其他
-源代码请参考[工程](https://github.com/NetEase/pinus-robot) 
+源代码请参考[工程](https://github.com/node-pinus/pinus-robot) 

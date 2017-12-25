@@ -25,7 +25,7 @@ pinus是基于Node.js的，目前pinus已经完全支持Windows、Linux、Mac等
 
 可以通过如下命令下载源代码的方式安装
 
-    $ git clone https://github.com/NetEase/pinus.git
+    $ git clone https://github.com/node-pinus/pinus.git
     $ cd pinus
     $ npm install -g
 

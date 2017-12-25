@@ -33,7 +33,7 @@ Pinus includes the following parts:
 #### Powerful
 
 * Many libraries and tools
-* Good reference materials: full docs, and [an open-source MMO RPG demo](https://github.com/NetEase/pinus/wiki/Introduction-to--Lord-of-Pinus)
+* Good reference materials: full docs, and [an open-source MMO RPG demo](https://github.com/node-pinus/pinus/wiki/Introduction-to--Lord-of-Pinus)
 
 ### Why should you use Pinus?
 Fast, scalable, realtime game server development is not an easy job. A good container or framework can reduce the complexity.
@@ -47,10 +47,10 @@ The following are the advantages:
 
 ### How to develop with Pinus?
 With the following references, we can quickly familiar the Pinus development process:
-* [The architecture overview of pinus](https://github.com/NetEase/pinus/wiki/Architecture-overview-of-pinus)
-* [Quick start guide](https://github.com/NetEase/pinus/wiki/Quick-start-guide)
-* [Tutorial](https://github.com/NetEase/pinus/wiki/Tutorial)
-* [FAQ](https://github.com/NetEase/pinus/wiki/FAQ)
+* [The architecture overview of pinus](https://github.com/node-pinus/pinus/wiki/Architecture-overview-of-pinus)
+* [Quick start guide](https://github.com/node-pinus/pinus/wiki/Quick-start-guide)
+* [Tutorial](https://github.com/node-pinus/pinus/wiki/Tutorial)
+* [FAQ](https://github.com/node-pinus/pinus/wiki/FAQ)
 
 You can also learn from our MMO demo:
-* [An introduction to demo --- Lord of Pinus](https://github.com/NetEase/pinus/wiki/Introduction-to--Lord-of-Pinus)
+* [An introduction to demo --- Lord of Pinus](https://github.com/node-pinus/pinus/wiki/Introduction-to--Lord-of-Pinus)

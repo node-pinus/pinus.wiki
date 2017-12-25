@@ -235,7 +235,7 @@ app.configure('production|development', 'connector', function() {
 
 ```
 
-github地址： [pinus-zookeeper-plugin](https://github.com/NetEase/pinus-zookeeper-plugin)
+github地址： [pinus-zookeeper-plugin](https://github.com/node-pinus/pinus-zookeeper-plugin)
 
 
 ## libpinus 提供自动重连及SSL/TLS支持
@@ -372,7 +372,7 @@ app.configure('production|development', 'master', function() {
 
 现在监控指标包括cpu和memory两项，在每一个监控指标内可以有监控的服务器类型，例如chat：5，这样就表示chat类型的服务器的阈值为5%，当chat类型的服务器cpu的平均值超过5%后，系统将自动扩展服务器，服务器一次扩展的数量由increasement参数决定，例如increasement参数为1，则表示每次超过阈值后扩展1个服务器，扩展服务器的列表由用户指定，backup参数就是扩展的服务器列表；另外interval参数表示系统检测时间，单位是秒，例如interval: 15 * 1000表示系统每15秒检测一次相应的指标，如果超过该指标则进行相应的扩展。
 
-github地址： [pinus-scale-plugin](https://github.com/NetEase/pinus-scale-plugin)
+github地址： [pinus-scale-plugin](https://github.com/node-pinus/pinus-scale-plugin)
 
 
 ## 支持按环境目录配置

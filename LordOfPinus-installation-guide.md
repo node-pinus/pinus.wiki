@@ -7,7 +7,7 @@
  
 ## Download the source code 
  
-`git clone https://github.com/NetEase/lordofpinus.git`
+`git clone https://github.com/node-pinus/lordofpinus.git`
  
 ## Dependencies installation
  
@@ -64,7 +64,7 @@ Change the "development" environment database configuration to the actual config
 Start the game-server and web-server separately.
 Game-server's startup method:
  
-* `pinus start` (pinus installation [pinus quick start guide](https://github.com/NetEase/pinus/wiki/Quick-start-guide)) Note: If pinus processes don't exit completely, you can use `pinus kill - force` to end all node processes.
+* `pinus start` (pinus installation [pinus quick start guide](https://github.com/node-pinus/pinus/wiki/Quick-start-guide)) Note: If pinus processes don't exit completely, you can use `pinus kill - force` to end all node processes.
  
 Web-server's startup method:
  

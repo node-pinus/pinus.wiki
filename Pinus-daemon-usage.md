@@ -45,7 +45,7 @@ start all
 * After all above, the pinus server cluster is launched. 
 
 #### Collecting RPC Logs  
-pinus-daemon provides a pinus rpc logs collector to synchronize the the rpc logs to mongodb, then it can be analyzed by [pinus-admin-web] (https://github.com/NetEase/pinus-admin-web).
+pinus-daemon provides a pinus rpc logs collector to synchronize the the rpc logs to mongodb, then it can be analyzed by [pinus-admin-web] (https://github.com/node-pinus/pinus-admin-web).
 
 * Add mongo.json configuration file into game-server/config, A sample of mongo.json is shown as follows:
 

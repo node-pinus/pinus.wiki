@@ -1,4 +1,4 @@
-pinus-admin-web 是 pinus 框架中基于[pinus-admin](https://github.com/NetEase/pinus-admin)开发的web端监控的模块，可以通过 web 端的方式来对游戏服务器集群的运行状态，性能，日志等进行实时的监控，它采用‘类插件’的开发模式，开发者可以很方便的扩展具体的监控模块逻辑，目前在 adminConsole 中，集成的监控模块有如下几个： 
+pinus-admin-web 是 pinus 框架中基于[pinus-admin](https://github.com/node-pinus/pinus-admin)开发的web端监控的模块，可以通过 web 端的方式来对游戏服务器集群的运行状态，性能，日志等进行实时的监控，它采用‘类插件’的开发模式，开发者可以很方便的扩展具体的监控模块逻辑，目前在 adminConsole 中，集成的监控模块有如下几个： 
 
 ![Image](images/adminConsole1.png)
 
@@ -32,7 +32,7 @@ pinus-admin-web 是 pinus 框架中基于[pinus-admin](https://github.com/NetEas
 ##adminConsole安装与使用  
 运行环境：linux or mac os x   
 
-    $ git clone https://github.com/NetEase/pinus-admin-web.git
+    $ git clone https://github.com/node-pinus/pinus-admin-web.git
     $ cd pinus-admin-web
     $ node app
 

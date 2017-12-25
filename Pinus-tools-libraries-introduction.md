@@ -18,7 +18,7 @@ pinus-daemon provides a daemon service, you can use this service for distributed
 
 ### Pinus-admin-web
 
-pinus-admin-web is a web client to monitor server cluster based on [pinus-admin] (https://github.com/NetEase/pinus-admin), you can use it to monitor running status, performance, logs and other information of server cluster through a browser. Please refer to [pinus-admin-web tool documentation](pinus-admin-web-tool-usage) for more detail.
+pinus-admin-web is a web client to monitor server cluster based on [pinus-admin] (https://github.com/node-pinus/pinus-admin), you can use it to monitor running status, performance, logs and other information of server cluster through a browser. Please refer to [pinus-admin-web tool documentation](pinus-admin-web-tool-usage) for more detail.
 
 ### Pinus-sync
 

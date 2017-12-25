@@ -23,7 +23,7 @@ app.enable('masterHA') means opening the ability of master HA, at this time the 
 
 There are two ways to start slave server：
 * The first way is to modify /config/master.json，using different ip and port, then start it. At this time, the system knows it is a slave server so other services will not be started repeatedly.
-* The second way is to start it with the command line tool. [pinus add command](https://github.com/NetEase/pinus/wiki/Command-Line-Document)
+* The second way is to start it with the command line tool. [pinus add command](https://github.com/node-pinus/pinus/wiki/Command-Line-Document)
 
 ## globalChannel
 

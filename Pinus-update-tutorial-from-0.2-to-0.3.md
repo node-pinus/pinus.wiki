@@ -4,7 +4,7 @@
 
 And a new field `frontend` is imported to indicate a server is whether a frontend server or backend server which is checked by the `wsPort` whether is specified in the previous versions. So for the frontend servers *MUST* set the `frontend` to true while the backend servers could set it to false or leave it empty by default.
 
-For example, in [lordofpinus](https://github.com/NetEase/lordofpinus), the modification of [servers.js](https://github.com/NetEase/lordofpinus/blob/master/game-server/config/servers.json) is as below:
+For example, in [lordofpinus](https://github.com/node-pinus/lordofpinus), the modification of [servers.js](https://github.com/node-pinus/lordofpinus/blob/master/game-server/config/servers.json) is as below:
 
 connector server configuration：
 
@@ -23,7 +23,7 @@ gate server configuration：
 ]
 ```
 
-And remember to modify the dependecies of the `wsPort` in the codes. Such as replace the `res.wsPort` with `res.clientPort` in [gateHandler](https://github.com/NetEase/lordofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L29).
+And remember to modify the dependecies of the `wsPort` in the codes. Such as replace the `res.wsPort` with `res.clientPort` in [gateHandler](https://github.com/node-pinus/lordofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L29).
 
 
 ##Configuration of connectors
@@ -49,7 +49,7 @@ app.configure('production|development', 'connector', function(){
 });
 ```
 
-More details of connectors, please refer to [New features of Pinus 0.3](https://github.com/NetEase/pinus/wiki/Pinus-0.3-new-features).
+More details of connectors, please refer to [New features of Pinus 0.3](https://github.com/node-pinus/pinus/wiki/Pinus-0.3-new-features).
 
 ##Configure route compression
 Route compression support compress the route to a 2 bytes integer at transport time. User can open this function without change any code.  The below code is how to open the route compression function at app.js:
@@ -83,7 +83,7 @@ To add the dictionary for user defined route, like 'onMove', 'onAttack', you nee
 ]
 ```
 
-For more information of route compress, see [pinus data compression protocol](https://github.com/NetEase/pinus/wiki/Pinus-data-compression-protocol).
+For more information of route compress, see [pinus data compression protocol](https://github.com/node-pinus/pinus/wiki/Pinus-data-compression-protocol).
 
 ##Protobuf encode config
 In pinus 0.3, we support message compression based on protobuf. The protbuf encode protocol will reduce the message size dramaticly, comprae to JSON format. The average compressed rate is 20% in the demo lordofpinus.
@@ -119,7 +119,7 @@ After set the protbuf flag in app.js, to encode a message with protobuf, all you
     "required uInt32 target" : 2
   }
 ```
-To get more information about protobuf compression, you can see [Pinus compression protocal](https://github.com/NetEase/pinus/wiki/Pinus-data-compression-protocol), and [Pomleo-protobuf module](https://github.com/pinusnode/pinus-protobuf).
+To get more information about protobuf compression, you can see [Pinus compression protocal](https://github.com/node-pinus/pinus/wiki/Pinus-data-compression-protocol), and [Pomleo-protobuf module](https://github.com/pinusnode/pinus-protobuf).
 
 ##Building system for Javascript client
 
@@ -154,7 +154,7 @@ The conents of `boot/component.json`:
   "description": "Main app boot component",  
   "dependencies": {  
     "component/emitter":"master",  
-    "NetEase/pinus-protocol": "0.3.x",  
+    "node-pinus/pinus-protocol": "0.3.x",  
     "pinusnode/pinus-protobuf": "*",  
     "pinusnode/pinus-jsclient-websocket": "master",  
     "component/jquery": "*"  

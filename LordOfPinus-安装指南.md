@@ -13,7 +13,7 @@ LordOfPinus服务端采用了Pinus框架, 客户端采用了基于HTML5的colorb
 
 ## 下载源码
 
-`git clone https://github.com/NetEase/lordofpinus.git`
+`git clone https://github.com/node-pinus/lordofpinus.git`
 
 ## 安装依赖包 
 
@@ -66,7 +66,7 @@ sql文件路径：./game-server/config/schema/Pinus.sql
 需要分别启动game-server和web-server. 
 game-server的启动方式：
 
-* `pinus start` (pinus的安装方法参考[pinus快速使用指南](https://github.com/NetEase/pinus/wiki/pinus快速使用指南)) 注: 如果上次启动的进程没有完全退出, 可以使用`pinus kill --force`来结束所有node进程. 
+* `pinus start` (pinus的安装方法参考[pinus快速使用指南](https://github.com/node-pinus/pinus/wiki/pinus快速使用指南)) 注: 如果上次启动的进程没有完全退出, 可以使用`pinus kill --force`来结束所有node进程. 
 
 web-server的启动方式：
 

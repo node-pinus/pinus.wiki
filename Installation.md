@@ -36,7 +36,7 @@ Using npm (node package management tool) to install pinus globally:
 
 You can also download the source code to install pinus using the following command:
 
-    $ git clone https://github.com/NetEase/pinus.git
+    $ git clone https://github.com/node-pinus/pinus.git
     $ cd pinus
     $ npm install -g
 

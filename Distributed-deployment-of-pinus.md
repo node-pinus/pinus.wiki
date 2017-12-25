@@ -27,7 +27,7 @@ $ cd lordofpinus
 $ sh npm-install.sh
 ```
 
-Detailed steps, please refer to [Pinus Installation](https://github.com/NetEase/pinus/wiki/Installation) and [LordOfPinus Installation Guide](https://github.com/NetEase/pinus/wiki/LordOfPinus-installation-guide).
+Detailed steps, please refer to [Pinus Installation](https://github.com/node-pinus/pinus/wiki/Installation) and [LordOfPinus Installation Guide](https://github.com/node-pinus/pinus/wiki/LordOfPinus-installation-guide).
 
 
 #### 3. Modify the related configuration files of lordofpinus

@@ -24,7 +24,7 @@ Area-server is responsible for handling almost all the game logic, at the same t
  
 ### Pathfinding server 
  
-Pathfinding service is one of the basic game server service. Player movement, monster movement need pathfinding services to support. Its function is calculating an optimal path according to the starting point and end point in the map. Due to the pathfinding is a typical stateless, compute-intensive service, in LordOfPinus, we separate the pathfinding logic from the area logic. We start a pathfinding server, so as to reduce the pressure of the scene-server. The pathfinding server can be extended in parallel according to necessity. LordOfPinus uses A* pathfinding algorithm implementation, provides a common computing interface. The pathfinding algorithm is encapsulated as a module. Specific information, see [pinus-pathfinding](https://github.com/NetEase/pinus-pathfinding). 
+Pathfinding service is one of the basic game server service. Player movement, monster movement need pathfinding services to support. Its function is calculating an optimal path according to the starting point and end point in the map. Due to the pathfinding is a typical stateless, compute-intensive service, in LordOfPinus, we separate the pathfinding logic from the area logic. We start a pathfinding server, so as to reduce the pressure of the scene-server. The pathfinding server can be extended in parallel according to necessity. LordOfPinus uses A* pathfinding algorithm implementation, provides a common computing interface. The pathfinding algorithm is encapsulated as a module. Specific information, see [pinus-pathfinding](https://github.com/node-pinus/pinus-pathfinding). 
  
 ### Chat server 
  
@@ -32,7 +32,7 @@ Chat service is one of the basic services of online game. In LordOfPinus, chat s
  
 ### Team server 
  
-Team server is one of the back-end server cluster members. It is responsible for managing the whole life cycle of copies and team related operations globally. The specific reference [lordofpinus 0.3 new features](https://github.com/NetEase/pinus/wiki/lordofpinus-0.3%E6%96%B0%E7%89%B9%E6%80%A7)
+Team server is one of the back-end server cluster members. It is responsible for managing the whole life cycle of copies and team related operations globally. The specific reference [lordofpinus 0.3 new features](https://github.com/node-pinus/pinus/wiki/lordofpinus-0.3%E6%96%B0%E7%89%B9%E6%80%A7)
  
 ## Area management and introduction 
  

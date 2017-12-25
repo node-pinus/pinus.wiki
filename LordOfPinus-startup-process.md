@@ -1,4 +1,4 @@
-LordOfPinus's startup process is based on pinus startup process. Before reading the following content, please read [pinus execution flow](https://github.com/NetEase/pinus/wiki/Framework-Execution-Flow). 
+LordOfPinus's startup process is based on pinus startup process. Before reading the following content, please read [pinus execution flow](https://github.com/node-pinus/pinus/wiki/Framework-Execution-Flow). 
  
 app.js is LordOfPinus's entrance, it is responsible for all the servers' configuration, as well as loading and starting components. LordOfPinus's startup process are divided into two steps: start the master server, start other servers respectively by the master server. 
  

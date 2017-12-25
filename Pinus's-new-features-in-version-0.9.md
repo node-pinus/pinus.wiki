@@ -2,9 +2,9 @@
 
 In pinus 0.9, we provide another rpc module based on zeromq. Besides the origin pinus-rpc, developers can choose pinus-rpc-zeromq. And the comparison of performance test between the origin pinus-rpc and the pinus-rpc-zeromq refers to: 
 
-[pinus-rpc-zeromq performance test report](https://github.com/NetEase/pinus/wiki/pinus-rpc-zeromq%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A) 
+[pinus-rpc-zeromq performance test report](https://github.com/node-pinus/pinus/wiki/pinus-rpc-zeromq%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A) 
 
-[pinus-rpc performance test report](https://github.com/NetEase/pinus/wiki/pinus-rpc%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A).
+[pinus-rpc performance test report](https://github.com/node-pinus/pinus/wiki/pinus-rpc%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A).
 
 Usage：
 
@@ -30,7 +30,7 @@ app.configure('production|development', function() {
 
 ```
 
-Use example refers to  [chatofpinus](https://github.com/NetEase/chatofpinus/tree/zmq) zmq branch.
+Use example refers to  [chatofpinus](https://github.com/node-pinus/chatofpinus/tree/zmq) zmq branch.
 
 ## Upgrade pinus command line
 
@@ -212,7 +212,7 @@ In new version of pinus, we update the pinus-rpc module. When the rpc server is 
 
 If there is only one-way dependency between different servers，it means only A type servers make rpc requests to B type servers, but do not have B type servers make rpc requests to A type servers. And B type servers do not have any instances, in this case B type servers can restart without any impacts.
 
-Usage refers to[chatofpinus](https://github.com/NetEase/chatofpinus) store branch. In chatofpinus only connector servers make rpc requests to chat servers.For channels exsit in chat servers, we use channel serialization interface to make them persistence.
+Usage refers to[chatofpinus](https://github.com/node-pinus/chatofpinus) store branch. In chatofpinus only connector servers make rpc requests to chat servers.For channels exsit in chat servers, we use channel serialization interface to make them persistence.
 
 Operation steps are as follows:
 
@@ -242,7 +242,7 @@ Use the latest pinus-jsclient-websocket, and add pinus-decodeIO-protobuf compone
   "dependencies": {
 
     "component/emitter":"master",
-    "NetEase/pinus-protocol": "master",
+    "node-pinus/pinus-protocol": "master",
     "pinusnode/pinus-decodeIO-protobuf": "master",
     "pinusnode/pinus-jsclient-websocket": "master",
     "component/jquery": "*"
@@ -299,7 +299,7 @@ Pinus provides protobuf in previous version, and these protobufs cannot be used 
 In consideration of consistence with the origin protobuf, pinus 0.9 supports decodeIO-protobuf with serverProtos.json and clientProtos.json. Although we do not support *.proto in decodeIO-protobufjs， you can use tools provided by decodeIO-protobufjs to convert *.proto to *.json.
 
 
-Usage example refers to [lordofpinus](https://github.com/NetEase/lordofpinus/tree/decodeIO_protobuf) decodeIO-protobuf branch.
+Usage example refers to [lordofpinus](https://github.com/node-pinus/lordofpinus/tree/decodeIO_protobuf) decodeIO-protobuf branch.
 
 ## Pinus websocket reconnect automatically
 

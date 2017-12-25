@@ -1,4 +1,4 @@
-Pinus-cli is a monitoring and management client which provides an interactive command line tool to help developers maintain the applications based on [pinus] (https://github.com/NetEase/pinus) framework.
+Pinus-cli is a monitoring and management client which provides an interactive command line tool to help developers maintain the applications based on [pinus] (https://github.com/node-pinus/pinus) framework.
 
 Installation
 =============
@@ -16,7 +16,7 @@ If you use `pinus-cli` without parameters, the default parameters for pinus-cli 
 ```
 pinus-cli -h 127.0.0.1 -P 3005 -u monitor -p monitor
 ```
-The access control is configured in config/adminUser.json, please refer to [admin access control] (https://github.com/NetEase/pinus-admin#user-level-control) for more detail.
+The access control is configured in config/adminUser.json, please refer to [admin access control] (https://github.com/node-pinus/pinus-admin#user-level-control) for more detail.
 
 The commands such as kill, stop, add, enable, disable is in restricted to non-admin user.
 

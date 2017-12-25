@@ -108,26 +108,26 @@ Clients
 
 * **C**
 
-   * Socket vesion: [NetEase / libpinus](https://github.com/NetEase/libpinus/)
+   * Socket vesion: [node-pinus / libpinus](https://github.com/node-pinus/libpinus/)
 
 * **iOS**
 
-   * Socket.io version: [NetEase / pinus-iosclient](https://github.com/NetEase/pinus-iosclient)
+   * Socket.io version: [node-pinus / pinus-iosclient](https://github.com/node-pinus/pinus-iosclient)
 
    * Socket version: [ETiV / PinusClient-iOS-WebSocket](https://github.com/ETiV/PinusClient-iOS-WebSocket)
    * WebSocket version: [GeforceLee / Websocket-Pinus](https://github.com/GeforceLee/Websocket-Pinus)
 
 * **Android & Java**
 
-   * [NetEase / pinus-androidclient](https://github.com/NetEase/pinus-androidclient)
+   * [node-pinus / pinus-androidclient](https://github.com/node-pinus/pinus-androidclient)
 
    * [Jzsues / pinus-websocket-java-client](https://github.com/jzsues/pinus-websocket-java-client)
 
 * **Unity3d**
 
-   * Socket.io version: [NetEase / pinus-unityclient](https://github.com/NetEase/pinus-unityclient)
+   * Socket.io version: [node-pinus / pinus-unityclient](https://github.com/node-pinus/pinus-unityclient)
 
-   * Socket version: [NetEase / pinus-unityclient-socket](https://github.com/NetEase/pinus-unityclient-socket)
+   * Socket version: [node-pinus / pinus-unityclient-socket](https://github.com/node-pinus/pinus-unityclient-socket)
 
 * **Flash**
 
@@ -137,8 +137,8 @@ Clients
 
 * **Cocos2dx**
 
-   * C++: [NetEase / pinus-cocos2dchat](https://github.com/NetEase/pinus-cocos2dchat)
+   * C++: [node-pinus / pinus-cocos2dchat](https://github.com/node-pinus/pinus-cocos2dchat)
 
 Successful cases
 --------------
-  * [pinus successful cases](https://github.com/NetEase/pinus/wiki/Pinus%E6%88%90%E5%8A%9F%E6%A1%88%E4%BE%8B)
+  * [pinus successful cases](https://github.com/node-pinus/pinus/wiki/Pinus%E6%88%90%E5%8A%9F%E6%A1%88%E4%BE%8B)

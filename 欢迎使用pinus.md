@@ -18,7 +18,7 @@ pinus提供了服务器管理控制工具、命令行工具、压力测试工具
 pinus提供了各类平台的客户端开发库，包括js, C, C#，Android, iOS, Unity3D等等，几乎支持涵盖了目前所有的主流平台，由于pinus的协议是开放的，架构耦合松散，对于没有支持的客户端平台，用户也可以很容易地开发出自己需要的库，定制自己的通信协议；
 
 * #### demo
-一个框架需要强大的demo来展示功能并为开发者提供示例，pinus提供了全平台的聊天demo和基于HTML5的捡宝demo，系统还提供了一个强大的基于HTML5开发的MMO游戏demo[Lordofpinus](http://pinus.netease.com/lordofpinus/ "Lordofpinus")（[源码](https://github.com/NetEase/lordofpinus "Lordofpinus源码")）。
+一个框架需要强大的demo来展示功能并为开发者提供示例，pinus提供了全平台的聊天demo和基于HTML5的捡宝demo，系统还提供了一个强大的基于HTML5开发的MMO游戏demo[Lordofpinus](http://pinus.netease.com/lordofpinus/ "Lordofpinus")（[源码](https://github.com/node-pinus/lordofpinus "Lordofpinus源码")）。
 
 为什么使用pinus？
 ==================
@@ -35,7 +35,7 @@ pinus基于轻量级的nodejs，其开发模型与web应用的开发类似，基
 遵循node.js微模块的原则， 框架本身只有很少的代码，所有component、库、工具都可以用npm module的形式扩展进来，任何第三方都可以根据自己的需要开发自定义module，并把它整合到pinus的框架中。
 
 * #### 完整的demo和文档
-pinus提供了完整的中英文文档，pinus还提供一个完整的开源MMO游戏demo--[Lordofpinus](http://pinus.netease.com/lordofpinus/ "Lord of pinus线上")（[源码](https://github.com/NetEase/lordofpinus "Lordofpinus源码")），一个超过1万行代码的游戏demo，使开发者可以随时借鉴demo的设计与开发思路。
+pinus提供了完整的中英文文档，pinus还提供一个完整的开源MMO游戏demo--[Lordofpinus](http://pinus.netease.com/lordofpinus/ "Lord of pinus线上")（[源码](https://github.com/node-pinus/lordofpinus "Lordofpinus源码")），一个超过1万行代码的游戏demo，使开发者可以随时借鉴demo的设计与开发思路。
 
 pinus的定位
 =============

@@ -135,7 +135,7 @@ pinus framework的组成架构如图所示：
 
 请求的api与web应用的ajax请求很象，基于Convention over configuration的原则， 请求不需要任何配置。 如下图所示，请求的route字符串：chat.chatHandler.send， 它可以将请求分发到chat服务器上chatHandler文件定义的send方法。
  
-Pinus的框架里还实现了request的filter机制，广播/组播机制，详细介绍见[pinus框架参考](https://github.com/NetEase/pinus/wiki/Pinus-Framework)。
+Pinus的框架里还实现了request的filter机制，广播/组播机制，详细介绍见[pinus框架参考](https://github.com/node-pinus/pinus/wiki/Pinus-Framework)。
 
 ###  服务器间RPC调用的抽象介绍
 架构中各服务器之间的通讯主要是通过底层RPC框架来完成的，该RPC框架主要解决了进程间消息的路由和RPC底层通讯协议的选择两个问题。
@@ -160,7 +160,7 @@ RPC框架目前在底层采用socket.io作为通讯协议，但协议对上层�
 
 ### pinus支持可插拔的component扩展架构
 component是pinus自定义组件，开发者可自加载自定义的component。
-component在[pinus框架参考](https://github.com/NetEase/pinus/wiki/Pinus-Framework)将有更深入的讨论。
+component在[pinus框架参考](https://github.com/node-pinus/pinus/wiki/Pinus-Framework)将有更深入的讨论。
 以下是component的生命周期图：
 
 ![components](http://pinus.netease.com/resource/documentImage/components.png)
@@ -173,4 +173,4 @@ app.load([name], comp, [opts])
 ```
 
 ## 总结
-上面的应用框架构成了pinus framework的基础。在此基础上，配合pinus提供的游戏开发库和相关工具集，开发游戏服务器将变得非常方便。 后面的[tutorial](https://github.com/NetEase/pinus/wiki/pinus%E4%B8%AD%E6%96%87tutorial)将带我们进入开发游戏应用的实际案例。
+上面的应用框架构成了pinus framework的基础。在此基础上，配合pinus提供的游戏开发库和相关工具集，开发游戏服务器将变得非常方便。 后面的[tutorial](https://github.com/node-pinus/pinus/wiki/pinus%E4%B8%AD%E6%96%87tutorial)将带我们进入开发游戏应用的实际案例。

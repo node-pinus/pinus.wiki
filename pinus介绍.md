@@ -39,10 +39,10 @@ pinus将填补这个空白， 打造一款完全开源的高性能（并发）�
 
 ## 如何使用pinus开发？
 通过以下参考资料将使我们很快地熟悉pinus的全貌与开发过程：
-* [pinus架构概览](https://github.com/NetEase/pinus/wiki/pinus%E6%9E%B6%E6%9E%84%E6%A6%82%E8%A7%88)  
-* [快速使用指南](https://github.com/NetEase/pinus/wiki/pinus%E5%BF%AB%E9%80%9F%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
-* [tutorial](https://github.com/NetEase/pinus/wiki/pinus%E4%B8%AD%E6%96%87tutorial)
-* [FAQ](https://github.com/NetEase/pinus/wiki/%E4%B8%AD%E6%96%87FAQ)
+* [pinus架构概览](https://github.com/node-pinus/pinus/wiki/pinus%E6%9E%B6%E6%9E%84%E6%A6%82%E8%A7%88)  
+* [快速使用指南](https://github.com/node-pinus/pinus/wiki/pinus%E5%BF%AB%E9%80%9F%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
+* [tutorial](https://github.com/node-pinus/pinus/wiki/pinus%E4%B8%AD%E6%96%87tutorial)
+* [FAQ](https://github.com/node-pinus/pinus/wiki/%E4%B8%AD%E6%96%87FAQ)
 
 通过demo代码的学习将使你熟悉一个完整MMO游戏的开发：
-* [游戏demo介绍---lord of pinus](https://github.com/NetEase/pinus/wiki/lordofpinus-%E7%AE%80%E4%BB%8B)
+* [游戏demo介绍---lord of pinus](https://github.com/node-pinus/pinus/wiki/lordofpinus-%E7%AE%80%E4%BB%8B)

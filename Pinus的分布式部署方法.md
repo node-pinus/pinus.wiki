@@ -28,7 +28,7 @@ $ cd lordofpinus
 $ sh npm-install.sh
 ```
 
-详细的步骤请参考[安装pinus](https://github.com/NetEase/pinus/wiki/%E5%AE%89%E8%A3%85pinus)和[LordOfPinus-安装指南](https://github.com/NetEase/pinus/wiki/LordOfPinus-%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97).
+详细的步骤请参考[安装pinus](https://github.com/node-pinus/pinus/wiki/%E5%AE%89%E8%A3%85pinus)和[LordOfPinus-安装指南](https://github.com/node-pinus/pinus/wiki/LordOfPinus-%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97).
 
 #### 3. 修改lordofpinus中相关配置文件
 

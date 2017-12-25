@@ -123,7 +123,7 @@ Although we use long connection, but the request/response api looks like web. He
 ![request example](http://pinus.netease.com/resource/documentImage/request.png)
 
 The api looks like ajax request, although it's actually a long connection cross server request. Based on convention over configuration rules, there is no config.
-Pinus also have filter, broadcast and other mechanisms, you make see the details in [pinus framework reference](https://github.com/NetEase/pinus/wiki/Pinus-Framework)
+Pinus also have filter, broadcast and other mechanisms, you make see the details in [pinus framework reference](https://github.com/node-pinus/pinus/wiki/Pinus-Framework)
 
 ### rpc abstraction
 The rpc framework is really simple, it can automatically choose route strategy and route to the target server with no configuration.Here is the picture:
@@ -146,7 +146,7 @@ Notice the session parameter, it's crucial for router. The framework will help y
 
 
 ### The pluggable component architecture
-Component is pluggable module in pinus, developers can implement their own component, and just load it. The [framework reference of pinus](https://github.com/NetEase/pinus/wiki/Framework-reference-of-pinus) will discuss it detail. Following are the life cycle of components:
+Component is pluggable module in pinus, developers can implement their own component, and just load it. The [framework reference of pinus](https://github.com/node-pinus/pinus/wiki/Framework-reference-of-pinus) will discuss it detail. Following are the life cycle of components:
 <center>
 ![components](http://pinus.netease.com/resource/documentImage/components.png)
 </center>
@@ -158,6 +158,6 @@ app.load([name], comp, [opts])
 ```
 
 ## conclusion
-The above framework mechanisms construct the base of pinus framework.  Above these, we can construct libraries and tools, or framework in another abstract level. The following [tutorial](https://github.com/NetEase/pinus/wiki/Tutorial) will help us use it in real cases. 
+The above framework mechanisms construct the base of pinus framework.  Above these, we can construct libraries and tools, or framework in another abstract level. The following [tutorial](https://github.com/node-pinus/pinus/wiki/Tutorial) will help us use it in real cases. 
 
  

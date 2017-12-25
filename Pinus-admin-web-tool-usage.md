@@ -72,7 +72,7 @@ Installation and Usage
 
 Platform Supported: Linux and Mac OS:
 
-    $ git clone https://github.com/NetEase/pinus-admin-web.git
+    $ git clone https://github.com/node-pinus/pinus-admin-web.git
     $ cd pinus-admin-web
     $ node app
 
@@ -82,4 +82,4 @@ If the pinus project has been launched before, you can monitor its information n
 
 If port conflict happening, you can modify config/admin.json to avoid it. The browser should support WebSocket, the latest Chrome is recommended. 
 
-For script admin-module, the script executed is same as in [pinus-cli](https://github.com/NetEase/pinus-cli), within which there is a [specification](Pinus-cli-usage#wiki-spec) for how to write this kind script.
+For script admin-module, the script executed is same as in [pinus-cli](https://github.com/node-pinus/pinus-cli), within which there is a [specification](Pinus-cli-usage#wiki-spec) for how to write this kind script.

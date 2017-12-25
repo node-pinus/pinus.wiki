@@ -129,7 +129,7 @@ pinus stop [id]
 
 And a new field `frontend` is imported to indicate a server is whether a frontend server or backend server which is checked by the `wsPort` whether is specified in the previous versions. So for the frontend servers *MUST* set the `frontend` to true while the backend servers could set it to false or leave it empty by default.
 
-For example, in [lordofpinus](https://github.com/NetEase/lordofpinus), the modification of [servers.js](https://github.com/NetEase/lordofpinus/blob/master/game-server/config/servers.json) is as below:
+For example, in [lordofpinus](https://github.com/node-pinus/lordofpinus), the modification of [servers.js](https://github.com/node-pinus/lordofpinus/blob/master/game-server/config/servers.json) is as below:
 
 connector server configuration：
 
@@ -148,7 +148,7 @@ gate server configuration：
 ]
 ```
 
-And remember to modify the dependecies of the `wsPort` in the codes. Such as replace the `res.wsPort` with `res.clientPort` in [gateHandler](https://github.com/NetEase/lordofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L29).
+And remember to modify the dependecies of the `wsPort` in the codes. Such as replace the `res.wsPort` with `res.clientPort` in [gateHandler](https://github.com/node-pinus/lordofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L29).
 
 ###3.2 New broadcast method for channel
 
@@ -234,7 +234,7 @@ The conents of `boot/component.json`:
   "description": "Main app boot component",  
   "dependencies": {  
     "component/emitter":"master",  
-    "NetEase/pinus-protocol": "0.3.x",  
+    "node-pinus/pinus-protocol": "0.3.x",  
     "pinusnode/pinus-protobuf": "*",  
     "pinusnode/pinus-jsclient-websocket": "master",  
     "component/jquery": "*"  

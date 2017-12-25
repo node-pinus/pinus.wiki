@@ -83,7 +83,7 @@ servers.json的配置
 
 ```
 
-关于Pinus二进制协议的具体格式，请参考[Pinus协议文档](https://github.com/NetEase/pinus/wiki/Pinus-%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE)，字典压缩和protobuf压缩相关内容请参考[Pinus数据压缩协议](https://github.com/NetEase/pinus/wiki/Pinus-%E6%95%B0%E6%8D%AE%E5%8E%8B%E7%BC%A9%E5%8D%8F%E8%AE%AE)。
+关于Pinus二进制协议的具体格式，请参考[Pinus协议文档](https://github.com/node-pinus/pinus/wiki/Pinus-%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE)，字典压缩和protobuf压缩相关内容请参考[Pinus数据压缩协议](https://github.com/node-pinus/pinus/wiki/Pinus-%E6%95%B0%E6%8D%AE%E5%8E%8B%E7%BC%A9%E5%8D%8F%E8%AE%AE)。
 
 ##2 动态服务器扩展
 Pinus 0.3版开始支持动态增加和移除服务器进程机制，并提供相应的命令行工具。每台新增的服务器都会连接到master服务器上进行注册。Master再将新服务器的信息广播给集群中的所有服务器进程。原有的服务器进程再对新增服务器事件进行响应。
@@ -118,7 +118,7 @@ pinus stop [id]
 
 随着Pinus支持协议的增多，配置文件原先定义的`wsPort`（代表websocket port）已不适用，现调整为`clientPort`。并新增一个字段frontend来标识该服务器是否是前端服务器，前端服务器 *必须* 设置该字段为true，后端服务器可以不设置或设置成false。
 
-以[lordofpinus](https://github.com/NetEase/lordofpinus)为例，[servers.js](https://github.com/NetEase/lordofpinus/blob/master/game-server/config/servers.json)文件修改如下。
+以[lordofpinus](https://github.com/node-pinus/lordofpinus)为例，[servers.js](https://github.com/node-pinus/lordofpinus/blob/master/game-server/config/servers.json)文件修改如下。
 
 connector服务器配置：
 
@@ -137,7 +137,7 @@ gate服务器配置：
 ]
 ```
 
-服务器代码中有依赖到配置信息`wsPort`的地方也需要做相应的调整。[lordofpinus](https://github.com/NetEase/lordofpinus)中的[gateHandler](https://github.com/NetEase/lordofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L29)中的`res.wsPort`需要改为`res.clientPort`。
+服务器代码中有依赖到配置信息`wsPort`的地方也需要做相应的调整。[lordofpinus](https://github.com/node-pinus/lordofpinus)中的[gateHandler](https://github.com/node-pinus/lordofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L29)中的`res.wsPort`需要改为`res.clientPort`。
 
 ###3.2 新增channel广播接口
 
@@ -199,7 +199,7 @@ app.get('localSessionService').getByUid(frontendId, uid, function(err, localSess
   "description": "Main app boot component",  
   "dependencies": {  
     "component/emitter":"master",  
-    "NetEase/pinus-protocol": "0.3.x",  
+    "node-pinus/pinus-protocol": "0.3.x",  
     "pinusnode/pinus-protobuf": "*",  
     "pinusnode/pinus-jsclient-websocket": "master",  
     "component/jquery": "*"  

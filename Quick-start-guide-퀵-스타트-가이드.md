@@ -13,7 +13,7 @@ Install pinus globally using npm(node package manager):
 
 You can also download the source with following command:
  
-`git clone https://github.com/NetEase/pinus.git `
+`git clone https://github.com/node-pinus/pinus.git `
 
 ## 설치
 윈도우 사용자라면 Node.js 소스 코드를 컴파일할 도구가 설치 되었는지 확인해 주세요. Node.js는 C++와 JavaScript로 쓰였으며, 소스 코드를 관리하기 위해 파이썬으로 쓰여진 [gyp](http://code.google.com/p/gyp/)를 사용합니다. Windows 플랫폼에서 Node.js는 Visual Studio 솔루션 파일을 생성하기 위해 gyp를 이용하고, VC++ 컴파일러로 바이너리 파일로 컴파일 됩니다. 그래서 Windows 플랫폼에서 포멜로를 인스톨 하려면 두 가지 조건을 충족해야 합니다.
@@ -26,7 +26,7 @@ npm(node package manager)를 사용해서 pinus를 글로벌 설치하기:
 
 다음 명령어로 소스를 다운로드 할 수 있습니다:
 
-`git clone https://github.com/NetEase/pinus.git `
+`git clone https://github.com/node-pinus/pinus.git `
 
 ## Usage
 
@@ -201,7 +201,7 @@ adminConsole 은 프로젝트를 모니터링하고 유용한 정보를 얻을 �
 
 ### Install adminConsole
 
->git clone https://github.com/NetEase/pinus-admin-web.git
+>git clone https://github.com/node-pinus/pinus-admin-web.git
 
 >cd pinus-admin-web
 
@@ -213,7 +213,7 @@ Open the console by visiting website of 'http://localhost:7001' with browser whi
 
 ### adminConsole 설치하기
 
->git clone https://github.com/NetEase/pinus-admin-web.git
+>git clone https://github.com/node-pinus/pinus-admin-web.git
 
 >cd pinus-admin-web
 

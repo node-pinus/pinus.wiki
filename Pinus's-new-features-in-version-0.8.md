@@ -2,7 +2,7 @@
 
 ## Pinus-cocos2d-jsb
 
-In pinus 0.8 we support cocos2d-x javascript binding, and developers can use javascript both in frontend and backend development. The detail infomation refers to [pinus-cocos2d-jsb](https://github.com/NetEase/pinus-cocos2d-jsb).
+In pinus 0.8 we support cocos2d-x javascript binding, and developers can use javascript both in frontend and backend development. The detail infomation refers to [pinus-cocos2d-jsb](https://github.com/node-pinus/pinus-cocos2d-jsb).
 
 ## Pinus command line tool refactoring
 
@@ -284,11 +284,11 @@ origin configuration:
 
 ```
 
-When using [pinus-cli](https://github.com/NetEase/pinus-cli) to add servers dynamically, 'add host=127.0.0.1 port=9000++ serverType=chat clusterCount=3' this command can work as well.
+When using [pinus-cli](https://github.com/node-pinus/pinus-cli) to add servers dynamically, 'add host=127.0.0.1 port=9000++ serverType=chat clusterCount=3' this command can work as well.
 
 ##Pinus-logger supports dynamic log level
 
-[pinus-logger](https://github.com/NetEase/pinus-logger) 0.1.2 supports dynamic log level, and developers can add reloadSecs in config/log4js.json. The parameter means the time checking whether the log configuration has been changed. If the log configuration changed, the levels will be reloaded. The example configuration is as follows:
+[pinus-logger](https://github.com/node-pinus/pinus-logger) 0.1.2 supports dynamic log level, and developers can add reloadSecs in config/log4js.json. The parameter means the time checking whether the log configuration has been changed. If the log configuration changed, the levels will be reloaded. The example configuration is as follows:
 
 
 ```
@@ -357,7 +357,7 @@ app.configure('production|development', function() {
 }
 ```
 
-* Detail information can refer to [lordofpinus](https://github.com/NetEase/lordofpinus/tree/dev)
+* Detail information can refer to [lordofpinus](https://github.com/node-pinus/lordofpinus/tree/dev)
 
 
 ### pinus-admin ip white list
@@ -397,7 +397,7 @@ app.configure('production|development', function() {
 }
 ```
 
-* Detail information can refer to [lordofpinus](https://github.com/NetEase/lordofpinus/tree/dev)
+* Detail information can refer to [lordofpinus](https://github.com/node-pinus/lordofpinus/tree/dev)
 
 ##Pinus-data-plugin
 
@@ -448,4 +448,4 @@ var teamConf = app.get('dataService').get('team');
 `dir` means the configuration directory which would be mointored; `idx` means csv the main column of configuration files;`interval` means the time interval of `fs.watchFile`, in milliseconds.
 
 
-* Detail information can refer to [pinus-data-plugin](https://github.com/NetEase/pinus-data-plugin)和[pinus-data-plugin-demo](https://github.com/NetEase/pinus-data-plugin-demo)
+* Detail information can refer to [pinus-data-plugin](https://github.com/node-pinus/pinus-data-plugin)和[pinus-data-plugin-demo](https://github.com/node-pinus/pinus-data-plugin-demo)

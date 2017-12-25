@@ -1,18 +1,18 @@
 为了方便开发者根据自身的需求对pinus原有的功能进行有效的扩展，pinus在0.6版本提供了一种灵活的插件机制。
 ##Plugins
-在pinus 0.6版中，已开发完成组件包括：[pinus-sync-plugin](https://github.com/NetEase/pinus-sync-plugin)，[pinus-globalchannel-plugin](https://github.com/NetEase/pinus-globalchannel-plugin)，[pinus-status-plugin](https://github.com/NetEase/pinus-status-plugin)，[pinus-masterha-plugin](https://github.com/NetEase/pinus-masterha-plugin)；另外可以参考使用插件机制完成的 [chatofpinus-plugins](https://github.com/py8765/chatofpinus-plugins)。
+在pinus 0.6版中，已开发完成组件包括：[pinus-sync-plugin](https://github.com/node-pinus/pinus-sync-plugin)，[pinus-globalchannel-plugin](https://github.com/node-pinus/pinus-globalchannel-plugin)，[pinus-status-plugin](https://github.com/node-pinus/pinus-status-plugin)，[pinus-masterha-plugin](https://github.com/node-pinus/pinus-masterha-plugin)；另外可以参考使用插件机制完成的 [chatofpinus-plugins](https://github.com/py8765/chatofpinus-plugins)。
 
-+ [pinus-sync-plugin](https://github.com/NetEase/pinus-sync-plugin)：提供数据同步服务，将[pinus-sync](https://github.com/NetEase/pinus-sync)以plugin形式提供使用。
-+ [pinus-globalchannel-plugin](https://github.com/NetEase/pinus-globalchannel-plugin)：提供全局channel服务，默认使用redis存储。
-+ [pinus-status-plugin](https://github.com/NetEase/pinus-status-plugin)：提供用户状态服务，同时提供对指定用户进行消息推送服务。
-+ [pinus-masterha-plugin](https://github.com/NetEase/pinus-masterha-plugin)：提供master节点高可用服务。
++ [pinus-sync-plugin](https://github.com/node-pinus/pinus-sync-plugin)：提供数据同步服务，将[pinus-sync](https://github.com/node-pinus/pinus-sync)以plugin形式提供使用。
++ [pinus-globalchannel-plugin](https://github.com/node-pinus/pinus-globalchannel-plugin)：提供全局channel服务，默认使用redis存储。
++ [pinus-status-plugin](https://github.com/node-pinus/pinus-status-plugin)：提供用户状态服务，同时提供对指定用户进行消息推送服务。
++ [pinus-masterha-plugin](https://github.com/node-pinus/pinus-masterha-plugin)：提供master节点高可用服务。
 
 ##结构
 插件的结构主要包括两个部分：components和events，其中components是必要的，events则可以根据插件自身所需功能进行配置。如下图所示：
 
 ![plugin](http://pinus.netease.com/resource/documentImage/plugin.png)
 
-components跟pinus中原有的组件功能一致，具体可以参考 [pinus 组件](https://github.com/NetEase/pinus/wiki/Pinus-Framework)。它是服务器生命周期的服务单元，一个组件负责实现一类具体的功能。在plugin中开发者可以根据需要定义多个组件，开发者可以根据需要实现服务器不同生命周期的回调方法，包括start、afterStart、stop三个生命周期过程。
+components跟pinus中原有的组件功能一致，具体可以参考 [pinus 组件](https://github.com/node-pinus/pinus/wiki/Pinus-Framework)。它是服务器生命周期的服务单元，一个组件负责实现一类具体的功能。在plugin中开发者可以根据需要定义多个组件，开发者可以根据需要实现服务器不同生命周期的回调方法，包括start、afterStart、stop三个生命周期过程。
 
 events是为了开发者可以对pinus中基本事件进行处理，开发者可以根据自身的需求对不同的事件进行监听并作出相应的处理。现在主要包括add_servers、remove_servers、replace_servers、bind_session、close_session。
 

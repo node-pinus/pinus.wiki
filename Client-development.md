@@ -20,7 +20,7 @@ For websocket client SDK, it uses the [component] (https://github.com/component/
     $ component install
     $ component build
 
-component will automatically find all the configured dependencies and package them into a single js file. Developers only need to reference the compiled build.js, and then pinus is able to work. Here is an example [chatofpinus-websocket] (https://github.com/NetEase/chatofpinus-websocket/tree/master/web-server/public/js/lib), in which it uses component to manage the js dependencies at front end.
+component will automatically find all the configured dependencies and package them into a single js file. Developers only need to reference the compiled build.js, and then pinus is able to work. Here is an example [chatofpinus-websocket] (https://github.com/node-pinus/chatofpinus-websocket/tree/master/web-server/public/js/lib), in which it uses component to manage the js dependencies at front end.
 
 
 <a name="clientAPI"/>
@@ -51,7 +51,7 @@ It would be called when client wants to break the connection.
 libpinus
 ===========
 
-libpinus is client SDK for [pinus](https://github.com/NetEase/pinus) written in C language that supports higher version than 0.3 of pinus. 
+libpinus is client SDK for [pinus](https://github.com/node-pinus/pinus) written in C language that supports higher version than 0.3 of pinus. 
 
 ### Dependencies
 * [libuv] (https://github.com/joyent/libuv), a cross-platform library that can be used for network I/O and thread managing.

@@ -1,7 +1,7 @@
 日志管理
 ===========
 
-pinus 日志是通过 [pinus-logger](https://github.com/NetEase/pinus-logger) 模块来管理的，[pinus-logger](https://github.com/NetEase/pinus-logger) 是对 [log4js](https://github.com/nomiddlename/log4js-node) 的简单封装，并提供了一些非常有用的 feature。
+pinus 日志是通过 [pinus-logger](https://github.com/node-pinus/pinus-logger) 模块来管理的，[pinus-logger](https://github.com/node-pinus/pinus-logger) 是对 [log4js](https://github.com/nomiddlename/log4js-node) 的简单封装，并提供了一些非常有用的 feature。
 
 日志是通过 category 来进行管理与维护的，可以在log4js.json文件中进行配置  
 ```json
@@ -103,7 +103,7 @@ pinus 日志是通过 [pinus-logger](https://github.com/NetEase/pinus-logger) �
 * pinus： 输出 pinus 框架里的日志  
 * admin-log： 输出 pinus-admin 用于监控client登陆master时输出的日志  
 * crash-log： 输出服务器crash异常时的日志信息  
-* rpc-debug： 输出 rpc-debug 的日志，需要开启 [rpc-debug 模式](https://github.com/NetEase/pinus/wiki/pinus-0.6%E7%89%88%E6%96%B0%E7%89%B9%E6%80%A7#rpc-debug%E6%97%A5%E5%BF%97)  
+* rpc-debug： 输出 rpc-debug 的日志，需要开启 [rpc-debug 模式](https://github.com/node-pinus/pinus/wiki/pinus-0.6%E7%89%88%E6%96%B0%E7%89%B9%E6%80%A7#rpc-debug%E6%97%A5%E5%BF%97)  
 * forward-log : 输出从前端服务器转发到后端服务器的请求日志  
 * rpc-log: 输出 rpc filter 上的日志  
 * con-log: 输出 handler filter 上的日志  

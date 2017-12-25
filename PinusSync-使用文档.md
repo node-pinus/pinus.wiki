@@ -22,7 +22,7 @@ Mysql, Redis, File：根据用户传入的对象执行用户自定义的同步�
 
 ## 安装
 npm install pinus-sync-plugin <br/>
-注: 目前pinus-sync模块被封装在了[pinus-sync-plugin](https://github.com/NetEase/pinus-sync-plugin)插件中.
+注: 目前pinus-sync模块被封装在了[pinus-sync-plugin](https://github.com/node-pinus/pinus-sync-plugin)插件中.
 
 ## 使用示例
 ### 使用pinus-sync-plugin
@@ -134,4 +134,4 @@ Component.prototype.stop = function(force, cb) {
 如需支持事务操作则应依赖于持久层内置事务模型来保证.
 
 ## 其他
-更详细的示例, 请参考该模块[源代码](https://github.com/NetEase/pinus-sync)与[游戏Demo](https://github.com/NetEase/lordofpinus). 
+更详细的示例, 请参考该模块[源代码](https://github.com/node-pinus/pinus-sync)与[游戏Demo](https://github.com/node-pinus/lordofpinus). 

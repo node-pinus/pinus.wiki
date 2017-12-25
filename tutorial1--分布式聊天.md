@@ -45,7 +45,7 @@ Pinus是游戏服务器框架，本质上也是高实时、可扩展、多进程
 下文我们将开始用pinus搭建这个架构，我们将发现搭建如此复杂的架构竟然不到100行代码。
 
 ## 初始化代码结构
-在开始之前，首先确保在你的机器上已经安装了pinus，具体安装步骤可参考：[pinus快速使用指南](https://github.com/NetEase/pinus/wiki/pinus%E5%BF%AB%E9%80%9F%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
+在开始之前，首先确保在你的机器上已经安装了pinus，具体安装步骤可参考：[pinus快速使用指南](https://github.com/node-pinus/pinus/wiki/pinus%E5%BF%AB%E9%80%9F%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
 
 通过以下命令可初始化应用的代码结构：
 
@@ -280,7 +280,7 @@ handler.kick = function(uid, sid, name){
 ![multi chat](http://pinus.netease.com/resource/documentImage/multi_chat.png)
 
 ### 配置router
-当扩展成多台服务器后,需要为不同类型的服务器添加不同的路由配置。这里主要是chat服务器的路由配置，为了减少应用复杂度，我们根据房间名进行hash处理，详细的配置说明可以参考[app.js配置说明](https://github.com/NetEase/pinus/wiki/%E6%B8%B8%E6%88%8F%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%9A%84app.js%E9%85%8D%E7%BD%AE%E5%8F%82%E8%80%83)。具体代码如下：
+当扩展成多台服务器后,需要为不同类型的服务器添加不同的路由配置。这里主要是chat服务器的路由配置，为了减少应用复杂度，我们根据房间名进行hash处理，详细的配置说明可以参考[app.js配置说明](https://github.com/node-pinus/pinus/wiki/%E6%B8%B8%E6%88%8F%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%9A%84app.js%E9%85%8D%E7%BD%AE%E5%8F%82%E8%80%83)。具体代码如下：
 ```javascript
 //routeUtil.js
 exp.chat = function(session, msg, app, cb) {
@@ -323,15 +323,15 @@ app.configure('production|development', 'gate', function(){
 
 });
 ```
-上述配置是分别对connector和gate服务器进行websocket的配置，heartbeat是客户端与服务端的心跳时间，单位是秒；useDict是配置是否打开handler字典压缩；useProtobuf是配置是否开启protobuf的压缩；具体可以参考[pinus 数据压缩协议](https://github.com/NetEase/pinus/wiki/Pinus-%E6%95%B0%E6%8D%AE%E5%8E%8B%E7%BC%A9%E5%8D%8F%E8%AE%AE)。
+上述配置是分别对connector和gate服务器进行websocket的配置，heartbeat是客户端与服务端的心跳时间，单位是秒；useDict是配置是否打开handler字典压缩；useProtobuf是配置是否开启protobuf的压缩；具体可以参考[pinus 数据压缩协议](https://github.com/node-pinus/pinus/wiki/Pinus-%E6%95%B0%E6%8D%AE%E5%8E%8B%E7%BC%A9%E5%8D%8F%E8%AE%AE)。
 
 
 # tutorial源码获取
 当前chatofpinus有两个版本，一种是底层基于socket.io的版本，git地址如下：
->git clone https://github.com/NetEase/chatofpinus.git
+>git clone https://github.com/node-pinus/chatofpinus.git
 
 另一种是底层基于websocket的版本，git地址如下：
->git clone https://github.com/NetEase/chatofpinus-websocket.git
+>git clone https://github.com/node-pinus/chatofpinus-websocket.git
 
 基于Flash客户端的Demo地址如下：
 >https://github.com/mani95lisa/PinusFlashDemo

@@ -32,7 +32,7 @@ adminConsole 是 pinus 框架中用于监控的模块，可以通过 web 端的�
 
 ##adminConsole安装与使用  
 运行环境：linux or mac os x   
->git clone https://github.com/NetEase/pinus-admin-web.git
+>git clone https://github.com/node-pinus/pinus-admin-web.git
 
 >cd pinus-admin-web
 

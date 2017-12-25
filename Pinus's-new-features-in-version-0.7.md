@@ -4,7 +4,7 @@ In pinus 0.7, we add crontab feature and developers could add or remove crontab 
 
 ## Crontab
 
-Developers can define crontabs through configuration file game-server/config/crons.json, also can add or remove crons by commands provided in [pinus-cli](https://github.com/NetEase/pinus-cli). Crontab in pinus aims at servers, for example if you want to add crontab in chat server:
+Developers can define crontabs through configuration file game-server/config/crons.json, also can add or remove crons by commands provided in [pinus-cli](https://github.com/node-pinus/pinus-cli). Crontab in pinus aims at servers, for example if you want to add crontab in chat server:
 
 Firstly, you need to add cron directory in game-server/app/servers/chat, then you can put your crontab code like chatCron.js in game-server/app/servers/chat/cron, for example:
 
@@ -56,7 +56,7 @@ In crontab configuration file, id is the unique identification in crontab, and i
 
 0 30 10 * * * means crontab is executed at 10:30 every day; serverId is an optional field, if you define this field, the crontab will be executed in specified server, if not the crontab will be executed in this type of server; action is the specified method which will be invoked, chatCron.sendMoney means the method sendMoney in game-server/app/servers/chat/cron/chatCron.js will be invoked.
 
-Developers can use addCron or removeCron provided by [pinus-cli](https://github.com/NetEase/pinus-cli) dynamically add or remove crontab, and the necessary parameters in addCron includes id,action,time; the necessary parameters in removeCron is just id, serverId and serverType is alternative;
+Developers can use addCron or removeCron provided by [pinus-cli](https://github.com/node-pinus/pinus-cli) dynamically add or remove crontab, and the necessary parameters in addCron includes id,action,time; the necessary parameters in removeCron is just id, serverId and serverType is alternative;
 
 ```
 addCron id=8 'time=0 30 11 * * *' action=chatCron.sendMoney serverId=chat-server-3
@@ -114,7 +114,7 @@ the example code is as follow:
 ```
 
 ## Auto-complete of pinus-cli
-In newest edition of [pinus-cli](https://github.com/NetEase/pinus-cli), we provide command auto-complete functionality.
+In newest edition of [pinus-cli](https://github.com/node-pinus/pinus-cli), we provide command auto-complete functionality.
 
 ## Rename some pinus terminology
 In newest edition of pinus, we rename some confusable pinus terminology. The modifications are as follows:

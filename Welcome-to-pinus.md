@@ -5,9 +5,9 @@ While developed originally for games, Pinus is not game specific and could be us
 In addition, Pinus supports several major client SDKs, making communication with the game server(s) a breeze to set up for varying platforms, including:
 
 - Javascript: automatically generated when running the core `pinus init` setup
-- [.Net](https://github.com/NetEase/pinus-unityclient-socket)
-- [Android](https://github.com/NetEase/pinus-androidclient)
-- [iOS](https://github.com/NetEase/pinus-ioschat)
+- [.Net](https://github.com/node-pinus/pinus-unityclient-socket)
+- [Android](https://github.com/node-pinus/pinus-androidclient)
+- [iOS](https://github.com/node-pinus/pinus-ioschat)
 
 While several of these are under construction, they can certainly be used for example code. We are also looking for contributors.
 
@@ -28,9 +28,9 @@ Pinus provides client SDKs for all major platforms, including JavaScript, C, C#,
 
 * #### Demo
 Pinus offers several demos to help with developer ramp-up:
-- [Chat of Pinus](https://github.com/NetEase/chatofpinus): a chat demo that can run on all the major platforms and includes channels, multiple connector servers, etc.
-- [Treasures](https://github.com/NetEase/treasures): a simple game demo and a HTML5 client.
-- [Lord of Pinus](http://pinus.netease.com/lordofpinus/ "Lordofpinus"): a full HTML5-based MMO game demo  ([source code](https://github.com/NetEase/lordofpinus "Lordofpinus source")) .
+- [Chat of Pinus](https://github.com/node-pinus/chatofpinus): a chat demo that can run on all the major platforms and includes channels, multiple connector servers, etc.
+- [Treasures](https://github.com/node-pinus/treasures): a simple game demo and a HTML5 client.
+- [Lord of Pinus](http://pinus.netease.com/lordofpinus/ "Lordofpinus"): a full HTML5-based MMO game demo  ([source code](https://github.com/node-pinus/lordofpinus "Lordofpinus source")) .
 
 Why Pinus?
 ===========
@@ -50,7 +50,7 @@ Following the micro module principle of Node.js, Pinus itself has a small core. 
 All major functionality is documented here in this Wiki. We welcome any suggestions or questions so we can improve your experience with the framework.
 
 * #### Complete MMO Demo
-Pinus includes a complete open source MMO game demo called [Lord of Pinus] (http://pinus.netease.com/lordofpinus/ "Lord of pinus online") ([Source Code](https://github.com/NetEase/lordofpinus "Lordofpinus source " )), which consists of more than 10k lines of JavaScript.
+Pinus includes a complete open source MMO game demo called [Lord of Pinus] (http://pinus.netease.com/lordofpinus/ "Lord of pinus online") ([Source Code](https://github.com/node-pinus/lordofpinus "Lordofpinus source " )), which consists of more than 10k lines of JavaScript.
 
 Pinus Purpose
 ==============

@@ -38,7 +38,7 @@
 * [深入connector](connector实现 "connector支持")
 * [通信协议格式](协议格式 "底层通信格式")
 * [应用程序配置](应用程序配置 "应用程序配置")
-* [pinus插件](https://github.com/NetEase/pinus/wiki/plugin%E6%96%87%E6%A1%A3)
+* [pinus插件](https://github.com/node-pinus/pinus/wiki/plugin%E6%96%87%E6%A1%A3)
 * [pinus客户端开发](pinus客户端开发 "pinus客户端应用")
 * [Pinus的分布式部署方法(以LordOfPinus为例)](Pinus的分布式部署方法)
 * [Pinus的master服务器高可用(以LordOfPinus为例)](Pinus的master服务器高可用)
@@ -52,7 +52,7 @@
 
 pinus使用参考手册
 ----------------
-* [pinus使用参考手册](https://github.com/NetEase/pinus/wiki/Pinus%E4%BD%BF%E7%94%A8%E5%8F%82%E8%80%83%E6%89%8B%E5%86%8C)
+* [pinus使用参考手册](https://github.com/node-pinus/pinus/wiki/Pinus%E4%BD%BF%E7%94%A8%E5%8F%82%E8%80%83%E6%89%8B%E5%86%8C)
 
 实战
 ----------------
@@ -72,20 +72,20 @@ pinus使用参考手册
 性能测试报告
 ----------------
 * [pinus性能分析](Pinus-性能测试 "pinus性能分析")
-* [pinus rpc性能测试报告](https://github.com/NetEase/pinus/wiki/pinus-rpc%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A)
-* [pinus-rpz-zeromq性能测试报告](https://github.com/NetEase/pinus/wiki/pinus-rpc-zeromq%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A)
+* [pinus rpc性能测试报告](https://github.com/node-pinus/pinus/wiki/pinus-rpc%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A)
+* [pinus-rpz-zeromq性能测试报告](https://github.com/node-pinus/pinus/wiki/pinus-rpc-zeromq%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A)
 
 版本发布说明
 ------------------
-* [pinus 1.0版新特性](https://github.com/NetEase/pinus/wiki/pinus-1.0%E6%96%B0%E7%89%B9%E6%80%A7)
-* [pinus 0.9版新特性](https://github.com/NetEase/pinus/wiki/pinus-0.9%E6%96%B0%E7%89%B9%E6%80%A7)
-* [pinus 0.8版新特性](https://github.com/NetEase/pinus/wiki/pinus-0.8%E6%96%B0%E7%89%B9%E6%80%A7)
-* [pinus 0.7版新特性](https://github.com/NetEase/pinus/wiki/pinus-0.7%E7%89%88%E6%96%B0%E7%89%B9%E6%80%A7)
-* [pinus 0.6版新特性](https://github.com/NetEase/pinus/wiki/pinus-0.6%E7%89%88%E6%96%B0%E7%89%B9%E6%80%A7)
-* [pinus 0.5版新特性](https://github.com/NetEase/pinus/wiki/Pinus-0.5%E6%96%B0%E7%89%B9%E6%80%A7)
-* [pinus 0.4版新特性](https://github.com/NetEase/pinus/wiki/Pinus-0.4%E6%96%B0%E7%89%B9%E6%80%A7)
-* [pinus 0.3版新特性](https://github.com/NetEase/pinus/wiki/Pinus-0.3新特性)
-* [pinus 0.2到0.3版升级指南](https://github.com/NetEase/pinus/wiki/Pinus-0.2到0.3升级指南)
+* [pinus 1.0版新特性](https://github.com/node-pinus/pinus/wiki/pinus-1.0%E6%96%B0%E7%89%B9%E6%80%A7)
+* [pinus 0.9版新特性](https://github.com/node-pinus/pinus/wiki/pinus-0.9%E6%96%B0%E7%89%B9%E6%80%A7)
+* [pinus 0.8版新特性](https://github.com/node-pinus/pinus/wiki/pinus-0.8%E6%96%B0%E7%89%B9%E6%80%A7)
+* [pinus 0.7版新特性](https://github.com/node-pinus/pinus/wiki/pinus-0.7%E7%89%88%E6%96%B0%E7%89%B9%E6%80%A7)
+* [pinus 0.6版新特性](https://github.com/node-pinus/pinus/wiki/pinus-0.6%E7%89%88%E6%96%B0%E7%89%B9%E6%80%A7)
+* [pinus 0.5版新特性](https://github.com/node-pinus/pinus/wiki/Pinus-0.5%E6%96%B0%E7%89%B9%E6%80%A7)
+* [pinus 0.4版新特性](https://github.com/node-pinus/pinus/wiki/Pinus-0.4%E6%96%B0%E7%89%B9%E6%80%A7)
+* [pinus 0.3版新特性](https://github.com/node-pinus/pinus/wiki/Pinus-0.3新特性)
+* [pinus 0.2到0.3版升级指南](https://github.com/node-pinus/pinus/wiki/Pinus-0.2到0.3升级指南)
 
 API参考
 -----------------
@@ -122,11 +122,11 @@ API参考
 
 * **C**
 
-   * socket vesion: [NetEase/libpinus](https://github.com/NetEase/libpinus/)
+   * socket vesion: [node-pinus/libpinus](https://github.com/node-pinus/libpinus/)
 
 * **iOS**
 
-   * socket.io version: [NetEase / pinus-iosclient](https://github.com/NetEase/pinus-iosclient)
+   * socket.io version: [node-pinus / pinus-iosclient](https://github.com/node-pinus/pinus-iosclient)
 
    * socket version: [ETiV / PinusClient-iOS-WebSocket](https://github.com/ETiV/PinusClient-iOS-WebSocket)
 
@@ -134,15 +134,15 @@ API参考
 
 * **Android & Java**
 
-   * [NetEase / pinus-androidclient](https://github.com/NetEase/pinus-androidclient)
+   * [node-pinus / pinus-androidclient](https://github.com/node-pinus/pinus-androidclient)
 
    * [jzsues / pinus-websocket-java-client](https://github.com/jzsues/pinus-websocket-java-client)
 
 * **unity3d**
 
-   * socket.io version: [NetEase / pinus-unityclient](https://github.com/NetEase/pinus-unityclient)
+   * socket.io version: [node-pinus / pinus-unityclient](https://github.com/node-pinus/pinus-unityclient)
 
-   * socket version: [NetEase / pinus-unityclient-socket](https://github.com/NetEase/pinus-unityclient-socket)
+   * socket version: [node-pinus / pinus-unityclient-socket](https://github.com/node-pinus/pinus-unityclient-socket)
 
 * **flash**
 
@@ -152,9 +152,9 @@ API参考
 
 * **cocos2dx**
 
-  * c++: [NetEase / pinus-cocos2dchat](https://github.com/NetEase/pinus-cocos2dchat)
+  * c++: [node-pinus / pinus-cocos2dchat](https://github.com/node-pinus/pinus-cocos2dchat)
 
 成功案例
 --------------
 
-* [pinus成功案例](https://github.com/NetEase/pinus/wiki/Pinus%E6%88%90%E5%8A%9F%E6%A1%88%E4%BE%8B)
+* [pinus成功案例](https://github.com/node-pinus/pinus/wiki/Pinus%E6%88%90%E5%8A%9F%E6%A1%88%E4%BE%8B)

@@ -41,7 +41,7 @@ You can also download the source code to install pinus using the following comma
 
 당신은 또한 다음과 같은 명령어를 사용하여 Pinus를 설치할 수 있는 소스코드를 다운로드 할 수 있습니다:
 
-    $ git clone https://github.com/NetEase/pinus.git
+    $ git clone https://github.com/node-pinus/pinus.git
     $ cd pinus
     $ npm install -g
 

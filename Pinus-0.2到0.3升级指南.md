@@ -2,7 +2,7 @@
 
 随着Pinus支持协议的增多，配置文件原先定义的`wsPort`（代表websocket port）已不适用，现调整为`clientPort`。并新增一个字段frontend来标识该服务器是否是前端服务器，前端服务器 *必须* 设置该字段为true，后端服务器可以不设置或设置成false。
 
-以[lordofpinus](https://github.com/NetEase/lordofpinus)为例，[servers.js](https://github.com/NetEase/lordofpinus/blob/master/game-server/config/servers.json)文件修改如下。
+以[lordofpinus](https://github.com/node-pinus/lordofpinus)为例，[servers.js](https://github.com/node-pinus/lordofpinus/blob/master/game-server/config/servers.json)文件修改如下。
 
 connector服务器配置：
 
@@ -21,7 +21,7 @@ gate服务器配置：
 ]
 ```
 
-服务器代码中有依赖到配置信息`wsPort`的地方也需要做相应的调整。[lordofpinus](https://github.com/NetEase/lordofpinus)中的[gateHandler](https://github.com/NetEase/lordofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L29)中的`res.wsPort`需要改为`res.clientPort`。
+服务器代码中有依赖到配置信息`wsPort`的地方也需要做相应的调整。[lordofpinus](https://github.com/node-pinus/lordofpinus)中的[gateHandler](https://github.com/node-pinus/lordofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L29)中的`res.wsPort`需要改为`res.clientPort`。
 
 ##connector配置
 
@@ -46,7 +46,7 @@ app.configure('production|development', 'connector', function(){
 });
 ```
 
-更详细的信息和多connector的共存请参考[Pinus 0.3新特性](https://github.com/NetEase/pinus/wiki/Pinus-0.3%E6%96%B0%E7%89%B9%E6%80%A7)文档。
+更详细的信息和多connector的共存请参考[Pinus 0.3新特性](https://github.com/node-pinus/pinus/wiki/Pinus-0.3%E6%96%B0%E7%89%B9%E6%80%A7)文档。
 
 ##route字典压缩配置
 route字典压缩支持在传输过程中对route字段进行压缩，这一修改对用户是完全透明的，用户可以在不修改任何代码的情况下应用这一功能。只要在app.js中加入配置开关就可以启用字典压缩功能，具体配置如下：
@@ -61,7 +61,7 @@ route字典压缩支持在传输过程中对route字段进行压缩，这一修�
   });
 ```
 其中“useDict：true”项就会打开字典压缩功能，之后所有的系统生成route在传输时就会自动进行压缩，而这一过程对用户是完全透明的。
-对于用户自定义的route，需要在项目中加入/game-server/config/dictionary.json文件，在其中定义需要压缩的route，系统在传输时会自动进行替换，以[lordofpinus](https://github.com/NetEase/lordofpinus)为例，dictionary.json的格式如下：
+对于用户自定义的route，需要在项目中加入/game-server/config/dictionary.json文件，在其中定义需要压缩的route，系统在传输时会自动进行替换，以[lordofpinus](https://github.com/node-pinus/lordofpinus)为例，dictionary.json的格式如下：
 ```
 [
 	"onDropItem",
@@ -76,7 +76,7 @@ route字典压缩支持在传输过程中对route字段进行压缩，这一修�
 	"onPathCheckout"
 ]
 ```
-关于route压缩的更多内容，见以[Pinus 压缩协议](https://github.com/NetEase/pinus/wiki/Pinus-%E6%95%B0%E6%8D%AE%E5%8E%8B%E7%BC%A9%E5%8D%8F%E8%AE%AE)。
+关于route压缩的更多内容，见以[Pinus 压缩协议](https://github.com/node-pinus/pinus/wiki/Pinus-%E6%95%B0%E6%8D%AE%E5%8E%8B%E7%BC%A9%E5%8D%8F%E8%AE%AE)。
 ##protobuf编码配置
 protobuf消息内容的编码格式，与之前的json相比，可以大大的减少数据的传输量。在lordofpinus的测试中，编码后的消息大小只有json格式的20%左右。
 pinus中的porotobuf编码与之前是完全兼容的，可以在不修改代码的情况下直接开启这一功能，只需要在app.js中配置开启并加入消息的proto文件即可，app.js中的配置如下：
@@ -91,7 +91,7 @@ pinus中的porotobuf编码与之前是完全兼容的，可以在不修改代码
   });
 ```
 其中的“useProtobuf：true”选项就会开启protobuf编码功能。
-要对某个消息进行编码，只需要在pinus指定文件中加入对应消息的protobuf编码就可以了，默认的protobuf编码文件位置是 /game-sever/config/serverProtos.json 和 /game-server/config/clientProtos.json，分别表示服务端->客户端的消息和客户端->服务端的消息，以[lordofpinus](https://github.com/NetEase/lordofpinus)为例，其内容格式如下：
+要对某个消息进行编码，只需要在pinus指定文件中加入对应消息的protobuf编码就可以了，默认的protobuf编码文件位置是 /game-sever/config/serverProtos.json 和 /game-server/config/clientProtos.json，分别表示服务端->客户端的消息和客户端->服务端的消息，以[lordofpinus](https://github.com/node-pinus/lordofpinus)为例，其内容格式如下：
 ```
 "onMove" : {
     "required uInt32 entityId" : 1,
@@ -107,7 +107,7 @@ pinus中的porotobuf编码与之前是完全兼容的，可以在不修改代码
     "required uInt32 target" : 2
   }
 ```
-关于protobuf压缩的更多内容，见以[Pinus 压缩协议](https://github.com/NetEase/pinus/wiki/Pinus-%E6%95%B0%E6%8D%AE%E5%8E%8B%E7%BC%A9%E5%8D%8F%E8%AE%AE)。
+关于protobuf压缩的更多内容，见以[Pinus 压缩协议](https://github.com/node-pinus/pinus/wiki/Pinus-%E6%95%B0%E6%8D%AE%E5%8E%8B%E7%BC%A9%E5%8D%8F%E8%AE%AE)。
 ##web客户端build配置
 
 客户端js代码目前采用以[component](https://github.com/component/component)的形式统一管理与维护。如果升级客户端代码则需要进行简单的配置，比如在lordofpinus的web-server下面的js库代码就只剩下，component.json，local文件夹，以及colorbox文件夹  
@@ -120,7 +120,7 @@ pinus中的porotobuf编码与之前是完全兼容的，可以在不修改代码
   "description": "Main app boot component",  
   "dependencies": {  
     "component/emitter":"master",  
-    "NetEase/pinus-protocol": "0.3.x",  
+    "node-pinus/pinus-protocol": "0.3.x",  
     "pinusnode/pinus-protobuf": "*",  
     "pinusnode/pinus-jsclient-websocket": "master",  
     "component/jquery": "*"  

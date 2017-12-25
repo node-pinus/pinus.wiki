@@ -90,7 +90,7 @@ if (mode === 'master') {
 }
 // ...
 ``` 
-Specific code can refer to [pinus-robot-demo](https://github.com/NetEase/pinus-robot-demo). <br/>
+Specific code can refer to [pinus-robot-demo](https://github.com/node-pinus/pinus-robot-demo). <br/>
  
 ### Run the test 
 You can run the following commands to start the "master" service: <br/> 
@@ -109,5 +109,5 @@ Running interface as shown below: <br/>
 ![](https://raw.github.com/palmtoy/ImageBucket/master/Pinus/Robot/4.jpg) 
 
 ### Other
-Please refer to the source code [pinus-robot](https://github.com/NetEase/pinus-robot) 
+Please refer to the source code [pinus-robot](https://github.com/node-pinus/pinus-robot) 
 

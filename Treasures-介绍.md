@@ -1,6 +1,6 @@
 #Treasures介绍
 ##描述
-[Treasures](https://github.com/NetEase/treasures) 游戏是从 [LordOfPinus](https://github.com/NetEase/lordofpinus) 中抽取出来的, 去掉了大量的游戏逻辑, 用以更好的展示 [Pinus](https://github.com/NetEase/pinus) 框架的用法以及运作机制. 
+[Treasures](https://github.com/node-pinus/treasures) 游戏是从 [LordOfPinus](https://github.com/node-pinus/lordofpinus) 中抽取出来的, 去掉了大量的游戏逻辑, 用以更好的展示 [Pinus](https://github.com/node-pinus/pinus) 框架的用法以及运作机制. 
 
 Treasures 很简单, 输入一个用户名后, 会随机得到一个游戏角色并进入游戏场景. 在游戏场景中地上会散落一些宝物, 每个宝物都有分数, 玩家操作游戏角色去捡起地上的宝物, 然后得到相应的分数. 
 
@@ -12,7 +12,7 @@ npm install -g pinus
 ```
 获取源码
 ```bash
-git clone https://github.com/NetEase/treasures.git
+git clone https://github.com/node-pinus/treasures.git
 ```
 安装 `npm` 依赖包（先进入项目目录）
 ```bash
@@ -28,9 +28,9 @@ pinus start
 ```
 在浏览器中访问 [http://localhost:3001](http://localhost:3001) 进入游戏.
 
-如有问题, 可以参照 [pinus快速使用指南](https://github.com/NetEase/pinus/wiki/pinus%E5%BF%AB%E9%80%9F%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
+如有问题, 可以参照 [pinus快速使用指南](https://github.com/node-pinus/pinus/wiki/pinus%E5%BF%AB%E9%80%9F%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
 
-也可以参照 [tutorial1 分布式聊天](https://github.com/NetEase/pinus/wiki/tutorial1--%E5%88%86%E5%B8%83%E5%BC%8F%E8%81%8A%E5%A4%A9)
+也可以参照 [tutorial1 分布式聊天](https://github.com/node-pinus/pinus/wiki/tutorial1--%E5%88%86%E5%B8%83%E5%BC%8F%E8%81%8A%E5%A4%A9)
 
 ##架构
 Treasures 分为 web-Server 和 game-Server 两部分. 
@@ -246,5 +246,5 @@ exp.playerLeave = function(args, cb) {
 
 
 ###6. 总结
-通过上述对游戏流程相关源代码的分析, 我们对Treasures的代码结构已经有了比较深入的认识. 上述流程也已基本涵盖使用Pinus框架进行游戏客户端/服务器端开发的相关方法, 如需继续深入了解此方面的内容请参考[LordOfPinus-介绍](https://github.com/NetEase/pinus/wiki/LordOfPinus-%E4%BB%8B%E7%BB%8D).
+通过上述对游戏流程相关源代码的分析, 我们对Treasures的代码结构已经有了比较深入的认识. 上述流程也已基本涵盖使用Pinus框架进行游戏客户端/服务器端开发的相关方法, 如需继续深入了解此方面的内容请参考[LordOfPinus-介绍](https://github.com/node-pinus/pinus/wiki/LordOfPinus-%E4%BB%8B%E7%BB%8D).
 

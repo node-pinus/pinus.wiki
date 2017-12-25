@@ -44,7 +44,7 @@ Pinus includes the following parts:
 #### Powerful
 
 * Many libraries and tools
-* Good reference materials: full docs, and [an open-source MMO RPG demo](https://github.com/NetEase/pinus/wiki/Introduction-to--Lord-of-Pinus)
+* Good reference materials: full docs, and [an open-source MMO RPG demo](https://github.com/node-pinus/pinus/wiki/Introduction-to--Lord-of-Pinus)
 
 ### 특징
 #### 빠름, 규모 가변적
@@ -87,21 +87,21 @@ The following are the advantages:
 
 ### How to develop with Pinus?
 With the following references, we can quickly familiar the Pinus development process:
-* [The architecture overview of pinus](https://github.com/NetEase/pinus/wiki/Architecture-overview-of-pinus)
-* [Quick start guide](https://github.com/NetEase/pinus/wiki/Quick-start-guide)
-* [Tutorial](https://github.com/NetEase/pinus/wiki/Tutorial)
-* [FAQ](https://github.com/NetEase/pinus/wiki/FAQ)
+* [The architecture overview of pinus](https://github.com/node-pinus/pinus/wiki/Architecture-overview-of-pinus)
+* [Quick start guide](https://github.com/node-pinus/pinus/wiki/Quick-start-guide)
+* [Tutorial](https://github.com/node-pinus/pinus/wiki/Tutorial)
+* [FAQ](https://github.com/node-pinus/pinus/wiki/FAQ)
 
 You can also learn from our MMO demo:
-* [An introduction to demo --- Lord of Pinus](https://github.com/NetEase/pinus/wiki/Introduction-to--Lord-of-Pinus)
+* [An introduction to demo --- Lord of Pinus](https://github.com/node-pinus/pinus/wiki/Introduction-to--Lord-of-Pinus)
 
 ### 어떻게 포멜로(Pinus)로 개발하나요?
 다음의 자료들을 통해 Pinus 개발 프로세스에 빠르게 적응할 수 있습니다:
 
-* [Pinus 아키텍쳐 개요](https://github.com/NetEase/pinus/wiki/Pinus-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EA%B0%9C%EC%9A%94)
-* [Quick start 가이드](https://github.com/NetEase/pinus/wiki/Quick-start-guide)
-* [튜토리얼](https://github.com/NetEase/pinus/wiki/Tutorial)
-* [FAQ](https://github.com/NetEase/pinus/wiki/FAQ)
+* [Pinus 아키텍쳐 개요](https://github.com/node-pinus/pinus/wiki/Pinus-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EA%B0%9C%EC%9A%94)
+* [Quick start 가이드](https://github.com/node-pinus/pinus/wiki/Quick-start-guide)
+* [튜토리얼](https://github.com/node-pinus/pinus/wiki/Tutorial)
+* [FAQ](https://github.com/node-pinus/pinus/wiki/FAQ)
 
 MMO 데모 또한 제공됩니다:
-* [데모 소개 --- Lord of Pinus](https://github.com/NetEase/pinus/wiki/Introduction-to--Lord-of-Pinus)
+* [데모 소개 --- Lord of Pinus](https://github.com/node-pinus/pinus/wiki/Introduction-to--Lord-of-Pinus)

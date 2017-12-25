@@ -23,6 +23,6 @@ The Game-server also can be divided into two different types: Front-end server a
 Backend Servers are mainly used to process the game logic, including various games server types. Such as area server, pathfinding server, chat server and so on.
 
 ## lordofpinus analysis
-* [Start process of lordofpinus] (https://github.com/NetEase/pinus/wiki/Start-process-for-lordofpinus)
-* [Code structure for lordofpinus] (https://github.com/NetEase/pinus/wiki/Lordofpinus-Code-architecture)
-* [Introduction to servers in lordofpinus] (https://github.com/NetEase/pinus/wiki/Introduction-to-servers-in-lordofpinus)
+* [Start process of lordofpinus] (https://github.com/node-pinus/pinus/wiki/Start-process-for-lordofpinus)
+* [Code structure for lordofpinus] (https://github.com/node-pinus/pinus/wiki/Lordofpinus-Code-architecture)
+* [Introduction to servers in lordofpinus] (https://github.com/node-pinus/pinus/wiki/Introduction-to-servers-in-lordofpinus)

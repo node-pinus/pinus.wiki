@@ -9,7 +9,7 @@ Pinus是基于node.js的高性能、分布式游戏服务器框架，通过一�
 使用npm(node包管理工具)全局安装pinus: 
 >npm install pinus -g（如果是apt-get安装的node，需要单独安装g++，node的版本建议为0.8系列）
 
-可以通过命令`git clone https://github.com/NetEase/pinus.git`下载源代码。
+可以通过命令`git clone https://github.com/node-pinus/pinus.git`下载源代码。
 
 # 使用方法
 
@@ -108,7 +108,7 @@ daemon模式运行项目需安装forever模块，安装命令：`npm install for
 管理控制台会对系统内存、cpu等信息搜集，请确保操作系统(linux)安装了sysstat工具集，参见命令`apt-get install sysstat`.
 
 ## 安装管理控制台
->git clone https://github.com/NetEase/pinus-admin-web.git
+>git clone https://github.com/node-pinus/pinus-admin-web.git
 
 >cd pinus-admin-web
 

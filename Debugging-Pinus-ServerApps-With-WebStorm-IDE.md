@@ -1,5 +1,5 @@
 With a powerful IDE, we build apps much faster. This also happens on debugging, the IDE can help us finding bugs much more accurately.
-Within this wiki page, I'll talk about how to debug [Chat of Pinus](https://github.com/NetEase/chatofpinus) (Pinus chat demo) with [JetBrain's WebStorm](http://www.jetbrains.com/webstorm/), the MONSTER of JavaScript IDE.
+Within this wiki page, I'll talk about how to debug [Chat of Pinus](https://github.com/node-pinus/chatofpinus) (Pinus chat demo) with [JetBrain's WebStorm](http://www.jetbrains.com/webstorm/), the MONSTER of JavaScript IDE.
 But if you would like to choose [Eclipse](http://www.eclipse.org/) or other IDEs, I wish this wiki could be also helpful.
 
 ## Preface
@@ -56,7 +56,7 @@ You may have noticed, `Configurations` not only have `Debug Config`, but also ha
 
 ## Prepare for Debugging
 ### 1 - Launch Both Web and Chat Servers
-If you have configured `Web` and `Chat` Running Config in the IDE, now you just to choose the each server from the dropdown menu. Then click [►] RUN Button. During the server is launching, the console at the bottom of IDE shows the output. You can check whether server started successfully. If you see words in RED, may the error occured. You can following the error information, google it, or just [submit NEW ISSUE](https://github.com/NetEase/pinus/issues/new), to find the solution.
+If you have configured `Web` and `Chat` Running Config in the IDE, now you just to choose the each server from the dropdown menu. Then click [►] RUN Button. During the server is launching, the console at the bottom of IDE shows the output. You can check whether server started successfully. If you see words in RED, may the error occured. You can following the error information, google it, or just [submit NEW ISSUE](https://github.com/node-pinus/pinus/issues/new), to find the solution.
 
 ![run, debug configuration](https://f.cloud.github.com/assets/1926860/306179/2d03b5e6-9672-11e2-929e-df99fc90104c.png)
 
@@ -66,7 +66,7 @@ Now again, choose the debug config `gate study` from the configuration dropdown 
 ![debugger has been connected](https://f.cloud.github.com/assets/1926860/306250/2c299dd6-9675-11e2-9861-b5096dcee5d2.png)
 
 ### 3 - Set a Breakpoint
-As we're going to study how `gate` works with `connector`. So open `app/servers/gate/handler/gateHandler.js`, in [line 30](https://github.com/NetEase/chatofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L30) , set a breakpoint here.
+As we're going to study how `gate` works with `connector`. So open `app/servers/gate/handler/gateHandler.js`, in [line 30](https://github.com/node-pinus/chatofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L30) , set a breakpoint here.
 
 ![breakpoint in gateHandler.js](https://f.cloud.github.com/assets/1926860/306168/b6d2c916-9671-11e2-93fe-99634c124810.png)
 
@@ -94,7 +94,7 @@ According to the other's console output of the browser. I saw the client has con
 
 Port `3014` is just point to the `gate` server, so just go on debugging.
 
-After several switches of breakpoints, I found route `gateHandler.queryEntry` finally executed the `next` function on [line 39](https://github.com/NetEase/chatofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L39).
+After several switches of breakpoints, I found route `gateHandler.queryEntry` finally executed the `next` function on [line 39](https://github.com/node-pinus/chatofpinus/blob/master/game-server/app/servers/gate/handler/gateHandler.js#L39).
 
     var res = dispatcher.dispatch(uid, connectors);
     next(null, {
@@ -105,7 +105,7 @@ After several switches of breakpoints, I found route `gateHandler.queryEntry` fi
 
 We can see the response `host` is assigned from `res.host`. Variable `res` comes from variable `connectors`. `connectors` is come from the configuration file `servers.json`.
 
-And [each server configuration](https://github.com/NetEase/chatofpinus/blob/master/game-server/config/servers.json#L4L6) in `connector` config group from config file `game-server/config/servers.json` has a key `host`. We can also see these hosts are `127.0.0.1`.
+And [each server configuration](https://github.com/node-pinus/chatofpinus/blob/master/game-server/config/servers.json#L4L6) in `connector` config group from config file `game-server/config/servers.json` has a key `host`. We can also see these hosts are `127.0.0.1`.
 
 ### Solve This Problem
 Now let's change these `127.0.0.1`s into our own ip address. Here I use mine, `192.168.1.61`. And relaunch the `Chat` server.

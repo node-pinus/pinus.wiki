@@ -137,4 +137,4 @@ http://masterIp:8889
 另外，开发人员也可以自行登录到各客户端通过参数根据主服务器生成的命令手工启动。<br/>
 
 ###其他
-详细的使用及完全的源代码请参考[工程](https://github.com/NetEase/pinus-robot) 
+详细的使用及完全的源代码请参考[工程](https://github.com/node-pinus/pinus-robot) 

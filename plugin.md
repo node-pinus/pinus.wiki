@@ -8,7 +8,7 @@ Pinus plugins are divided into two sections: **components** (required) and **eve
 
 ![plugin](http://pinus.netease.com/resource/documentImage/plugin.png)
 
-In Pinus, a component is a reusable factory where each instance provides a service. For more in-depth information on Pinus component architecture, see [What is a component](https://github.com/NetEase/pinus/wiki/Pinus-Framework-Reference).
+In Pinus, a component is a reusable factory where each instance provides a service. For more in-depth information on Pinus component architecture, see [What is a component](https://github.com/node-pinus/pinus/wiki/Pinus-Framework-Reference).
 
 Each plugin can have several components, and for each component developers can implement different life-cycle callbacks (e.g. `start`, `afterStart`, `stop`, etc.).
 

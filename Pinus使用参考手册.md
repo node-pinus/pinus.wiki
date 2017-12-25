@@ -239,7 +239,7 @@ app.configure('production|development', 'master', function() {
 
 现在监控指标包括cpu和memory两项，在每一个监控指标内可以有监控的服务器类型，例如chat：5，这样就表示chat类型的服务器的阈值为5%，当chat类型的服务器cpu的平均值超过5%后，系统将自动扩展服务器，服务器一次扩展的数量由increasement参数决定，例如increasement参数为1，则表示每次超过阈值后扩展1个服务器，扩展服务器的列表由用户指定，backup参数就是扩展的服务器列表；另外interval参数表示系统检测时间，单位是秒，例如interval: 15 * 1000表示系统每15秒检测一次相应的指标，如果超过该指标则进行相应的扩展。
 
-github地址： [pinus-scale-plugin](https://github.com/NetEase/pinus-scale-plugin)
+github地址： [pinus-scale-plugin](https://github.com/node-pinus/pinus-scale-plugin)
 
 ## pinus-sync-plugin
 ## pinus-data-plugin
@@ -291,7 +291,7 @@ var teamConf = app.get('dataService').get('team');
 
 上面代码中的`dir`即为需要监控的配置文件夹; `idx`为`所有`csv配置文件的主键列名(如:`team.csv`所示的`id`); `interval`为`fs.watchFile`函数测试其所监控文件改变的时间间隔, 单位为毫秒. 
 
-* 具体请参考[pinus-data-plugin](https://github.com/NetEase/pinus-data-plugin)和[pinus-data-plugin-demo](https://github.com/NetEase/pinus-data-plugin-demo)
+* 具体请参考[pinus-data-plugin](https://github.com/node-pinus/pinus-data-plugin)和[pinus-data-plugin-demo](https://github.com/node-pinus/pinus-data-plugin-demo)
 
 ## pinus-protobuf-plugin
 pinus自身支持自定义的protobuf,后来根据网友的需求希望能够支持[protobuf.js](https://github.com/dcodeIO/ProtoBuf.js)。
@@ -312,7 +312,7 @@ ProtoBuf.js本身支持json和proto两种格式的配置，考虑到之前pinus�
   "description": "Main app boot component",
   "dependencies": {
     "component/emitter":"master",
-    "NetEase/pinus-protocol": "master",
+    "node-pinus/pinus-protocol": "master",
     "pinusnode/pinus-decodeIO-protobuf": "master",
     "pinusnode/pinus-jsclient-websocket": "master",
     "component/jquery": "*"
@@ -362,7 +362,7 @@ pinus原有的protobuf和decodeIO-protobufjs不能同时使用，即不能同时
 
 考虑到与原有的protobuf保持一致，pinus 0.9版本中支持的decodeIO-protobuf同样采用serverProtos.json和clientProtos.json，不支持decodeIO-protobufjs中的*.proto格式，对于*.proto格式可以采用decodeIO-protobufjs提供的命令行工具转换成json格式。
 
-具体的使用示例可以参考[lordofpinus](https://github.com/NetEase/lordofpinus/tree/decodeIO_protobuf) decodeIO-protobuf分支。
+具体的使用示例可以参考[lordofpinus](https://github.com/node-pinus/lordofpinus/tree/decodeIO_protobuf) decodeIO-protobuf分支。
 
 # 基本依赖库说明
 ## pinus-admin
@@ -389,7 +389,7 @@ pinus原有的protobuf和decodeIO-protobufjs不能同时使用，即不能同时
 	bower install pinus-jsclient-socket.io
   ```
 
-  <strong>注意</strong>:关于低版本IE浏览器(如IE6,7,8),因为浏览器并不支持Uint16Array对象,所以无法使用[pinus-protocol](https://github.com/NetEase/pinus-protocol).可以直接使用JSON进行通讯.
+  <strong>注意</strong>:关于低版本IE浏览器(如IE6,7,8),因为浏览器并不支持Uint16Array对象,所以无法使用[pinus-protocol](https://github.com/node-pinus/pinus-protocol).可以直接使用JSON进行通讯.
   需要使用[pinus-jsclient-socket.io](https://github.com/gloomyzerg/pinus-jsclient-socket.io-bower)中的[pinus-client-ie.js](https://github.com/gloomyzerg/pinus-jsclient-socket.io-bower/blob/master/lib/pinus-client-ie.js)
   ```html
 	<script src="$PATH/socket.io-client.js"></script>
@@ -505,7 +505,7 @@ pinus原有的protobuf和decodeIO-protobufjs不能同时使用，即不能同时
 ## log4js.json
 # 其它
 ## 定时任务
-用户能够通过配置文件或者[pinus-cli](https://github.com/NetEase/pinus-cli)的命令addCron和removeCron对定时任务进行动态调度。
+用户能够通过配置文件或者[pinus-cli](https://github.com/node-pinus/pinus-cli)的命令addCron和removeCron对定时任务进行动态调度。
 定时任务是针对具体服务器而言，例如需要在chat服务器中配置定时任务：
 
 首先在game-server/app/servers/chat目录下增加cron目录，在game-server/app/servers/chat/cron目录下编写具体的执行的任务的代码chatCron.js，例如：
@@ -558,7 +558,7 @@ cron.sendMoney = function() {
 
 0 30 10 * * * 这就代表每天10:30执行相应任务；serverId是一个可选字段，如果有写该字段则该任务只在该服务器下执行，如果没有该字段则该定时任务在所有同类服务器中执行；action是具体执行任务方法，chatCron.sendMoney则代表执行game-server/app/servers/chat/cron/chatCron.js中的sendMoney方法。
 
-通过[pinus-cli](https://github.com/NetEase/pinus-cli)的addCron和removeCron命令可以动态地增加和删除定时任务，其中addCron的必要参数包括：id,action,time；removeCron的必要参数包括：id；serverId和serverType是两者选其一即可。例如：
+通过[pinus-cli](https://github.com/node-pinus/pinus-cli)的addCron和removeCron命令可以动态地增加和删除定时任务，其中addCron的必要参数包括：id,action,time；removeCron的必要参数包括：id；serverId和serverType是两者选其一即可。例如：
 
 ```
 
@@ -619,7 +619,7 @@ module.exports.afterStartAll = function(app) {
 ## 普通filter&全局filter
 ## 热更新
 ## 服务器连接认证机制
-服务器与master之间的连接需要进行认证以提高服务的安全性，目前在pinus-admin中提供了一个简单的服务器认证，可以看 [admin auth](https://github.com/NetEase/pinus-admin/blob/master/lib/util/utils.js#L117)   
+服务器与master之间的连接需要进行认证以提高服务的安全性，目前在pinus-admin中提供了一个简单的服务器认证，可以看 [admin auth](https://github.com/node-pinus/pinus-admin/blob/master/lib/util/utils.js#L117)   
 使用连接认证，需要在 config 目录下添加 adminServer.json 的文件  
 
 ```
@@ -638,7 +638,7 @@ module.exports.afterStartAll = function(app) {
 
 **type** 是serverType, **token** 是一个字符串，你可以自己生成  
 你可以通过自己定义的认证还是来完成认证的工作  
-具体情况可以参考 [admin auth server](https://github.com/NetEase/pinus-admin#server-master-auth) 
+具体情况可以参考 [admin auth server](https://github.com/node-pinus/pinus-admin#server-master-auth) 
 ## ssl支持
 考虑到安全性方面的问题，pinus 1.0版本中增加了对tls及wss协议的支持；在之前的pinus版本中，提供了hybridconnector和sioconnector；对于sioconnector,其底层使用的是socket.io，socket.io提供了包括websocket和长轮询等几种传输方式，其中websocket默认采用的ws协议，现在pinus支持wss协议，即用户可以在sioconnector中配置基于wss协议的websocket的通信方式；对于hybridconnector,提供包括原生socket的支持和websocket的支持，针对这两种方式，在pinus 1.0中提供了两种连接的安全版本即tls和wss,用户可以在使用hybridconnector时，采用安全级别较高的tls或者wss。
 

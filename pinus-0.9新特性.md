@@ -26,9 +26,9 @@ app.configure('production|development', function() {
 
 ```
 
-具体使用示例可以参考 [chatofpinus](https://github.com/NetEase/chatofpinus/tree/zmq) zmq分支
+具体使用示例可以参考 [chatofpinus](https://github.com/node-pinus/chatofpinus/tree/zmq) zmq分支
 
-[pinus-rpc-zeromq性能测试报告](https://github.com/NetEase/pinus/wiki/pinus-rpc-zeromq%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A)与原有的[pinus-rpc的性能测试报告](https://github.com/NetEase/pinus/wiki/pinus-rpc%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A)可以参考。
+[pinus-rpc-zeromq性能测试报告](https://github.com/node-pinus/pinus/wiki/pinus-rpc-zeromq%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A)与原有的[pinus-rpc的性能测试报告](https://github.com/node-pinus/pinus/wiki/pinus-rpc%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A)可以参考。
 
 
 ## pinus命令行改进
@@ -202,7 +202,7 @@ StoreManager.prototype.removeAll = function(key, cb) {
 
 在系统中如果是rpc单向依赖，也就是说系统中只有A类服务器发送rpc请求到B类服务器，没有B类服务器发送rpc请求到A类服务器，同时B类服务器是没有任何状态信息和实例化信息，这样B类服务器就可以在pinus 0.9版本中重启，且不会影响系统的正常运行。
 
-具体可以参考[chatofpinus](https://github.com/NetEase/chatofpinus) store分支。在chatofpinus中只有connector到chat服务器的单向rpc依赖，对于chat服务器有channel的实例存在，所以使用channel序列化接口将channel存储，所以需要使用到redis。
+具体可以参考[chatofpinus](https://github.com/node-pinus/chatofpinus) store分支。在chatofpinus中只有connector到chat服务器的单向rpc依赖，对于chat服务器有channel的实例存在，所以使用channel序列化接口将channel存储，所以需要使用到redis。
 
 操作步骤如下：
 
@@ -229,7 +229,7 @@ StoreManager.prototype.removeAll = function(key, cb) {
   "description": "Main app boot component",
   "dependencies": {
     "component/emitter":"master",
-    "NetEase/pinus-protocol": "master",
+    "node-pinus/pinus-protocol": "master",
     "pinusnode/pinus-decodeIO-protobuf": "master",
     "pinusnode/pinus-jsclient-websocket": "master",
     "component/jquery": "*"
@@ -285,7 +285,7 @@ pinus原有的protobuf和decodeIO-protobufjs不能同时使用，即不能同时
 考虑到与原有的protobuf保持一致，pinus 0.9版本中支持的decodeIO-protobuf同样采用serverProtos.json和clientProtos.json，不支持decodeIO-protobufjs中的*.proto格式，对于*.proto格式可以采用decodeIO-protobufjs提供的命令行工具转换成json格式。
 
 
-具体的使用示例可以参考[lordofpinus](https://github.com/NetEase/lordofpinus/tree/decodeIO_protobuf) decodeIO-protobuf分支。
+具体的使用示例可以参考[lordofpinus](https://github.com/node-pinus/lordofpinus/tree/decodeIO_protobuf) decodeIO-protobuf分支。
 
 ## pinus websocket支持自动重连
 

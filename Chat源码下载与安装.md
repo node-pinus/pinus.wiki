@@ -6,7 +6,7 @@
 
 源码在github上面，通过如下命令，获得：
 
-    $ git clone https://github.com/NetEase/chatofpinus-websocket.git
+    $ git clone https://github.com/node-pinus/chatofpinus-websocket.git
     $ git checkout tutorial-starter
 
 这个是很简单的应用，其代码结构如下图：

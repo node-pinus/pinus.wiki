@@ -17,7 +17,7 @@
 #### Powerful
 
 * Many libraries and tools
-* Good reference materials: full docs, and [an open-source MMO RPG demo](https://github.com/NetEase/pinus/wiki/Introduction-to--Lord-of-Pinus)
+* Good reference materials: full docs, and [an open-source MMO RPG demo](https://github.com/node-pinus/pinus/wiki/Introduction-to--Lord-of-Pinus)
 
 ### 특징
 #### 빠름, 규모 가변적
@@ -35,7 +35,7 @@
 #### 강함
 
 *   많은 라이브러리 및 도구
-*   좋은 참고 자료 : 전체 문서, 그리고 [오픈 소스 MMO RPG demo](https://github.com/NetEase/pinus/wiki/Introduction-to--Lord-of-Pinus)
+*   좋은 참고 자료 : 전체 문서, 그리고 [오픈 소스 MMO RPG demo](https://github.com/node-pinus/pinus/wiki/Introduction-to--Lord-of-Pinus)
 
 ### 왜 포멜로를 사용해야 하나요?
 빠르고, 규모가변적인, 실시간 게임 서버 개발은 쉬운 일이 아닙니다.
@@ -51,10 +51,10 @@
 ### 어떻게 포멜로(Pinus)로 개발하나요?
 다음의 자료들을 통해 Pinus 개발 프로세스에 빠르게 적응할 수 있습니다:
 
-* [Pinus 아키텍쳐 개요](https://github.com/NetEase/pinus/wiki/Pinus-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EA%B0%9C%EC%9A%94)
-* [Quick start 가이드](https://github.com/NetEase/pinus/wiki/Quick-start-guide)
-* [튜토리얼](https://github.com/NetEase/pinus/wiki/Tutorial)
-* [FAQ](https://github.com/NetEase/pinus/wiki/FAQ)
+* [Pinus 아키텍쳐 개요](https://github.com/node-pinus/pinus/wiki/Pinus-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EA%B0%9C%EC%9A%94)
+* [Quick start 가이드](https://github.com/node-pinus/pinus/wiki/Quick-start-guide)
+* [튜토리얼](https://github.com/node-pinus/pinus/wiki/Tutorial)
+* [FAQ](https://github.com/node-pinus/pinus/wiki/FAQ)
 
 MMO 데모 또한 제공됩니다:
-* [데모 소개 --- Lord of Pinus](https://github.com/NetEase/pinus/wiki/Introduction-to--Lord-of-Pinus)
+* [데모 소개 --- Lord of Pinus](https://github.com/node-pinus/pinus/wiki/Introduction-to--Lord-of-Pinus)

@@ -222,7 +222,7 @@ app.configure('production|development', 'connector', function(){
 Config for frontend sessionService. It can only be applied to frontend servers.
 
 ### singleSession
-* Desc: [According to the doc](https://github.com/NetEase/pinus/wiki/Backend-server), if set it to true, then it allows only one logged session for an user, when a new session is logging, the logged session will be kicked. **But from the codes, if set it to true, the logged session is kept, and the new session is denied.**
+* Desc: [According to the doc](https://github.com/node-pinus/pinus/wiki/Backend-server), if set it to true, then it allows only one logged session for an user, when a new session is logging, the logged session will be kicked. **But from the codes, if set it to true, the logged session is kept, and the new session is denied.**
 * Type: Boolean.
 * Default value: Not set which will be evaluated as false.
 

@@ -15,7 +15,7 @@ players concurrent access in one scene and shorten the response time to 200 mill
 
 ### Download source
 
-`git clone https://github.com/NetEase/lordofpinus.git`
+`git clone https://github.com/node-pinus/lordofpinus.git`
 
 ### Install dependencies
 

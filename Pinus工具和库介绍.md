@@ -10,7 +10,7 @@ pinus-cli是一个pinus服务器群的管理客户端，通过连接注册到mas
 
 * **pinus-robot**
 
-pinus-robot是一个用来对pinus游戏框架进行性能测试的工具，可以帮助开发者做一些压力测试，请参考[pinus-robot更详细的文档](https://github.com/NetEase/pinus/wiki/pinus-robot%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)
+pinus-robot是一个用来对pinus游戏框架进行性能测试的工具，可以帮助开发者做一些压力测试，请参考[pinus-robot更详细的文档](https://github.com/node-pinus/pinus/wiki/pinus-robot%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)
 
 * **pinus-daemon**
 
@@ -18,11 +18,11 @@ pinus-daemon 提供了一个 daemon 服务，可以用这个服务来进行分�
 
 * **pinus-admin-web**
 
-pinus-admin-web 是 pinus 框架中基于[pinus-admin](https://github.com/NetEase/pinus-admin)开发的web端监控的模块，可以通过 web 端的方式来对游戏服务器集群的运行状态，性能，日志等进行实时的监控。请参考[pinus-admin-web工具的使用](pinus-admin-web工具的使用)。
+pinus-admin-web 是 pinus 框架中基于[pinus-admin](https://github.com/node-pinus/pinus-admin)开发的web端监控的模块，可以通过 web 端的方式来对游戏服务器集群的运行状态，性能，日志等进行实时的监控。请参考[pinus-admin-web工具的使用](pinus-admin-web工具的使用)。
 
 * **pinus-sync**
 
-pinus-sync 模块是用来管理游戏进程中需要持久化的数据在内存与存储系统之间同步的。请参考[pinus sync 使用文档](https://github.com/NetEase/pinus/wiki/pinus-sync%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)
+pinus-sync 模块是用来管理游戏进程中需要持久化的数据在内存与存储系统之间同步的。请参考[pinus sync 使用文档](https://github.com/node-pinus/pinus/wiki/pinus-sync%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)
 
 * **pinus-protobuf**
 

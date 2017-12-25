@@ -426,7 +426,7 @@ The architecture diagram after scale up is as follow:
 ![multi chat](http://pinus.netease.com/resource/documentImage/multi_chat.png)
 
 ### Configure router
-When extended to multiple servers, we need to add different routing configurations for different types of servers.The code below is the chat server routing configuration, in order to reduce application's complexity, we just do hash processing on room name, the detailed description of the configuration can refer to[Reference configuration of app.js](https://github.com/NetEase/pinus/wiki/Reference-configuration-of-app.js)。Specific code is as follow：
+When extended to multiple servers, we need to add different routing configurations for different types of servers.The code below is the chat server routing configuration, in order to reduce application's complexity, we just do hash processing on room name, the detailed description of the configuration can refer to[Reference configuration of app.js](https://github.com/node-pinus/pinus/wiki/Reference-configuration-of-app.js)。Specific code is as follow：
 
 ### 라우터 구성하기
 멀티 서버로 확장 할때, 서버 타입을 구별하기 위해 다른 라우팅 설정을 추가해야 합니다. 아래 코드는 설정의 복잡함을 줄이기 위한 채팅 서버 라우팅 설정인데, 방 이름으로 해쉬 처리한 것입니다. 자세한 설정에 관한 설명은 Reference configuration of app.js 문서를 참조 하세요. 상세 코드는 아래 입니다:
@@ -452,7 +452,7 @@ app.configure('production|development', function() {
 
 # Source Code
 The tutorial source code can be obtained by using the following command:
->git clone https://github.com/NetEase/chatofpinus.git
+>git clone https://github.com/node-pinus/chatofpinus.git
 
 # 소스 코드
 튜토리얼 소스 코드는 아래 명령어 사용으로 얻을 수 있습니다.

@@ -33,10 +33,10 @@ Pinus provides client SDK for various platforms, including js, C, C#, Android, i
 Pinus는 현재 모든주요 플랫폼을 커버하는 js, C, C#, Android, iOS, Unity3D 등과 같은 다양한 플랫폼을 위한 클라이언트 SDK를 제공한다. Pinus의 통신 프로토콜은 열려있고 사용자 정의할 수 있기 때문에, 개발자들은 특별한 플랫폼을 제공하기 위해 그들의 통신 프로토콜을 사용자 정의 할수 있다. 그래서, Pinus는 클라이언트를 어떤 플랫폼에도 제공할 수 있다.
 
 * #### Demo 데모
-A framework requires powerful demos to show its features and demonstrate how to use it to developers. Pinus offers a chat demo that can run on all the major platforms, "treasures" that is simple game demo and its client is HTML5-based. Pinus also provides a big HTML5-based MMO game demo [Lordofpinus] (http://pinus.netease.com/lordofpinus/ "Lordofpinus") ([source code] (https://github.com/NetEase/lordofpinus "Lordofpinus source")) .
+A framework requires powerful demos to show its features and demonstrate how to use it to developers. Pinus offers a chat demo that can run on all the major platforms, "treasures" that is simple game demo and its client is HTML5-based. Pinus also provides a big HTML5-based MMO game demo [Lordofpinus] (http://pinus.netease.com/lordofpinus/ "Lordofpinus") ([source code] (https://github.com/node-pinus/lordofpinus "Lordofpinus source")) .
 
 프레임워크는 그것들의 특징을 보여주고, 개발자들에게 그것을 어떻게 사용하는지 설명하기위해 파워풀한 데모를 필요로한다. Pinus는 모든 주요 플랫폼에서 실행할 수 있는 chat 데모를 제공한다. "treasures"라는 간단한 게임 데모는 클라이언트가 HTML5로 바탕으로 되어있다. Pinus는 강력한 HTML5를 바탕으로 된 MMO 게임 데모 [Lordofpinus]를 제공한다.
-(http://pinus.netease.com/lordofpinus/ "Lordofpinus") ([source code] (https://github.com/NetEase/lordofpinus "Lordofpinus source")) .
+(http://pinus.netease.com/lordofpinus/ "Lordofpinus") ([source code] (https://github.com/node-pinus/lordofpinus "Lordofpinus source")) .
 
 Why Pinus? 왜 Pinus 인가?
 ==================
@@ -62,10 +62,10 @@ Following micro module principle of node.js, pinus itself is a small core, all t
 Node.js의 마이크로 단위의 원리에 따라, Pinus 자체가 작은 코어, 모든 컴포넌트, 라이브러리, 도구가 NPM 모듈일 수 있으며 프레임워크를 확장하는데 사용될 수 있고, 그것들 모두 느슨한 결합으로 다른것들에 연결한다. third-party들은 그들의 요구에 따라 사용자정의 할 수 있고, Pinus에 통합 할 수 있다.
 
 * #### Complete Demo and Documentation
-Pinus provides all its documentation and a complete and powerful open source MMO game demo - [Lordofpinus] (http://pinus.netease.com/lordofpinus/ "Lord of pinus online") ([Source Code](https://github.com/NetEase/lordofpinus "Lordofpinus source " )), which is implemented by more than 10,000 lines source code written in javascript, so developers can always learn its design and development ideas from the demo.
+Pinus provides all its documentation and a complete and powerful open source MMO game demo - [Lordofpinus] (http://pinus.netease.com/lordofpinus/ "Lord of pinus online") ([Source Code](https://github.com/node-pinus/lordofpinus "Lordofpinus source " )), which is implemented by more than 10,000 lines source code written in javascript, so developers can always learn its design and development ideas from the demo.
 
 완료된 데모와 문서
-Pinus는 그것들의 모든 문서와 10,000줄 이상의 자바스크립트 소스코드로 작성한 완성된 파워풀한 오픈 소스 MMO game 데모를 제공한다. - [Lordofpinus] (http://pinus.netease.com/lordofpinus/ "Lord of pinus online") ([Source Code](https://github.com/NetEase/lordofpinus "Lordofpinus source " )). 그래서 개발자는 언제나 그 데모로부터 디자인과 개발 아이디어를 배울 수 있다. 
+Pinus는 그것들의 모든 문서와 10,000줄 이상의 자바스크립트 소스코드로 작성한 완성된 파워풀한 오픈 소스 MMO game 데모를 제공한다. - [Lordofpinus] (http://pinus.netease.com/lordofpinus/ "Lord of pinus online") ([Source Code](https://github.com/node-pinus/lordofpinus "Lordofpinus source " )). 그래서 개발자는 언제나 그 데모로부터 디자인과 개발 아이디어를 배울 수 있다. 
 
 Pinus Positioning Pinus의 위치
 =====================

@@ -22,7 +22,7 @@ MySQL, Redis, File: They perform user custom synchronization methods according t
  
 ## Installation
 npm install pinus-sync-plugin <br/>
-Note: Currently, pinus-sync module is encapsulated in the [pinus-sync-plugin](https://github.com/NetEase/pinus-sync-plugin).
+Note: Currently, pinus-sync module is encapsulated in the [pinus-sync-plugin](https://github.com/node-pinus/pinus-sync-plugin).
  
 ## Example of use
 ### To use pinus-sync-plugin 
@@ -135,5 +135,5 @@ The "AOF" logging function is off by default in the module. If you want to open,
 If you need support transactions operation, it should be dependent on the persistence layer's built-in transaction model to guarantee. 
  
 ## Others 
-More detailed example, please refer to the module [source](https://github.com/NetEase/pinus-sync) and [GameDemo](https://github.com/NetEase/lordofpinus). 
+More detailed example, please refer to the module [source](https://github.com/node-pinus/pinus-sync) and [GameDemo](https://github.com/node-pinus/lordofpinus). 
 

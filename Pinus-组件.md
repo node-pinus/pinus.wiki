@@ -1,8 +1,8 @@
 #Pinus组件
 
-组件（component）是纳入服务器生命周期管理的服务单元。Pinus服务器启动的过程实际上就是加载和启动一些列组件的过程（更多关于组件的细节请参考[这里](https://github.com/NetEase/pinus/wiki/Pinus-Framework#-6)）。Pinus框架内部提供了一系列的组件，并默认在启动过程中加载并启动它们，以提供Pinus中所需的各项服务。本文档将介绍这些内置组件的作用，以及开发者如何对这些组件进行配置。但对于一些不稳定的特性和配置选项暂时先隐藏。
+组件（component）是纳入服务器生命周期管理的服务单元。Pinus服务器启动的过程实际上就是加载和启动一些列组件的过程（更多关于组件的细节请参考[这里](https://github.com/node-pinus/pinus/wiki/Pinus-Framework#-6)）。Pinus框架内部提供了一系列的组件，并默认在启动过程中加载并启动它们，以提供Pinus中所需的各项服务。本文档将介绍这些内置组件的作用，以及开发者如何对这些组件进行配置。但对于一些不稳定的特性和配置选项暂时先隐藏。
 
-Pinus内置组件的代码放置在[lib/components/](https://github.com/NetEase/pinus/tree/master/lib/components)目录下。它们当中大部分充当一个包装器角色，将Pinus框架内部的服务包装后，使之纳入容器的生命周期管理并暴露给外界使用。
+Pinus内置组件的代码放置在[lib/components/](https://github.com/node-pinus/pinus/tree/master/lib/components)目录下。它们当中大部分充当一个包装器角色，将Pinus框架内部的服务包装后，使之纳入容器的生命周期管理并暴露给外界使用。
 
 ##Pinus组件配置
 
@@ -61,7 +61,7 @@ app.set('channelConfig', {
 	* host - 监听的host名
 	* opts - 额外初始化参数
 	
-目前Pinus提供两个connector的实现：`sioconnector`和`hybridconnector`。关于这两个connector的更多信息请参考[Pinus 0.3新特性](https://github.com/NetEase/pinus/wiki/Pinus-0.3%E6%96%B0%E7%89%B9%E6%80%A7#1-)。
+目前Pinus提供两个connector的实现：`sioconnector`和`hybridconnector`。关于这两个connector的更多信息请参考[Pinus 0.3新特性](https://github.com/node-pinus/pinus/wiki/Pinus-0.3%E6%96%B0%E7%89%B9%E6%80%A7#1-)。
 
 ###dictionary
 
@@ -132,7 +132,7 @@ var routeFn = function(session, msg, app, cb) {
 
 提供远程服务暴露服务。根据当前服务器类型，加载对应`remote/`目录下的服务器代码，并根据配置的端口将远程服务暴露出来。该模块启动后，其他服务器即可连接配置的端口，向当前服务器发起rpc调用。
 
-更多关于`pinus-rpc`的使用细节，请参考[这里](https://github.com/NetEase/pinus-rpc)。
+更多关于`pinus-rpc`的使用细节，请参考[这里](https://github.com/node-pinus/pinus-rpc)。
 
 ###server
 
@@ -185,4 +185,4 @@ module.exports = {
 app.get('sync').exec('bagSync.updateBag', player.bag.id, player.bag);
 ```
 
-更多关于`pinus-sync`的使用细节，请参考[这里](https://github.com/NetEase/pinus-sync)。
+更多关于`pinus-sync`的使用细节，请参考[这里](https://github.com/node-pinus/pinus-sync)。

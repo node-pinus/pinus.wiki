@@ -1,4 +1,4 @@
-LordOfPinus的启动流程采用了Pinus中的启动模式. 在阅读下面内容前, 请先阅读[pinus启动流程](https://github.com/NetEase/pinus/wiki/pinus%E5%90%AF%E5%8A%A8%E6%B5%81%E7%A8%8B).
+LordOfPinus的启动流程采用了Pinus中的启动模式. 在阅读下面内容前, 请先阅读[pinus启动流程](https://github.com/node-pinus/pinus/wiki/pinus%E5%90%AF%E5%8A%A8%E6%B5%81%E7%A8%8B).
 
 app.js是LordOfPinus的入口, 主要负责所有服务器的配置, 以及组件的加载和启动. LordOfPinus的启动主要分为两步：启动master服务器, 再由master服务器分别启动其他服务器. 
 

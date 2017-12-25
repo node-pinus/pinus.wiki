@@ -1,7 +1,7 @@
-在pinus 0.7版本中，增加了用户自定义定时任务功能，用户能够在不同服务器中动态地增删定时任务；根据网友的建议，在0.7版中增加了全局filter的功能，用户能够在前端服务器对请求进行统一处理；另外新版中增加了事务的机制，提供了一个简单的事务方法，包括条件方法和处理方法；其它新特性还包括[pinus-cli](https://github.com/NetEase/pinus-cli)的命令自动补全功能。
+在pinus 0.7版本中，增加了用户自定义定时任务功能，用户能够在不同服务器中动态地增删定时任务；根据网友的建议，在0.7版中增加了全局filter的功能，用户能够在前端服务器对请求进行统一处理；另外新版中增加了事务的机制，提供了一个简单的事务方法，包括条件方法和处理方法；其它新特性还包括[pinus-cli](https://github.com/node-pinus/pinus-cli)的命令自动补全功能。
 
 ##定时任务
-用户能够通过配置文件或者[pinus-cli](https://github.com/NetEase/pinus-cli)的命令addCron和removeCron对定时任务进行动态调度。
+用户能够通过配置文件或者[pinus-cli](https://github.com/node-pinus/pinus-cli)的命令addCron和removeCron对定时任务进行动态调度。
 定时任务是针对具体服务器而言，例如需要在chat服务器中配置定时任务：
 
 首先在game-server/app/servers/chat目录下增加cron目录，在game-server/app/servers/chat/cron目录下编写具体的执行的任务的代码chatCron.js，例如：
@@ -54,7 +54,7 @@ cron.sendMoney = function() {
 
 0 30 10 * * * 这就代表每天10:30执行相应任务；serverId是一个可选字段，如果有写该字段则该任务只在该服务器下执行，如果没有该字段则该定时任务在所有同类服务器中执行；action是具体执行任务方法，chatCron.sendMoney则代表执行game-server/app/servers/chat/cron/chatCron.js中的sendMoney方法。
 
-通过[pinus-cli](https://github.com/NetEase/pinus-cli)的addCron和removeCron命令可以动态地增加和删除定时任务，其中addCron的必要参数包括：id,action,time；removeCron的必要参数包括：id；serverId和serverType是两者选其一即可。例如：
+通过[pinus-cli](https://github.com/node-pinus/pinus-cli)的addCron和removeCron命令可以动态地增加和删除定时任务，其中addCron的必要参数包括：id,action,time；removeCron的必要参数包括：id；serverId和serverType是两者选其一即可。例如：
 
 ```
 addCron id=8 'time=0 30 11 * * *' action=chatCron.sendMoney serverId=chat-server-3
@@ -111,7 +111,7 @@ app.configure('production|development', function() {
 ```
 
 ##pinus-cli自动提示
-在最新版本的pinus-cli中提供命令自动补全的功能，具体可以参考[pinus-cli](https://github.com/NetEase/pinus-cli)。
+在最新版本的pinus-cli中提供命令自动补全的功能，具体可以参考[pinus-cli](https://github.com/node-pinus/pinus-cli)。
 
 ##pinus 部分术语改名
 

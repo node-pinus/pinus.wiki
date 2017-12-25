@@ -169,10 +169,10 @@ app.load ([name], comp, [opts])
 
 Further more, pinus also support plugin, which is based on component. Plugin is an independent npm module. With plugin, programmers can extend the framework very easy without any influences to the framework core. Pinus provides some built-in plugin as follows: 
 
-+ [pinus-sync-plugin](https://github.com/NetEase/pinus-sync-plugin)：data synchronization plugin, based on [pinus-sync](https://github.com/NetEase/pinus-sync).
-+ [pinus-globalchannel-plugin](https://github.com/NetEase/pinus-globalchannel-plugin)：gloableChannel plugin, based on redis.
-+ [pinus-status-plugin](https://github.com/NetEase/pinus-status-plugin)：user online status plugin, based on redis.
-+ [pinus-masterha-plugin](https://github.com/NetEase/pinus-masterha-plugin)：master availability plugin, based on zookeeper.
++ [pinus-sync-plugin](https://github.com/node-pinus/pinus-sync-plugin)：data synchronization plugin, based on [pinus-sync](https://github.com/node-pinus/pinus-sync).
++ [pinus-globalchannel-plugin](https://github.com/node-pinus/pinus-globalchannel-plugin)：gloableChannel plugin, based on redis.
++ [pinus-status-plugin](https://github.com/node-pinus/pinus-status-plugin)：user online status plugin, based on redis.
++ [pinus-masterha-plugin](https://github.com/node-pinus/pinus-masterha-plugin)：master availability plugin, based on zookeeper.
 
 
 

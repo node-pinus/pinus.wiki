@@ -7,11 +7,11 @@ Pinus 0.6 introduces plugin mechanism, and we make globalChannel and zookeeper a
 
 ## Interactive command-line tool
 
-In order to make servers' maintenance much easier, we provide an interactive command-line tool. The detail information can be referred to [pinus-cli](https://github.com/NetEase/pinus-cli)  
+In order to make servers' maintenance much easier, we provide an interactive command-line tool. The detail information can be referred to [pinus-cli](https://github.com/node-pinus/pinus-cli)  
 
 ## Server connection authorization  
 server connect to master with authorization  
-pinus-admin provides a simple auth function in [pinus-admin auth](https://github.com/NetEase/pinus-admin/blob/master/lib/util/utils.js#L117)  
+pinus-admin provides a simple auth function in [pinus-admin auth](https://github.com/node-pinus/pinus-admin/blob/master/lib/util/utils.js#L117)  
 developers can provide self-defined auth in pinus by  
 in master server
 ```javascript
@@ -56,7 +56,7 @@ when using in pinus, you should fill all your servers with type:token
 
 ## Plugin
 
-In order to make the developers customize the framework, we introduces the plugin mechanism to pinus. The detail information can be referred to [plugin](https://github.com/NetEase/pinus/wiki/plugin%E6%96%87%E6%A1%A3).
+In order to make the developers customize the framework, we introduces the plugin mechanism to pinus. The detail information can be referred to [plugin](https://github.com/node-pinus/pinus/wiki/plugin%E6%96%87%E6%A1%A3).
 
 ## Connections encryption
 
@@ -128,7 +128,7 @@ We have toobusy module to protect servers from overload in pinus, and in new edi
 In distributed environment, there exists situations that servers(not master) disconnect from intranet. When the server recovers from disconnecting, it would also has problems for the whole system. So we have solved this problem in pinus 0.6.
 
 ## Daemon start mode
-We provide [pinus-daemon](https://github.com/NetEase/pinus-daemon) for pinus services to deploy better in distributed enviroment, besides, pinus-daemon provides rpc debug log collector to sync log files to mongodb. The detail information can refer to [pinus-daemon](https://github.com/NetEase/pinus-daemon)
+We provide [pinus-daemon](https://github.com/node-pinus/pinus-daemon) for pinus services to deploy better in distributed enviroment, besides, pinus-daemon provides rpc debug log collector to sync log files to mongodb. The detail information can refer to [pinus-daemon](https://github.com/node-pinus/pinus-daemon)
 
 ## Updated logger
 
@@ -136,7 +136,7 @@ we update new version of logger.
 - logger supports prefix appended ahead of log, prefix can be filename, serverId, host etc  
 - logger support output line in debug environment  
 - in pinus, logger will output to appender named by **pinus**  
-The detail information can refer to [pinus-daemon](https://github.com/NetEase/pinus-logger) 
+The detail information can refer to [pinus-daemon](https://github.com/node-pinus/pinus-logger) 
 
 ## pinus-protobuf provides support for rootMsg defined protos  
 ```

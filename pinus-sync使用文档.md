@@ -155,4 +155,4 @@ var stop = function(cb) {
 
 
 ##其他
-更详细的示例，请参考库的[源代码](https://github.com/NetEase/pinus-sync)与[游戏DEMO](https://github.com/NetEase/lordofpinus)。
+更详细的示例，请参考库的[源代码](https://github.com/node-pinus/pinus-sync)与[游戏DEMO](https://github.com/node-pinus/lordofpinus)。
