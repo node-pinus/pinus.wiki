@@ -67,57 +67,57 @@
 ##### 1. Multiple roles in multiprocess fight at the same time (up to 486 characters in area3 scene at the same time)
 * We launch a client process on each of 9 cloud hosts. A proxy is running on each client process. Each agent is responsible for 55 characters. So there will be 495 characters login game. 9 client proxies act concurrently. Each proxy launches a role login operation every 2 seconds. Eventually, there will be 486 roles in area3 scene at the same time. The role which logined successfully launches an attack (the target is other role or monster nearby) or pick up item every 2~5 seconds. The success rate of attack is 98.29%. As shown below: 
  
-![attack-1](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/1.jpg)
-![attack-2](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/2.jpg)
+![attack-1](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/1.jpg)
+![attack-2](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/2.jpg)
 
  
 * Each character spawn randomly distributed in 15 points, as shown below:
  
-![attack-3](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/3.jpg)
-![attack-4](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/4.jpg)
+![attack-3](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/3.jpg)
+![attack-4](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/4.jpg)
  
 * After logined successfully, 486 characters began to attack targets. Server and pinus16's top is: 
  
-![attack-5](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/5.jpg)
+![attack-5](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/5.jpg)
 
 * When the test is completed, server and pinus16's top is:
 
-![attack-6](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/6.jpg)
+![attack-6](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/6.jpg)
  
 * In the process of the testing, server's status is: 
 
-![attack-7](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/7.jpg)
-![attack-8](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/8.jpg)
-![attack-9](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/9.jpg)
-![attack-10](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/10.jpg)
+![attack-7](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/7.jpg)
+![attack-8](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/8.jpg)
+![attack-9](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/9.jpg)
+![attack-10](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/10.jpg)
 
 ***
 
 ##### 2. Multiple roles in multi-process walk at the same time (up to 800 characters in area3 scene at the same time)
 * We launch a client process on each of 9 cloud hosts. A proxy is running on each client process. Each agent is responsible for 90 characters. So there will be 810 characters in game. 9 client proxies act concurrently. Each proxy launches a role login operation every 2 seconds. Eventually, there will be 800 roles in area3 scene at the same time. The role which logined successfully launches an move every 2~5 seconds. The success rate of move is 99.95%. As shown below: 
 
-![move-1](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/1.jpg)
-![move-2](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/2.jpg)
+![move-1](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/1.jpg)
+![move-2](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/2.jpg)
  
 * 800 characters spawned randomly distributed in 15 points on the map. Every character's movement operating is regular. 8 times movements are an action cycle. Each step is a random value(1~walkSpeed). After 8 times movements, the character can be roughly back to the beginning point. The purpose of doing so is to try to define a character in the vicinity of its birth. So that all characters were distributed evenly over the whole map as far as possible. As shown below: 
  
-![move-3](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/3.jpg)
-![move-4](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/4.jpg)
+![move-3](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/3.jpg)
+![move-4](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/4.jpg)
 
 * After logined successfully, 800 characters began to move targets. Server and pinus16's top is: 
  
-![move-5](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/5.jpg)
+![move-5](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/5.jpg)
  
 * When the test is completed, server and pinus16's top is:
  
-![move-6](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/6.jpg)
+![move-6](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/6.jpg)
  
 * In the process of the testing, server's status is: 
  
-![move-7](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/7.jpg)
-![move-8](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/8.jpg)
-![move-9](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/9.jpg)
-![move-10](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/10.jpg)
+![move-7](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/7.jpg)
+![move-8](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/8.jpg)
+![move-9](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/9.jpg)
+![move-10](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/10.jpg)
 
 ***
  
@@ -125,29 +125,29 @@
 
 * We launch a client process on each of 9 cloud hosts. A proxy is running on each client process. Each agent is responsible for 63 characters. So there will be 567 characters login game. 9 client proxies act concurrently. Each proxy launches a role login operation every 2 seconds. Eventually, there will be 558 roles in area3 scene at the same time. The role which logined successfully launches an attack(50%) or move(50%) every 2~5 seconds. The success rate of attack is 99.50%. The success rate of move is 99.57%. As shown below: 
 
-![both-1](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/1.jpg)
-![both-2](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/2.jpg)
-![both-3](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/3.jpg)
+![both-1](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/1.jpg)
+![both-2](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/2.jpg)
+![both-3](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/3.jpg)
  
 * 558 characters spawned randomly distributed in 15 points on the map. The target which is attacked is other role or monster nearby. Every character's movement operating is regular. 8 times movements are an action cycle. Each step is a random value(1~walkSpeed). After 8 times movements, the character can be roughly back to the beginning point. The purpose of doing so is to try to define a character in the vicinity of its birth. So that all characters were distributed evenly over the whole map as far as possible. As shown below: 
 
-![both-4](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/4.jpg)
-![both-5](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/5.jpg)
+![both-4](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/4.jpg)
+![both-5](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/5.jpg)
  
 * After logined successfully, 558 characters began to attack or move. Server and pinus16's top is: 
  
-![both-6](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/6.jpg)
+![both-6](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/6.jpg)
  
 * When the test is completed, server and pinus16's top is:
  
-![both-7](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/7.jpg)
+![both-7](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/7.jpg)
  
 * In the process of the testing, server's status is: 
  
-![both-8](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/8.jpg)
-![both-9](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/9.jpg)
-![both-10](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/10.jpg)
-![both-11](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/11.jpg)
+![both-8](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/8.jpg)
+![both-9](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/9.jpg)
+![both-10](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/10.jpg)
+![both-11](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/11.jpg)
 
 ***
 

@@ -13,7 +13,7 @@ Both of the message layer and package layer could be replaced independently sinc
 The layers of Pinus protocol is as below:
 
 <center>
-![Pinus Protocol](http://pinus.netease.com/resource/documentImage/protocol/Data transport.png)
+![Pinus Protocol](http://pomelo.netease.com/resource/documentImage/protocol/Data transport.png)
 </center>
 
 ###Pinus Package
@@ -35,7 +35,7 @@ Body contains the binary payload of the package.
 The format of package:
 
 <center>
-![pinus package](http://pinus.netease.com/resource/documentImage/pinus-package.png)
+![pinus package](http://pomelo.netease.com/resource/documentImage/pinus-package.png)
 </center>
 
 + type - package type, one byte
@@ -99,7 +99,7 @@ A handshake response is as following:
 The process flow of handshake as below:
 
 <center>
-![handshake](http://pinus.netease.com/resource/documentImage/pinus-handshake.png)
+![handshake](http://pomelo.netease.com/resource/documentImage/pinus-handshake.png)
 </center>
 
 ####Heartbeat
@@ -109,7 +109,7 @@ The length of heartbeat package is 0 and the body is empty.
 The process flow of heartbeat as below:
 
 <center>
-![heartbeat](http://pinus.netease.com/resource/documentImage/pinus-heartbeat.png)
+![heartbeat](http://pomelo.netease.com/resource/documentImage/pinus-heartbeat.png)
 </center>
 
 Congiure the heartbeat interval in server. And server would fire the first heartbeat after handshake. And then both of server and client delays a heartbeat interval and then sends a heartbeat request to the other after receiving a heartbeat request.
@@ -133,7 +133,7 @@ The Pinus Message protocol is used to build the message head, which includes mes
 Message head is composed by three parts: flag, message id, route, as in the image below. 
 
 <center>
-![Message Head](http://pinus.netease.com/resource/documentImage/protocol/MessageHead.png)
+![Message Head](http://pomelo.netease.com/resource/documentImage/protocol/MessageHead.png)
 </center>
 
 Flag is used to identify the message type and other information. Message id is a unique id for the message, used in the request/response mode. Message route is used to find idnetify the handler of the message, used at request/response mode and server publish mode.
@@ -143,7 +143,7 @@ As in the above picture, the flag field is necessary for message head, it will o
 Flag field always at the first byte of message head, it's content is as follow:
 
 <center>
-![flag](http://pinus.netease.com/resource/documentImage/protocol/MessageFlag.png)
+![flag](http://pomelo.netease.com/resource/documentImage/protocol/MessageFlag.png)
 </center>
 
 In pinus 0.3, we only used 4 bits of the flag field, and the 4 bits can be divided into two parts: message type field for 3 bits and route compression flag for 1 bit.
@@ -155,20 +155,20 @@ In pinus 0.3, we only used 4 bits of the flag field, and the 4 bits can be divid
 The value of the message type filed represent the kinds of different messages, as in the follow form:
 
 <center>
-![Message Type](http://pinus.netease.com/resource/documentImage/protocol/MessageType.png)
+![Message Type](http://pomelo.netease.com/resource/documentImage/protocol/MessageType.png)
 </center>
 
 And different message type may have different message head, as in the follow picture :
 
 <center>
-![Message Head Content](http://pinus.netease.com/resource/documentImage/protocol/MessageHeadContent.png)
+![Message Head Content](http://pomelo.netease.com/resource/documentImage/protocol/MessageHeadContent.png)
 </center>
 
 #####Route field
 We use the route flag in the flag field to identify if the route is compressed, where 1 means a compressed route and 1 means no compressed. The contents of different route are as follow :  
 
 <center>
-![Message Type](http://pinus.netease.com/resource/documentImage/protocol/MessageRoute.png)
+![Message Type](http://pomelo.netease.com/resource/documentImage/protocol/MessageRoute.png)
 </center>
 
 As we can see in the above picture:

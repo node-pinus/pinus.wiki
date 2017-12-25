@@ -8,7 +8,7 @@ Pinus的二进制协议包含两层编码：package和message。Message层主要
 Pinus协议层的结构如下图所示：
 
 <center>
-![Pinus Protocol](http://pinus.netease.com/resource/documentImage/protocol/Data transport.png)
+![Pinus Protocol](http://pomelo.netease.com/resource/documentImage/protocol/Data transport.png)
 </center>
 
 ###Pinus Package
@@ -20,7 +20,7 @@ Package协议主要用来封装在面向连接的二进制流的通讯协议（�
 Package分为header和body两部分。Header描述package包的类型和包的长度，body则是需要传输的数据内容。具体格式如下：
 
 <center>
-![pinus package](http://pinus.netease.com/resource/documentImage/pinus-package.png)
+![pinus package](http://pomelo.netease.com/resource/documentImage/pinus-package.png)
 </center>
 
 + type - package类型，1个byte，取值如下。
@@ -81,7 +81,7 @@ Package分为header和body两部分。Header描述package包的类型和包的�
 握手的流程如下：
 
 <center>
-![handshake](http://pinus.netease.com/resource/documentImage/pinus-handshake.png)
+![handshake](http://pomelo.netease.com/resource/documentImage/pinus-handshake.png)
 </center>
 
 当底层连接建立后，客户端向服务器发起握手请求，并附带必要的数据。服务器检验握手数据后，返回握手响应。如果握手成功，客户端向服务器发送一个握手ack，握手阶段至此成功结束。
@@ -93,7 +93,7 @@ Package分为header和body两部分。Header描述package包的类型和包的�
 心跳的流程如下：
 
 <center>
-![heartbeat](http://pinus.netease.com/resource/documentImage/pinus-heartbeat.png)
+![heartbeat](http://pomelo.netease.com/resource/documentImage/pinus-heartbeat.png)
 </center>
 
 服务器可以配置心跳时间间隔。当握手结束后，服务器发起第一个心跳。服务器和客户端收到心跳包后，延迟心跳间隔的时间后再向对方发送一个心跳包。
@@ -115,7 +115,7 @@ Message 协议的主要作用是封装消息头，包括route和消息类型两�
 消息头分为三部分，flag，message id，route。如下图所示：
 
 <center>
-![Message Head](http://pinus.netease.com/resource/documentImage/protocol/MessageHead.png)
+![Message Head](http://pomelo.netease.com/resource/documentImage/protocol/MessageHead.png)
 </center>
 
 从上图可以看出，Pinus消息头是可变的，会根据具体的消息类型和内容而改变。其中，flag位是必须的，占用一个byte，它决定了后面的消息类型和内容的格式。message id和route则是可选的，具体的长度要根据实际内容和flag来决定。
@@ -123,7 +123,7 @@ Message 协议的主要作用是封装消息头，包括route和消息类型两�
 Flag占用Message头的第一个byte，其内容如下
 
 <center>
-![flag](http://pinus.netease.com/resource/documentImage/protocol/MessageFlag.png)
+![flag](http://pomelo.netease.com/resource/documentImage/protocol/MessageFlag.png)
 </center>
 
 现在只用到了其中的4个bit，这四个bit包括两部分，占用3个bit的message type字段和占用1个bit的route标识，其中：
@@ -135,20 +135,20 @@ Flag占用Message头的第一个byte，其内容如下
 Message type与消息类型的关系如下表：
 
 <center>
-![Message Type](http://pinus.netease.com/resource/documentImage/protocol/MessageType.png)
+![Message Type](http://pomelo.netease.com/resource/documentImage/protocol/MessageType.png)
 </center>
 
 不同的消息类型对应着不同的消息头，具体的对应关系如下图：
 
 <center>
-![Message Head Content](http://pinus.netease.com/resource/documentImage/protocol/MessageHeadContent.png)
+![Message Head Content](http://pomelo.netease.com/resource/documentImage/protocol/MessageHeadContent.png)
 </center>
 
 #####Route标志位
 route主要分为压缩和未压缩两种，由flag的最后一位（route位）指定，当flag中的route标志为0时，表示未压缩的route，为1则表示是压缩route。route通过系统生成和用户自定义的字典进行压缩，具体内容见（pinus压缩协议-字典压缩）。
 
 <center>
-![Message Type](http://pinus.netease.com/resource/documentImage/protocol/MessageRoute.png)
+![Message Type](http://pomelo.netease.com/resource/documentImage/protocol/MessageRoute.png)
 </center>
 
 上图是不同的flag标志对应的route字段的内容：

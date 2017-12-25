@@ -112,7 +112,7 @@ The relationship between the servers, as the following diagram:
 * 1개의 `gate` 서버는 `connector` 서버들의 연결을 처리하는 로드 밸런싱에 주로 사용 됩니다.
 * 1개의 `area` 서버는 게임 화면과 게임 로직을 만듭니다. 
 
-![treasure-arch](http://pinus.netease.com/resource/documentImage/treasure-arch.png)
+![treasure-arch](http://pomelo.netease.com/resource/documentImage/treasure-arch.png)
 
 ##Source code analysis
 Analyzed the code by the flow of the game.

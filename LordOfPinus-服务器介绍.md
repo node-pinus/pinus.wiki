@@ -2,7 +2,7 @@
 
 LordOfPinus采用分布式的设计, 服务端是由一个服务器集群组成的, 包括：多台场景服务器, 一台或多台寻路服务器, 聊天服务器, 副本/组队服务器, 全局服务器, 长连接服务器等. 
 
-![backend server](http://pinus.netease.com/resource/documentImage/lordofpinus/servers.png)
+![backend server](http://pomelo.netease.com/resource/documentImage/lordofpinus/servers.png)
 
 ###connecter服务器
 
@@ -42,7 +42,7 @@ LordOfPinus中的场景服务负责管理游戏中所有实体和整个游戏世
 
 LordOfPinus中每个场景对应一个独立的场景服务器, 所有的业务逻辑都在场景服务器内部进行. 对于跨场景的操作, 则是通过一个全局服务器来进行处理. 下图就是一台单独的场景服务器的功能：
 
-![area](http://pinus.netease.com/resource/documentImage/lordofpinus/area.png)
+![area](http://pomelo.netease.com/resource/documentImage/lordofpinus/area.png)
  
 ####实体管理
 

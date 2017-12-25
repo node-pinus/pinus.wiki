@@ -104,11 +104,11 @@ API参考
 演示
 ----------
 
-* hujs 2012 [slide](http://pinus.netease.com/resource/ppt/Game server development in node hujs.pptx),   [video](http://www.infoq.com/cn/presentations/Game-Server-node)
-* [velocity 2012 (slide)](http://pinus.netease.com/resource/ppt/Building fast, scalable game server in node.pptx)
-* [nodeParty 杭州站 2012 (pdf)](http://pinus.netease.com/resource/ppt/Performance practice of pinus.pdf)
-* [netease 2012 (slide)](http://pinus.netease.com/resource/ppt/Scalable game server framework on node.pptx)
-* [nodeParty 上海站 2013 (slide)](http://pinus.netease.com/resource/ppt/MMO RPG development based on Pinus.pptx)
+* hujs 2012 [slide](http://pomelo.netease.com/resource/ppt/Game server development in node hujs.pptx),   [video](http://www.infoq.com/cn/presentations/Game-Server-node)
+* [velocity 2012 (slide)](http://pomelo.netease.com/resource/ppt/Building fast, scalable game server in node.pptx)
+* [nodeParty 杭州站 2012 (pdf)](http://pomelo.netease.com/resource/ppt/Performance practice of pinus.pdf)
+* [netease 2012 (slide)](http://pomelo.netease.com/resource/ppt/Scalable game server framework on node.pptx)
+* [nodeParty 上海站 2013 (slide)](http://pomelo.netease.com/resource/ppt/MMO RPG development based on Pinus.pptx)
 * [QCon北京 2013 (slide)](http://vdisk.weibo.com/s/zcoJj)
 
 客户端

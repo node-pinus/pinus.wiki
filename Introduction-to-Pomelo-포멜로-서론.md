@@ -14,7 +14,7 @@ The following is the composition of Pinus:
 다음은 포멜로의 구성입니다:
 
 <center>
- ![pinusFramework](http://pinus.netease.com/resource/documentImage/pinusFramework.png)
+ ![pinusFramework](http://pomelo.netease.com/resource/documentImage/pinusFramework.png)
 </center>
 
 Pinus includes the following parts:

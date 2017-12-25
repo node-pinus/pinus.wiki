@@ -10,7 +10,7 @@
 ##结构
 插件的结构主要包括两个部分：components和events，其中components是必要的，events则可以根据插件自身所需功能进行配置。如下图所示：
 
-![plugin](http://pinus.netease.com/resource/documentImage/plugin.png)
+![plugin](http://pomelo.netease.com/resource/documentImage/plugin.png)
 
 components跟pinus中原有的组件功能一致，具体可以参考 [pinus 组件](https://github.com/node-pinus/pinus/wiki/Pinus-Framework)。它是服务器生命周期的服务单元，一个组件负责实现一类具体的功能。在plugin中开发者可以根据需要定义多个组件，开发者可以根据需要实现服务器不同生命周期的回调方法，包括start、afterStart、stop三个生命周期过程。
 
@@ -52,7 +52,7 @@ ps: 由于plugin中可以有多个component，所以相应的配置参数也可�
 
 首先，需要创建一个符合plugin规范的空项目，具体的项目目录结构如下图所示：
 
-![plugin-dir](http://pinus.netease.com/resource/documentImage/plugin-dir.png)
+![plugin-dir](http://pomelo.netease.com/resource/documentImage/plugin-dir.png)
 
 其次，需要在index.js中进行相关配置，由于在plugin中components是必要的，所以必须在index.js中指明components的路径信息，events如果有用到可以进行配置，具体配置参考如下代码：
 

@@ -22,7 +22,7 @@ Proxy component will create a RPC client at startup and subscribe to master serv
 Here is the architecture of RPC client, it has several layer abstractions :
 
 <center>
-![rpc client](http://pinus.netease.com/resource/documentImage/rpc-client.png)
+![rpc client](http://pomelo.netease.com/resource/documentImage/rpc-client.png)
 </center>
 
 The bottom layer is mail box layer, it hides the underlying communication protocol details. A mail box corresponds to a remote server. Mail box provides a unified interface for upper layers, such as: connect, send, close, etc. The implementation of mail box can be various on the underlying transport protocol, message buffer queue , the data packing style, etc.. Developers can implement their own mail box to meet their own special demands on underlying protocol or buffered mechanism. Pinus provides two implementations of mail box, with underlying protocol using native socket and socket.io, and the default is socket.io-based mail box.
@@ -49,7 +49,7 @@ Remote component will create an RPC server when it starts, and load all remote s
 
 The following is the architecuture of RPC server, being opposite to client architecture, it has several layer abstractions as well:
 <center>
-![rpc server](http://pinus.netease.com/resource/documentImage/rpc-server.png)
+![rpc server](http://pomelo.netease.com/resource/documentImage/rpc-server.png)
 </center>
 
 The bottom layer is the acceptor layer, it is opposite to mail box layer in client and it is mainly responsible for listening on configured port, receiving RPC request messages and parsing them. So mail box and acceptor must use the same underlying transport protocol and the same message encapsulation format for RPC request messages. If developers want to customize the transport protocol, it is required to implement a mail box for RPC client and a corresponding acceptor for RPC server. Pinus provides two implemetations of acceptor according to mail box, and the default is socket.io-based acceptor. 

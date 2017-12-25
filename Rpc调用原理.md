@@ -14,7 +14,7 @@ app.rpc.chat.chatRemote.add(session, uid, serverId, param, cb);
 ### RPC client
 对于rpc client，其整体架构图如下所示：
 
-![rpc client](http://pinus.netease.com/resource/documentImage/rpc-client.png)
+![rpc client](http://pomelo.netease.com/resource/documentImage/rpc-client.png)
 
 在最底层，使用mail box的抽象隐藏了底层通讯协议的细节。一个mail box对应一个远程服务器的连接。Mail box对上提供了统一的接口，如：连接，发送，关闭等。Mail box内部则可以提供不同的实现，包括底层的传输协议，消息缓冲队列，传输数据的包装等。开发者可以根据实际需要，实现不同的mail box，来满足不同的底层协议的需求。现在pinus提供基于socket.io的mail box和基于原生socket的mail box，默认使用socket.io。
 
@@ -34,7 +34,7 @@ remote组件在启动时会创建一个rpc server，同时加载系统中所有�
 ### RPC server
 对于rpc server，其整体架构图如下所示：
 
-![rpc server](http://pinus.netease.com/resource/documentImage/rpc-server.png)
+![rpc server](http://pomelo.netease.com/resource/documentImage/rpc-server.png)
  
 最底下的是acceptor层，主要负责网络监听，消息的接收和解析。Acceptor层与mail box层相对应，可以看成是网络协议栈上同一层上的两端，即从mail box层传入的消息与acceptor层上传出的消息应该是同样的内容。所以这两端的实例必须一致，使用同样的底层传输协议，对传输的数据使用同样格式进行封装。在客户端替换了mail box的实现，则在服务提供端也必须替换成对应的acceptor实现。同mail box一样，pinus提供基于socket.io的acceptor和基于原生socket的acceptor。
 

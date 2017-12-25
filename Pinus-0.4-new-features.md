@@ -9,7 +9,7 @@ Pinus 0.4 makes structural changes to support more friendly custom communication
 Pinus 0.4 makes a more detailed protocol division to support more flexible custom features. The main structure is as follow chart: 
 
 <center>
-![pinus-transport](http://pinus.netease.com/resource/documentImage/pinus-transport.png)
+![pinus-transport](http://pomelo.netease.com/resource/documentImage/pinus-transport.png)
 </center>
 
 We add the protocol layer to encode/decode data packages between the upper layer and the under layer. The protocol layer is mainly in charge of encoding and decoding transmission data for the upper layer, and is associated with specific connector. Hybridconnector is responsible for dealing with data from the message layer, and sioconnector is responsible for dealing with data from the socket.io layer.

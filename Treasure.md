@@ -66,7 +66,7 @@ It can be seen that the server side is constituted by the following components:
 
 The relationship between the servers, as the following diagram:
 
-![treasure-arch](http://pinus.netease.com/resource/documentImage/treasure-arch.png)
+![treasure-arch](http://pomelo.netease.com/resource/documentImage/treasure-arch.png)
 
 ##Source code analysis
 Analyzed the code by the flow of the game.

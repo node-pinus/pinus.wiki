@@ -58,7 +58,7 @@ Pinus 0.3版中实现了基于字典的route压缩，其实现如下：
 ### protobuf协议介绍
 protobuf协议是由Google制定的，主要用于其内部的rpc调用和文件编码。原生的protobuf包括两部分内容：基于二进制的数据编码协议和基于proto元数据的代码生成器。首先，需要根据每条消息来编写对应的proto文件，然后使用google提供的代码生成器，基于proto文件来生成相应的编码器和解码器，然后使用生成的编/解码器来进行编/解码操作，对应的流程如下图：
 
-![原生protobuf](http://pinus.netease.com/resource/documentImage/protocol/Protobuf_origin.png)
+![原生protobuf](http://pomelo.netease.com/resource/documentImage/protocol/Protobuf_origin.png)
 
 这种方式的优势是代码静态生成，运行时不需要proto文件信息，而且可以根据具体的信息内容对代码进行优化。但缺点也十分明显：使用复杂（涉及到代码生成，编译，部署），改动成本高昂（需要重新生成，编译代码，并对代码进行部署），需要生成大量新代码（每个消息都需要一个独立的编码/解码器）。
 
@@ -72,7 +72,7 @@ protobuf协议是由Google制定的，主要用于其内部的rpc调用和文件
 
 在pinus中，我们实现了一个通用的protobuf编/解码器，以及一个proto文件解析器。通过分析proto文件内容，实现了对消息的编码/解码。这样，当修改/添加消息类型时，只需要修改对应的proto文件就可以了。具体的运行流程如下图：
 
-![pinus protobuf](http://pinus.netease.com/resource/documentImage/protocol/Protobuf_pinus.png)
+![pinus protobuf](http://pomelo.netease.com/resource/documentImage/protocol/Protobuf_pinus.png)
 
 从上图可以看出，与原生的protobuf生成代码的方式相比，pinus中的解决方案要更将灵活，轻量。不需要生成任何代码，在运行时通过proto文件中对消息的定义，实现对消息的动态编码/解码功能。
 
@@ -101,7 +101,7 @@ protobuf协议是由Google制定的，主要用于其内部的rpc调用和文件
 
 在pinus中，对于同样route的消息，如‘area.playerHander.attack'，在客户端和服务端的格式可能完全不同，这就意味着对于客户端的编码器和解码器对于同样route的消息需要不同的定义。因此，我们需要两套protos文件，server protos和client protos，具体的关系如下图：
 
-![pinus protobuf protos](http://pinus.netease.com/resource/documentImage/protocol/Server_Client_Protos.png)
+![pinus protobuf protos](http://pomelo.netease.com/resource/documentImage/protocol/Server_Client_Protos.png)
 
 #### 使用Protobuf
 

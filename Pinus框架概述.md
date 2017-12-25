@@ -7,7 +7,7 @@
 
 <center>
 
-![runtime architecture of MMO](http://pinus.netease.com/resource/documentImage/mmoArchitecture.png)
+![runtime architecture of MMO](http://pomelo.netease.com/resource/documentImage/mmoArchitecture.png)
 
 </center>
 
@@ -29,7 +29,7 @@ pinus框架的组成如图所示：
 
 <center>
 
- ![pinus framework](http://pinus.netease.com/resource/documentImage/pinus-arch.png)
+ ![pinus framework](http://pomelo.netease.com/resource/documentImage/pinus-arch.png)
 
 </center>
 
@@ -78,7 +78,7 @@ pinus的架构设计目标
 
 <center>
 
-![server abstractions](http://pinus.netease.com/resource/documentImage/serverAbstraction.png)
+![server abstractions](http://pomelo.netease.com/resource/documentImage/serverAbstraction.png)
 
 </center>
  
@@ -106,7 +106,7 @@ pinus的架构设计目标
 
 <center>
 
-![directory structure](http://pinus.netease.com/resource/documentImage/directory.png)
+![directory structure](http://pomelo.netease.com/resource/documentImage/directory.png)
 
 </center>
 
@@ -140,7 +140,7 @@ pinus的架构设计目标
  
 <center>
 
-![request example](http://pinus.netease.com/resource/documentImage/request.png)
+![request example](http://pomelo.netease.com/resource/documentImage/request.png)
 
 </center>
 
@@ -155,7 +155,7 @@ pinus的框架里还实现了对request的filter机制，广播/组播机制，�
  
 <center>
 
-![rpc invocation](http://pinus.netease.com/resource/documentImage/rpcInterface.png)
+![rpc invocation](http://pomelo.netease.com/resource/documentImage/rpcInterface.png)
 
 </center>
 
@@ -177,7 +177,7 @@ component是pinus的核心，pinus的核心功能都是由component完成，开�
 以下是component的生命周期图：
 <center>
 
-![components](http://pinus.netease.com/resource/documentImage/components.png)
+![components](http://pomelo.netease.com/resource/documentImage/components.png)
 
 </center>
 

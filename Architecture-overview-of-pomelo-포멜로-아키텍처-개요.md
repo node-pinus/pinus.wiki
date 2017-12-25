@@ -36,7 +36,7 @@ A scalable game server runtime architecture must be multi-process, single proces
 
 ### 전형적인 멀티-프로세스 MMO 런타임은 다음과 같습니다:
 
- ![runtime architecture of MMO](http://pinus.netease.com/resource/documentImage/mmoArchitecture.png)
+ ![runtime architecture of MMO](http://pomelo.netease.com/resource/documentImage/mmoArchitecture.png)
 
 
 #### Memo of runtime architecture
@@ -81,7 +81,7 @@ The following is components of pinus framework:
 ## 포멜로 프레임워크 소개
 다음은 포멜로 프레임워크의 구성 요소입니다
 
- ![pinus framework](http://pinus.netease.com/resource/documentImage/pinus-arch.png)
+ ![pinus framework](http://pomelo.netease.com/resource/documentImage/pinus-arch.png)
 
 * server management, it is especially important in this multi-process, distributed architecture.
 * network, request/response, broadcast, RPC, session, all these construct the game logic flow.
@@ -129,7 +129,7 @@ Pinus divides servers in two types: frontend and backend, here it is:
 #### 서버들의 종류
 포멜로는 두 종류의 서버로 나눕니다. 프론트엔드와 백엔드 이와같이:
 
-![server abstractions](http://pinus.netease.com/resource/documentImage/serverAbstraction.png)
+![server abstractions](http://pomelo.netease.com/resource/documentImage/serverAbstraction.png)
 
 The responsibility of frontend servers :
  * handle client connection
@@ -199,7 +199,7 @@ To make the server run, we need a small config file called servers.json. Here is
 가장 단순한 방법은 디렉토리 구조를 서버와 일치시키는 것 입니다.
 
 여기 예제가 있습니다:
-![directory structure](http://pinus.netease.com/resource/documentImage/directory.png)
+![directory structure](http://pomelo.netease.com/resource/documentImage/directory.png)
 
 우리는 '핸들러'와 '리모트'의 코드에 의해 행동이 결정되는 '에어리어(area)'라는 서버를 단지 설계 합니다. 우리가 해야할 일은 핸들러와 리모트에 코드를 채우는 것입니다. 서버를 실행하려면 servers.json 파일명의 조금만 설정 파일이 필요합니다.
 예제 파일은 다음과 같습니다 :
@@ -228,7 +228,7 @@ Although we use long connection, but the request/response api looks like web. He
 ### 클라이언트 요청, 응답, 전파(broadcast)
 우리는 롱 커넥션을 사용하지만, 요청/응답 API는 웹과 같아 보입니다. 예제:
 
-![request example](http://pinus.netease.com/resource/documentImage/request.png)
+![request example](http://pomelo.netease.com/resource/documentImage/request.png)
 
 The api looks like ajax request, although it's actually a long connection cross server request. Based on convention over configuration rules, there is no config.
 Pinus also have filter, broadcast and other mechanisms, you make see the details in [pinus framework reference](https://github.com/node-pinus/pinus/wiki/Pinus-Framework)
@@ -242,7 +242,7 @@ The rpc framework is really simple, it can automatically choose route strategy a
 ### RPC 추상화
 RPC 프레임워크는 정말 간단한데, 설정 없이도 자동으로 경로 전략(route strategy)과 타켓 서버의 경로를 선택할 수 있습니다. 여기 그림이 있습니다.
 
-![rpc invocation](http://pinus.netease.com/resource/documentImage/rpcInterface.png)
+![rpc invocation](http://pomelo.netease.com/resource/documentImage/rpcInterface.png)
 
 The picture above defined a rpc interface in chatRemotejs, the definition is following:
 
@@ -271,7 +271,7 @@ Component is pluggable module in pinus, developers can implement their own compo
 포멜로에서 플러그처럼 사용 가능한 모듈은 컴포넌트 이며, 개발자는 자신의 컴포넌트를 가질 수 있고 로드 할 수도 있습니다. 포멜로 프레임워크 레퍼런스는 세부사항을 다룹니다. 컴포넌트의 라이프 사이클은 다음과 같습니다.
 
 <center>
-![components](http://pinus.netease.com/resource/documentImage/components.png)
+![components](http://pomelo.netease.com/resource/documentImage/components.png)
 </center>
 
 All user have to do is implementing all these interfaces: start, afterStart, stop, and then we can load it in app.js:

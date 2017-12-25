@@ -6,7 +6,7 @@ Pinus plugins were introduced in version `0.6`.
 
 Pinus plugins are divided into two sections: **components** (required) and **events** (optional):
 
-![plugin](http://pinus.netease.com/resource/documentImage/plugin.png)
+![plugin](http://pomelo.netease.com/resource/documentImage/plugin.png)
 
 In Pinus, a component is a reusable factory where each instance provides a service. For more in-depth information on Pinus component architecture, see [What is a component](https://github.com/node-pinus/pinus/wiki/Pinus-Framework-Reference).
 
@@ -45,7 +45,7 @@ Example:
 
 First, create a plugin project with directory structure like so:
 
-![plugin-dir](http://pinus.netease.com/resource/documentImage/plugin-dir.png)
+![plugin-dir](http://pomelo.netease.com/resource/documentImage/plugin-dir.png)
 
 Second, you need to configure the components and events in `index.js`:
 

@@ -5,7 +5,7 @@ pinus不但适用于游戏服务器开发， 也可用于开发高实时web应�
 
 下图是pinus框架的组成：
 <center>
- ![pinus框架](http://pinus.netease.com/resource/documentImage/pinusFramework.png)
+ ![pinus框架](http://pomelo.netease.com/resource/documentImage/pinusFramework.png)
 </center>
 
 pinus包括三部分:

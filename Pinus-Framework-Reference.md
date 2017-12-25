@@ -4,7 +4,7 @@ There are all kinds of task in a game server, such as managing client connection
 
 Building this from scratch requires a massive amount of time. While there are frameworks that attempt to abstract out these tasks, like BigWorld (quite expensive and complicated), Pinus is the leading open-source solution!
 
-![Pinus Architecture](http://pinus.netease.com/resource/documentImage/pinus-arch.png)
+![Pinus Architecture](http://pomelo.netease.com/resource/documentImage/pinus-arch.png)
 
 * _Server Manager Module_: responsible for defining the server types and creating and monitoring all the service processes.
 * _Network Module_: RPC and process-to-process communication.
@@ -14,7 +14,7 @@ Building this from scratch requires a massive amount of time. While there are fr
 
 Pinus classifies servers into two categories: frontend and backend.
 
-![Server types in Pinus](http://pinus.netease.com/resource/documentImage/server-type.png)
+![Server types in Pinus](http://pomelo.netease.com/resource/documentImage/server-type.png)
 
 _Backend_: game logic.
 
@@ -28,7 +28,7 @@ As your game grows, you will need to figure out how to distribute your game code
 
 Messages from clients fall into two categories: *request* and *notification*. The differences between them are:
 
-![Request and notification messages](http://pinus.netease.com/resource/documentImage/request-and-response.png)
+![Request and notification messages](http://pomelo.netease.com/resource/documentImage/request-and-response.png)
 
 Requests are bidirectional similar to an HTTP GET request:
 
@@ -46,7 +46,7 @@ Message processing is broken into two parts: *handlers* and *filters*.
 
 A handler is responsible for providing game logic. Filters take care of the pre and post jobs, like logging and timeout handling.
 
-![Process the client request](http://pinus.netease.com/resource/documentImage/request-flow.png)
+![Process the client request](http://pomelo.netease.com/resource/documentImage/request-flow.png)
 
 ###Before Filter
 
@@ -146,7 +146,7 @@ For more information, see the [API DOC](http://pinus.netease.com/api.html).
 
 Both channel types function similarly under the hood. Messages are grouped and sent to each frontend server and then the frontend servers send messages to their appropriate clients.
 
-![Broadcast by channel](http://pinus.netease.com/resource/documentImage/channel.png)
+![Broadcast by channel](http://pomelo.netease.com/resource/documentImage/channel.png)
 
 #RPC Framework
 
@@ -164,7 +164,7 @@ Pinus RPC framework introduces abstract layers to simplify and resolve the probl
 
 ##RPC client
 
-![Architecture of RPC client](http://pinus.netease.com/resource/documentImage/rpc-client.png)
+![Architecture of RPC client](http://pomelo.netease.com/resource/documentImage/rpc-client.png)
 
 The RPC message in figure is a typed message that constains a description of the RPC request, including the RPC request type, arguments and so on. The session is a collection of status of the player who lauches the RPC request.
 
@@ -196,7 +196,7 @@ There is another approach to invoke the remote call by rpcInvoke function if the
 The layers of RPC server as below:
 
 <center>
-![rpc server](http://pinus.netease.com/resource/documentImage/rpc-server.png)
+![rpc server](http://pomelo.netease.com/resource/documentImage/rpc-server.png)
 </center>
 <center>
   Architecture of RPC server
@@ -224,7 +224,7 @@ An component instance could be registered into a process context(known as app) a
 The component system model is described as below:
 
 <center>
-![component-system](http://pinus.netease.com/resource/documentImage/component-system.png)
+![component-system](http://pomelo.netease.com/resource/documentImage/component-system.png)
 </center>
 <center>
   Component system
@@ -233,7 +233,7 @@ The component system model is described as below:
 In code, component is a simple class that implements some necessary lifecycle interfaces and app would fire the lifecycle callbacks for each component instance during each phase.
 
 <center>
-![components](http://pinus.netease.com/resource/documentImage/components.png)
+![components](http://pomelo.netease.com/resource/documentImage/components.png)
 </center>
 <center>
   Lifecycles of component
@@ -248,7 +248,7 @@ In code, component is a simple class that implements some necessary lifecycle in
 Based on the component system, app fact is the backbone of the process. It loads all the registed components and drives them throughout the lifecycles. But app would not be involved into the details of each components. All the jobs to customize a server process is just picking out the necessary components and composing them into the app. So the app is clear and flexible and the components is highly reusable. Further more, the component system summarizes all the server types into a uniform process finally.
 
 <center>
-![components](http://pinus.netease.com/resource/documentImage/abstract-level.png)
+![components](http://pomelo.netease.com/resource/documentImage/abstract-level.png)
 </center>
 <center>
   Abstraction level of Pinus

@@ -3,7 +3,7 @@
 The startup model diagram of Pinus is as follow:
 포멜로의 시작 모델 다이어그램은 아래와 같다:
 
-![start_model](http://pinus.netease.com/resource/documentImage/start_model.png)
+![start_model](http://pomelo.netease.com/resource/documentImage/start_model.png)
 
 ## Startup Entrance
 ## 첫 시작
@@ -52,4 +52,4 @@ When loading components, different servers load different components according t
 
 Components loading diagram is as follow：
 
-![components_load](http://pinus.netease.com/resource/documentImage/components_load.png)
+![components_load](http://pomelo.netease.com/resource/documentImage/components_load.png)

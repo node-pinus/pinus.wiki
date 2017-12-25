@@ -45,7 +45,7 @@ A new project is made up of the following folders :
 
 다음 폴더들로 새로운 프로젝트가 만들어 집니다:
 
-![directory structure](http://pinus.netease.com/resource/documentImage/helloWorldFolder.png)
+![directory structure](http://pomelo.netease.com/resource/documentImage/helloWorldFolder.png)
 
 The directory structure clearly classify the game logic, all you should do is filling code in related directory.
 
@@ -138,7 +138,7 @@ web-server 는 다음과 같이 시작 됩니다:
 
 You can query server status with command `pinus list`, and the example of result is shown as follows:
 
-![test](http://pinus.netease.com/resource/documentImage/pinusList.png)
+![test](http://pomelo.netease.com/resource/documentImage/pinusList.png)
 
 The followings are detail definition of each fields:
 
@@ -152,7 +152,7 @@ The followings are detail definition of each fields:
 
 `pinus list`명령어로 서버 상태를 질의할 수 있으며, 다음과 같은 예시의 결과가 보여집니다:
 
-![test](http://pinus.netease.com/resource/documentImage/pinusList.png)
+![test](http://pomelo.netease.com/resource/documentImage/pinusList.png)
 
 다음은 각 필드의 세부 사항입니다:
 

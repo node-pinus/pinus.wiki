@@ -4,11 +4,11 @@ LordOfPinus的代码主要包括两部分: 后端服务器代码game-server和�
 
 作为一个分布式的游戏服务器, LordOfPinus可以同时运行在多台服务器上, 却统一使用同一套代码, 不同的服务器会根据配置加载各自的目录代码. 下图是LordOfPinus的代码结构: 
 
-![lordofpinus_arch](http://pinus.netease.com/resource/documentImage/lordofpinus/code/LOP_arch.png)
+![lordofpinus_arch](http://pomelo.netease.com/resource/documentImage/lordofpinus/code/LOP_arch.png)
 
 ## game-server服务端代码分析
 
-![game-server](http://pinus.netease.com/resource/documentImage/lordofpinus/code/game-server.png)
+![game-server](http://pomelo.netease.com/resource/documentImage/lordofpinus/code/game-server.png)
 
 game-server根目录下的app.js是服务器代码的入口, 其他目录的功能如下: 
 * /app    : 服务端js代码, 包括服务器代码和游戏逻辑代码. 
@@ -21,7 +21,7 @@ game-server根目录下的app.js是服务器代码的入口, 其他目录的功�
 
 逻辑代码主要用来完成具体的业务逻辑, 如用来驱动怪物的AI代码, 用来计算地图中路径的寻路代码等, 逻辑代码在/app/domain目录下: 
 
-![logic](http://pinus.netease.com/resource/documentImage/lordofpinus/code/logic.png)
+![logic](http://pomelo.netease.com/resource/documentImage/lordofpinus/code/logic.png)
 
 * /action : 负责处理客户端的请求. 由于场景是由tick驱动的, 而tick的间隔一般较短(默认100ms), 当请求需要在多个tick中执行的时候就会被封装为一个action来执行. 
 * /aoi    : aoi相关逻辑, 包括aoi消息的封装, 以及对aoi消息的处理. 
@@ -33,7 +33,7 @@ game-server根目录下的app.js是服务器代码的入口, 其他目录的功�
 
 ### 服务器代码. 
 
-![servers](http://pinus.netease.com/resource/documentImage/lordofpinus/code/servers.png)
+![servers](http://pomelo.netease.com/resource/documentImage/lordofpinus/code/servers.png)
 
 服务器代码在/servers目录下, 通过规约的形式组织, 对外提供rpc接口, 处理客户端和服务端的请求并返回结果. LordOfPinus中使用的服务器包括: 
 * /area     : 场景服务器, 用来储存场景信息, 处理客户端的请求, 如用户添加, 删除, 攻击等操作. 
@@ -45,7 +45,7 @@ game-server根目录下的app.js是服务器代码的入口, 其他目录的功�
 
 ## web-server代码架构
 
-![web server](http://pinus.netease.com/resource/documentImage/lordofpinus/code/web_server.png)
+![web server](http://pomelo.netease.com/resource/documentImage/lordofpinus/code/web_server.png)
 
 LordOfPinus的页面端代码主要分为两个部分: 基于HTML5开发的ui代码和使用colorbox开发的游戏逻辑代码. ui代码包括注册/登录页面, 游戏场景中的各种选项和菜单. 这些代码基于HTML5开发, 使用css3进行渲染. 游戏场景的绘制和游戏逻辑的驱动则是基于colorbox开发, 并使用到了HTML5中的很多特性. 
 
@@ -53,7 +53,7 @@ LordOfPinus的页面端代码主要分为两个部分: 基于HTML5开发的ui代
 
 下图是页面端的内容: 
 
-![client & html](http://pinus.netease.com/resource/documentImage/lordofpinus/code/client_html.png)
+![client & html](http://pomelo.netease.com/resource/documentImage/lordofpinus/code/client_html.png)
 
 * /animation_json : 动画相关的json描述.
 * /css            : 代码中所用到的css文件. 
@@ -63,7 +63,7 @@ LordOfPinus的页面端代码主要分为两个部分: 基于HTML5开发的ui代
 
 下图是游戏js代码组织: 
 
-![client & html](http://pinus.netease.com/resource/documentImage/lordofpinus/code/game_client.png)
+![client & html](http://pomelo.netease.com/resource/documentImage/lordofpinus/code/game_client.png)
 
 * /config   : 客户端的配置信息.
 * /handler  : 客户端的handler, 用来处理服务端response请求.

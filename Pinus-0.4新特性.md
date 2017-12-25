@@ -9,7 +9,7 @@
 根据网友的建议，Pinus框架对协议模块做了更细致的划分，以支持更灵活的定制特性。主要结构如下图所示：
 
 <center>
-![pinus-transport](http://pinus.netease.com/resource/documentImage/pinus-transport.png)
+![pinus-transport](http://pomelo.netease.com/resource/documentImage/pinus-transport.png)
 </center>
 
 在上层模块和底层的transport模块之间加入protocol层对协议数据包进行编解码。Protocol层主要针对上层通讯数据进行编解码，并与具体的connector实现相关联。对于`hybridconnector`，编解码的层次对应于Message层的协议数据。对于`sioconnector`，编解码的层次则对应于socket.io协议之上的数据。

@@ -7,7 +7,7 @@ In the process of the game, updating and synchronizing a large amount of data oc
 ## Module structure 
 pinus-sync module internal structure is as follows: 
  
-![](http://pinus.netease.com/resource/documentImage/pinus-sync.png) 
+![](http://pomelo.netease.com/resource/documentImage/pinus-sync.png) 
  
 Logic Interface: It provides intrusive data updating Interface, including conventional "add", "update", "delete", and the immediate execution of persistence interface "flush". <br/> 
  

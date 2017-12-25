@@ -13,7 +13,7 @@ A native chat room application based socket.io, take [uberchat] (http://github.c
 
 Its application architecture diagram is as below:
 
-![uberchat](http://pinus.netease.com/resource/documentImage/uberchat.png)
+![uberchat](http://pomelo.netease.com/resource/documentImage/uberchat.png)
 
 The server which only contains a single node.js process handle all requests from websocket.
 
@@ -27,7 +27,7 @@ Using pinus to write this framework can be completely overcome these shortcoming
 
 The distributed chat application architecture which we want to build is as follow:
 
- ![multi chat](http://pinus.netease.com/resource/documentImage/multi_chat.png)
+ ![multi chat](http://pomelo.netease.com/resource/documentImage/multi_chat.png)
 
 In this architecture, the front-end servers named connector is responsible for holding connections, the chat server is in charge of processing business logic.
 
@@ -48,7 +48,7 @@ Application of the code structure can be initialized by using the following comm
 
 The code structure is shown below:
 
-![chat directory](http://pinus.netease.com/resource/documentImage/chatDir.png)
+![chat directory](http://pomelo.netease.com/resource/documentImage/chatDir.png)
 
 Description:
 
@@ -80,7 +80,7 @@ The web server contains the pinus client code, when the web server is started, t
 
 Visit http://localhost:3001, if the web server is running successfully, the following page will appear in  browser:
 
-![welcome page](http://pinus.netease.com/resource/documentImage/welcome.png)
+![welcome page](http://pomelo.netease.com/resource/documentImage/welcome.png)
 
 Click the Test Game Server button, the pop of 'game server is ok.' verify the success of the client and server communication.
 
@@ -101,7 +101,7 @@ The logic of chat includes the following sections:
 Entering page is as shown below:
 User enters user name, name of chat room, user joins the chat room.
 
-![login](http://pinus.netease.com/resource/documentImage/login.png)
+![login](http://pomelo.netease.com/resource/documentImage/login.png)
 
 #### Client
 
@@ -232,7 +232,7 @@ Next we can see the scale up in pinus is so easy.
 
 The architecture diagram now is below:
 
-![single chat](http://pinus.netease.com/resource/documentImage/single_chat.png)
+![single chat](http://pomelo.netease.com/resource/documentImage/single_chat.png)
 
 If we want to scale up, we just need to modify servers.json.
 ```json
@@ -274,7 +274,7 @@ This way we easily change the single connector, chat server into multiple connec
 
 The architecture diagram after scale up is as follow:
 
-![multi chat](http://pinus.netease.com/resource/documentImage/multi_chat.png)
+![multi chat](http://pomelo.netease.com/resource/documentImage/multi_chat.png)
 
 ### Configure router
 When extended to multiple servers, we need to add different routing configurations for different types of servers.The code below is the chat server routing configuration, in order to reduce application's complexity, we just do hash processing on room name, the detailed description of the configuration can refer to[Reference configuration of app.js](https://github.com/node-pinus/pinus/wiki/Reference-configuration-of-app.js)。Specific code is as follow：

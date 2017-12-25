@@ -67,80 +67,80 @@
 ##### 1. 多进程多角色同时战斗场景(最多486个角色同时处于area3场景)
 * 9台云主机上各启动1个客户端进程, 每个客户端进程上运行1个代理, 每个代理负责55个角色, 这样会有495个角色登录游戏. 9个客户端代理并发, 每2秒发起一次角色登录操作, 最终会有486个角色同时处于area3场景, 登录成功的角色每隔2~5秒发起一次攻击(攻击对象为附近的其他角色或者怪物)或者捡道具操作. 攻击的成功率为98.29%. 如下图:
 
-![attack-1](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/1.jpg)
-![attack-2](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/2.jpg)
+![attack-1](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/1.jpg)
+![attack-2](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/2.jpg)
 
 
 * 每个角色的出生点随机分布于15个点上, 如下图:
 
-![attack-3](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/3.jpg)
-![attack-4](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/4.jpg)
+![attack-3](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/3.jpg)
+![attack-4](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/4.jpg)
 
 * 486个角色都登录成功并开始发起攻击时, 服务器和pinus16客户端的top:
 
-![attack-5](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/5.jpg)
+![attack-5](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/5.jpg)
 
 * 测试完毕时服务器和pinus16客户端的top:
 
 
-![attack-6](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/6.jpg)
+![attack-6](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/6.jpg)
 
 * 测试过程中服务器状态:
 
-![attack-7](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/7.jpg)
-![attack-8](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/8.jpg)
-![attack-9](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/9.jpg)
-![attack-10](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/10.jpg)
+![attack-7](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/7.jpg)
+![attack-8](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/8.jpg)
+![attack-9](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/9.jpg)
+![attack-10](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/attackJpg/10.jpg)
 
 * 9台云主机上各启动1个客户端进程, 每个客户端进程上运行1个代理, 每个代理负责90个角色, 这样会有810个角色登录游戏. 9个客户端代理并发, 每2秒发起一次角色登录操作, 最终会有800个角色同时处于area3场景, 登录成功的角色每隔2~5秒发起一次移动操作. 移动的成功率为99.95%. 如下图:
 
-![move-1](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/1.jpg)
-![move-2](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/2.jpg)
+![move-1](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/1.jpg)
+![move-2](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/2.jpg)
 
 * 这800个角色随机出生于地图上的15个点. 每一个角色的移动操作都是有规律的, 8次移动为一轮动作循环, 每次的步长为随机值(1~walkSpeed), 8次移动后该角色大致可以回到起点. 这么做的目的是尽量将角色限定在其出生点附近, 以使得所有角色尽量均匀分布于整张地图. 如下图:
 
-![move-3](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/3.jpg)
-![move-4](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/4.jpg)
+![move-3](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/3.jpg)
+![move-4](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/4.jpg)
 
 * 800个角色都登录成功并开始移动时, 服务器和pinus16客户端的top:
 
-![move-5](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/5.jpg)
+![move-5](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/5.jpg)
 
 * 测试完毕时服务器和pinus16客户端的top:
 
-![move-6](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/6.jpg)
+![move-6](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/6.jpg)
 
 * 测试过程中服务器状态:
 
-![move-7](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/7.jpg)
-![move-8](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/8.jpg)
-![move-9](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/9.jpg)
-![move-10](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/10.jpg)
+![move-7](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/7.jpg)
+![move-8](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/8.jpg)
+![move-9](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/9.jpg)
+![move-10](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/moveJpg/10.jpg)
 
 ##### 3. 多进程多角色同时战斗/行走场景(最多558个角色)
 * 9台云主机上各启动1个客户端进程, 每个客户端进程上运行1个代理, 每个代理负责63个角色, 这样会有567个角色登录游戏. 9个客户端代理并发, 每2秒发起一次角色登录操作, 最终会有558个角色同时处于area3场景, 登录成功的角色每隔2~5秒发起一次攻击(50%)或者移动(50%)操作. 攻击的成功率为99.50%. 移动的成功率为99.57%.  如下图:
 
-![both-1](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/1.jpg)
-![both-2](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/2.jpg)
-![both-3](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/3.jpg)
+![both-1](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/1.jpg)
+![both-2](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/2.jpg)
+![both-3](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/3.jpg)
 
 * 这558个角色随机出生于地图上的15个点. 角色攻击时的对象为附近的其他角色或者怪物. 角色的移动操作都是有规律的, 8次移动为一轮动作循环, 每次的步长为随机值(1~walkSpeed), 8次移动后该角色大致可以回到起点. 这么做的目的是尽量将角色限定在其出生点附近, 以使得所有角色尽量均匀分布于整张地图. 如下图:
 
-![both-4](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/4.jpg)
-![both-3](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/5.jpg)
+![both-4](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/4.jpg)
+![both-3](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/5.jpg)
 
 * 558个角色都登录成功并开始攻击/移动时, 服务器和pinus16客户端的top:
 
-![both-5](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/6.jpg)
+![both-5](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/6.jpg)
 
 * 测试完毕时服务器和pinus16客户端的top:
 
-![both-7](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/7.jpg)
+![both-7](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/7.jpg)
 
 * 测试过程中服务器状态:
 
-![both-8](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/8.jpg)
-![both-9](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/9.jpg)
-![both-10](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/10.jpg)
-![both-11](http://pinus.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/11.jpg)
+![both-8](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/8.jpg)
+![both-9](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/9.jpg)
+![both-10](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/10.jpg)
+![both-11](http://pomelo.netease.com/resource/documentImage/lordofpinus/performanceTest/bothJpg/11.jpg)
 

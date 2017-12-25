@@ -2,7 +2,7 @@
  
 LordOfPinus adopts the distributed design. The service side is composed of a cluster of servers, including: many scene servers, one or more pathfinding servers, chat server, copy/team server, global server, long connection server, etc. 
  
-![backend server](http://pinus.netease.com/resource/documentImage/lordofpinus/servers.png)
+![backend server](http://pomelo.netease.com/resource/documentImage/lordofpinus/servers.png)
  
 ### Connector server 
  
@@ -42,7 +42,7 @@ LordOfPinus's area service is responsible for managing all the entities and the 
  
 Each area in LordOfPinus corresponds to a separate area server. All of the business logic is processed by the area server. A global server is responsible for operations across scenes. Below is the function of a single scene-server: 
  
-![area](http://pinus.netease.com/resource/documentImage/lordofpinus/area.png)
+![area](http://pomelo.netease.com/resource/documentImage/lordofpinus/area.png)
  
 #### Entity management 
  

@@ -46,7 +46,7 @@ $ sh npm-install.sh
 
 A new project is made up of the following directories:
 
-![directory structure](http://pinus.netease.com/resource/documentImage/helloWorldFolder.png)
+![directory structure](http://pomelo.netease.com/resource/documentImage/helloWorldFolder.png)
 
 Your new application is split in to 2 main directories called `game-server` and `web-server`.
 
@@ -83,7 +83,7 @@ websocket support.
 
 You can query server status with the command `pinus list`, and the example of result is shown as follows:
 
-![test](http://pinus.netease.com/resource/documentImage/pinusList.png)
+![test](http://pomelo.netease.com/resource/documentImage/pinusList.png)
 
 The followings are detailed definition of each fields:
 

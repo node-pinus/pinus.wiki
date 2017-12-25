@@ -2,7 +2,7 @@
 
 The server-side of lordofpinus is a distributed server cluster, including serveral scenes servers, one or more pathfinding servers, chat server , gate server, long connected servers, etc..
 
-![backend server](http://pinus.netease.com/resource/documentImage/lordofpinus/servers.png)
+![backend server](http://pomelo.netease.com/resource/documentImage/lordofpinus/servers.png)
 
 ### Connector server
 
@@ -36,7 +36,7 @@ The lordofpinus scene services are used to manage all the entities in the scene,
 
 In lordofpinus, each game scene corresponding to a separate area server, all the business logics in a scene are running on the server. Cross-scene operations are supported by a global server. The following picture is the functionality inside an area server:
 
-![Area] (http://pinus.netease.com/resource/documentImage/lordofpinus/area.png)
+![Area] (http://pomelo.netease.com/resource/documentImage/lordofpinus/area.png)
 
 #### Entity management
 

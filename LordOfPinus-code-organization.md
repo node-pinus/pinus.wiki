@@ -3,11 +3,11 @@ LordOfPinus's code mainly includes two parts: the back-end server code(game-serv
  
 As a distributed game server, LordOfPinus can run on multiple servers at the same time, but using the same set of code, different servers will load respective directories according to the configuration. Below is the code structure of the LordOfPinus: 
  
-![lordofpinus_arch](http://pinus.netease.com/resource/documentImage/lordofpinus/code/LOP_arch.png) 
+![lordofpinus_arch](http://pomelo.netease.com/resource/documentImage/lordofpinus/code/LOP_arch.png) 
  
 ## game-server server code analysis 
  
-![game-server](http://pinus.netease.com/resource/documentImage/lordofpinus/code/game-server.png) 
+![game-server](http://pomelo.netease.com/resource/documentImage/lordofpinus/code/game-server.png) 
  
 The app.js in the root directory of game-server is the entrance of the server code, the functions of the other directories are as follows: 
 * /app: server-side js code, including server code and game logic code. 
@@ -20,7 +20,7 @@ The app.js in the root directory of game-server is the entrance of the server co
  
 Logic code is mainly used to complete the specific game logic, such as code used to drive the monster's AI, the pathfinding code used to calculate the map path. Logic code is in the "/app/domain" directory: 
  
-![logic](http://pinus.netease.com/resource/documentImage/lordofpinus/code/logic.png) 
+![logic](http://pomelo.netease.com/resource/documentImage/lordofpinus/code/logic.png) 
  
 * /action: responsible for dealing with the client's requests. The area is driven by tick, generally, the interval of tick is short(default 100ms). When the request need to be performed in more than one tick, it will be encapsulated as an action to perform. 
 * /aoi: aoi relate logic codes, including aoi message encapsulation, and handling of aoi messages. 
@@ -32,7 +32,7 @@ Logic code is mainly used to complete the specific game logic, such as code used
  
 ### Server code
  
-![servers](http://pinus.netease.com/resource/documentImage/lordofpinus/code/servers.png) 
+![servers](http://pomelo.netease.com/resource/documentImage/lordofpinus/code/servers.png) 
  
 Server codes are in "/servers" directory, organized through the status, it provides the RPC interface and deal with the client and server requests. Servers used in LordOfPinus including: 
 * /area: area server, used to store the scene information, dealing with the client's request, such as to add/delete users, to attack monsters, and so on. 
@@ -44,7 +44,7 @@ Server codes are in "/servers" directory, organized through the status, it provi
  
 ## web-server code architecture 
  
-![web server](http://pinus.netease.com/resource/documentImage/lordofpinus/code/web_server.png) 
+![web server](http://pomelo.netease.com/resource/documentImage/lordofpinus/code/web_server.png) 
  
 LordOfPinus's client-side code is divided into two main parts: UI code which is based on the HTML5 and game logic code which is based on colorbox. The UI code includes registration/login page, various options and menus in the game scene. These codes are developed based on HTML5, using CSS3 render the game scene. Game scene drawing and the logical driving are developed based on the colorbox, and use many features in HTML5. 
  
@@ -52,7 +52,7 @@ In addition, web-server also includes user registration code and oauth logic cod
  
 Below is the contents of the client:
  
-![client & HTML](http://pinus.netease.com/resource/documentImage/lordofpinus/code/client_html.png) 
+![client & HTML](http://pomelo.netease.com/resource/documentImage/lordofpinus/code/client_html.png) 
  
 * /animation_json: animation related json description files. 
 * /css: css files which are used in the code. 
@@ -62,7 +62,7 @@ Below is the contents of the client:
  
 Below is the game js code organization: 
  
-![client & HTML](http://pinus.netease.com/resource/documentImage/lordofpinus/code/game_client.png) 
+![client & HTML](http://pomelo.netease.com/resource/documentImage/lordofpinus/code/game_client.png) 
  
 * /config: client configuration information. 
 * /handler: client handler, used to handle the response of the server. 

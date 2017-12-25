@@ -10,11 +10,11 @@ Lordofpinus is developed under pinus framework standard. By using server cluster
 
 ## Overall Architecture
 
-<img src="http://pinus.netease.com/resource/documentImage/lordofpinus/lordofpinus-all-arch.png" alt="lordofpinus all architecture" width="600px"></img>
+<img src="http://pomelo.netease.com/resource/documentImage/lordofpinus/lordofpinus-all-arch.png" alt="lordofpinus all architecture" width="600px"></img>
 
 As shown above, lordofpinus including two types of servers: game-server and web-server. web-server is a http web server, which used as the entry of the game demo. It also includes player register and OAuth authentication logic. After player complete registration and verification, he(or she) will enter the game-server, which supports real game experience. Game-server is the most important part in lordofpinus, it includes a websocket server cluster as front-end server and a game logic server cluster as backend server, game-server architecture is shown below:
 
-<img src="http://pinus.netease.com/resource/documentImage/lordofpinus/game-server.png" alt="lordofpinus game server" width="600px"></img>
+<img src="http://pomelo.netease.com/resource/documentImage/lordofpinus/game-server.png" alt="lordofpinus game server" width="600px"></img>
 
 The Clients in the above picture can be any client that support html5 and websocket, it can running in a PC browser, or at any html5 compatible terminal(such as iphone or high performance android device). Players in different platforms can interaction with each others.
 

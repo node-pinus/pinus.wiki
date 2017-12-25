@@ -32,7 +32,7 @@ app.use(sync, {sync: {
 ##连接加密
 在pinus 0.6版本中，对hybridconnector增加了数据签名的功能。客户端首先产生rsa的密钥对，客户端保留rsa私钥，在握手阶段客户端将公钥发到服务端；在发送消息阶段，客户端使用私钥对消息进行签名，客户端将消息和签名一起发送到服务端，服务端进行签名验证，如果验证成功后面的流程继续，如果验证失败则该数据包则不进行处理。具体流程可以参考下图：
 
-![rsa](http://pinus.netease.com/resource/documentImage/rsa.png)
+![rsa](http://pomelo.netease.com/resource/documentImage/rsa.png)
 
 ###使用方法
 在客户端连接的过程中增加encrypt:true，在服务端app.js中配置useCrypt，具体代码参考：

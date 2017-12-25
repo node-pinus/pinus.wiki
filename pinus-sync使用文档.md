@@ -9,7 +9,7 @@ pinus sync 模块是管理游戏进程内需要持久化的数据在内存和存
 ##模块结构
 pinus sync模块内部结构如下：
 
-![boardcast result](http://pinus.netease.com/resource/documentImage/pinus-sync.png) 
+![boardcast result](http://pomelo.netease.com/resource/documentImage/pinus-sync.png) 
 
 Logic Interface：提供侵入式的数据更新调用接口，包括常规的add、update、delete和立即执行持久化的接口<br/>
 

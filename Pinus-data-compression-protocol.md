@@ -54,7 +54,7 @@ In pomleo 0.3, we use protobuf protocol the compress the message. Compare to oth
 
 ###Protobuf protocol
 Protobuf are made by Goole, which is mainly used in rpc invoke and file encode. The Google protobuf has to parts : the protobuf protocol use binary encode, then the code generater based on protobuf meta data. The procedure of using google protobuf is as follow :
-![google protobuf](http://pinus.netease.com/resource/documentImage/protocol/Protobuf_origin.png)
+![google protobuf](http://pomelo.netease.com/resource/documentImage/protocol/Protobuf_origin.png)
 
 As in the above picture, to use the google protbuf, you have to generate code for each message need to be encode, and use the generated code to encode/decode the message. The disadvantage is obviously : it is complex to use, need to generate lots of code, change is very difficult.
 
@@ -63,7 +63,7 @@ So in pinus protobuf, we use a differnt way to use the protobuf protocol.
 ###Pinus-protobuf
 In Pinus-protobuf we implement a universal protobuf encoder/decoder. By directly use the meta data in protos, we can decode/encode protobuf message without generate any code. To add/modify a message, you just need to modify the protos files. The procedure of Pinus-protobuf is as follow : 
 
-![pinus protobuf](http://pinus.netease.com/resource/documentImage/protocol/Protobuf_pinus.png)
+![pinus protobuf](http://pomelo.netease.com/resource/documentImage/protocol/Protobuf_pinus.png)
 
 To read more information about pinus protobur, you can see here [pinus-protobuf](https://github.com/pinusnode/pinus-protobuf).
 
@@ -91,7 +91,7 @@ As you can see, in pinus, the key is the route of the message. The syntax of the
 
 In pinus-protobuf, we support different protos for encoder and decoder. In pinus, it means for the same route, we can use different format of a message for server side and client side. This function is useful, because for a request message, like 'area.playerHandler.attck', the request and response can be completely different, but with the same route. So there are two protos.json in pinus, /game-server/config/serverProtos.json and /game-server/config/clientProtos.json, the relation of the them is as follow: 
 
-![pinus protobuf protos](http://pinus.netease.com/resource/documentImage/protocol/Server_Client_Protos.png)
+![pinus protobuf protos](http://pomelo.netease.com/resource/documentImage/protocol/Server_Client_Protos.png)
 
 clientProtos.json and serverProtos.json will be created at the pinus init command. The two protos files will be empty at create time, and it's the developer's job to add message proto in them. All of our demos : pinus-chat, treasures, lordofpinus are use the protobuf to encode the message.
 

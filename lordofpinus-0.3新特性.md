@@ -4,7 +4,7 @@ Lordofpinus是一个基于pinus框架开发的分布式MMO RPG游戏Demo。
 ## Lordofpinus 的组队功能模块
 组队功能是玩家之间互动的一种方式. 玩家可以创建队伍并邀请其他玩家加入, 其他玩家也可以主动向队长提出申请加入队伍, 队伍的人数上限为3, 如下图所示:
 
-![team](http://pinus.netease.com/resource/documentImage/lordofpinus/team.png)
+![team](http://pomelo.netease.com/resource/documentImage/lordofpinus/team.png)
 
 "teamHandler.js"为协议入口模块, 负责处理队伍相关操作的前期判断和后期通知. teamHandler做完前期判断之后, 通过一个rpc将操作所需的参数传给manager服务器. 队伍对象的管理工作是由manager服务器所持有一个全局的"teamManager.js"模块来负责的. 在teamManager中管理所有的team对象的创建,更改及销毁等操作. 
 
@@ -15,7 +15,7 @@ Lordofpinus是一个基于pinus框架开发的分布式MMO RPG游戏Demo。
 ## Lordofpinus 的副本功能模块
 目前有两种副本可以供玩家进入: 组队副本和单人副本. 在desert场景(Scene I)中的Malygos, Illidan可以分别把玩家带入组队副本和单人副本, 如下图所示:
 
-<img src="http://pinus.netease.com/resource/documentImage/lordofpinus/gameCopy.png" alt="game copy" width="765px"></img>
+<img src="http://pomelo.netease.com/resource/documentImage/lordofpinus/gameCopy.png" alt="game copy" width="765px"></img>
 
 当队伍中有两个及以上玩家, 队长点击Malygos进入组队副本时, 队伍中的队员会被同时拉入副本中. 队伍中的队员也可以单独进入组队副本, 但不会触发将队伍中的其他成员拉入副本的操作, 其他成员可以分别进入该副本. 
 

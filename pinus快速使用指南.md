@@ -34,7 +34,7 @@ Pinus是基于node.js的高性能、分布式游戏服务器框架，通过一�
 
 新建立的项目结构如下图所示：
 
-![新建项目目录结构](http://pinus.netease.com/resource/documentImage/helloWorldFolder.png)
+![新建项目目录结构](http://pomelo.netease.com/resource/documentImage/helloWorldFolder.png)
 
 该目录结构很清楚的展示了游戏项目的前后端分层结构，分别在各个目录下填写相关代码，即可快速开发游戏。下面对各个目录进行简要分析：
 
@@ -69,7 +69,7 @@ daemon模式运行项目需安装forever模块，安装命令：`npm install for
 使用"pinus list"命令查看各服务器状态，如下图所示:
 
 <center>
-![test](http://pinus.netease.com/resource/documentImage/pinusList.png)
+![test](http://pomelo.netease.com/resource/documentImage/pinusList.png)
 </center>
 
 服务器状态可以查看6种状态信息：

@@ -63,11 +63,11 @@ CCU：游戏在线用户总数（包括现实和自动机器人）<br/>
 完全模拟正常游戏的逻辑，包括登录，移动，打怪及抢宝等功能。这些操作发生时，每个用户的操作信息都需要发送给其他在线用户，属于广播的类型。
 每个在线的用户会每隔2秒发起一次清求，请求的数据大部分在30～240 byte 大小之间。
 
-![boardcast result](http://pinus.netease.com/resource/documentImage/perform/boardcast.png) 
+![boardcast result](http://pomelo.netease.com/resource/documentImage/perform/boardcast.png) 
 
 服务器运行一段时间后的占用资源如下：
 
-![boardcast resource percent](http://pinus.netease.com/resource/documentImage/perform/bdtop.png) 
+![boardcast resource percent](http://pomelo.netease.com/resource/documentImage/perform/bdtop.png) 
 
 ##稳定性
 
@@ -75,26 +75,26 @@ CCU：游戏在线用户总数（包括现实和自动机器人）<br/>
 
 ###系统CPU运行情况
 
-![boardcast resource percent](http://pinus.netease.com/resource/documentImage/perform/scpu.png) 
+![boardcast resource percent](http://pomelo.netease.com/resource/documentImage/perform/scpu.png) 
 
 ###单个CPU的运行数据
 
-![single cpu percent](http://pinus.netease.com/resource/documentImage/perform/sscpu.png) 
+![single cpu percent](http://pomelo.netease.com/resource/documentImage/perform/sscpu.png) 
 
 
 ###系统内存运行结果
 
 
-![smemoryresource percent](http://pinus.netease.com/resource/documentImage/perform/smemory.png) 
+![smemoryresource percent](http://pomelo.netease.com/resource/documentImage/perform/smemory.png) 
 
 
 ###系统负载运行结果
 
-![load percent](http://pinus.netease.com/resource/documentImage/perform/sload.png) 
+![load percent](http://pomelo.netease.com/resource/documentImage/perform/sload.png) 
 
 ###网络IO运行结果
 
-![io percent](http://pinus.netease.com/resource/documentImage/perform/sio.png) 
+![io percent](http://pomelo.netease.com/resource/documentImage/perform/sio.png) 
 
 ##总结
 

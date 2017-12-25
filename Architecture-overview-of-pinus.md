@@ -19,7 +19,7 @@ A scalable game server runtime architecture must be multi-process, single proces
 
 ### A typical multi-process MMO runtime is following:
 
- ![runtime architecture of MMO](http://pinus.netease.com/resource/documentImage/mmoArchitecture.png)
+ ![runtime architecture of MMO](http://pomelo.netease.com/resource/documentImage/mmoArchitecture.png)
 
 #### Memo of runtime architecture
 * Clients connect to the servers through websocket
@@ -42,7 +42,7 @@ Pinus is a rescue, it let you write as little code as possible to support this c
 ## Introduction to pinus framework
 The following is components of pinus framework:
 
- ![pinus framework](http://pinus.netease.com/resource/documentImage/pinus-arch.png)
+ ![pinus framework](http://pomelo.netease.com/resource/documentImage/pinus-arch.png)
 
 * server management, it is especially important in this multi-process, distributed architecture.
 * network, request/response, broadcast, RPC, session, all these construct the game logic flow.
@@ -68,7 +68,7 @@ Servers need to talk to each other, although we try to avoid it.We need a rpc fr
 #### Servers types
 Pinus divides servers in two types: frontend and backend, here it is:
 
-![server abstractions](http://pinus.netease.com/resource/documentImage/serverAbstraction.png)
+![server abstractions](http://pomelo.netease.com/resource/documentImage/serverAbstraction.png)
 
 The responsibility of frontend servers :
  * handle client connection
@@ -92,7 +92,7 @@ All we have to do is to define handler and remote, which can define what the ser
 The simplest way is to corresponding directory structure with server.  
 
 Here is the example:
-![directory structure](http://pinus.netease.com/resource/documentImage/directory.png)
+![directory structure](http://pomelo.netease.com/resource/documentImage/directory.png)
 
 We just design a server called 'area', the behavior of the server is determined by the code in 'handler' and 'remote'.
 All we need to do is to fill the code in handler and remote.
@@ -120,7 +120,7 @@ To make the server run, we need a small config file called servers.json. Here is
 ### Client request, response, broadcast
 Although we use long connection, but the request/response api looks like web. Here is the example:
 
-![request example](http://pinus.netease.com/resource/documentImage/request.png)
+![request example](http://pomelo.netease.com/resource/documentImage/request.png)
 
 The api looks like ajax request, although it's actually a long connection cross server request. Based on convention over configuration rules, there is no config.
 Pinus also have filter, broadcast and other mechanisms, you make see the details in [pinus framework reference](https://github.com/node-pinus/pinus/wiki/Pinus-Framework)
@@ -128,7 +128,7 @@ Pinus also have filter, broadcast and other mechanisms, you make see the details
 ### rpc abstraction
 The rpc framework is really simple, it can automatically choose route strategy and route to the target server with no configuration.Here is the picture:
 
-![rpc invocation](http://pinus.netease.com/resource/documentImage/rpcInterface.png)
+![rpc invocation](http://pomelo.netease.com/resource/documentImage/rpcInterface.png)
 
 The picture above defined a rpc interface in chatRemotejs, the definition is following:
 ```
@@ -148,7 +148,7 @@ Notice the session parameter, it's crucial for router. The framework will help y
 ### The pluggable component architecture
 Component is pluggable module in pinus, developers can implement their own component, and just load it. The [framework reference of pinus](https://github.com/node-pinus/pinus/wiki/Framework-reference-of-pinus) will discuss it detail. Following are the life cycle of components:
 <center>
-![components](http://pinus.netease.com/resource/documentImage/components.png)
+![components](http://pomelo.netease.com/resource/documentImage/components.png)
 </center>
 
 All user have to do is implementing all these interfaces: start, afterStart, stop, and then we can load it in app.js:

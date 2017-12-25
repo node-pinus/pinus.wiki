@@ -64,7 +64,7 @@ Treasures 分为 web-Server 和 game-Server 两部分。
 
 服务器之间的关系，如下图：
 
-![treasure-arch](http://pinus.netease.com/resource/documentImage/treasure-arch.png)
+![treasure-arch](http://pomelo.netease.com/resource/documentImage/treasure-arch.png)
 
 ##源码分析
 通过游戏流程来分析代码。

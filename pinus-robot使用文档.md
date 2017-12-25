@@ -12,7 +12,7 @@ pinus-robot 模块通过沙箱的方式执行用户自定义的Javascript脚本�
 
 模块内部运行结构如下：
 
-![boardcast result](http://pinus.netease.com/resource/documentImage/Robot.png) 
+![boardcast result](http://pomelo.netease.com/resource/documentImage/Robot.png) 
 
 Master负责启动各Agent客户端，同时在界面展示报告统计中心与数据来源等相关配置。<br/>
 Agent负责启动游戏客户端的连接及运行自定义脚本同时向Master汇报运行数据。
@@ -20,7 +20,7 @@ Agent负责启动游戏客户端的连接及运行自定义脚本同时向Master
 
 ##使用示例
 新建NODEJS测试工程,工程目录结构如下图所示：<br/>
-![boardcast result](http://pinus.netease.com/resource/documentImage/Robot-demo.png) <br/>
+![boardcast result](http://pomelo.netease.com/resource/documentImage/Robot-demo.png) <br/>
 安装依赖库<br/>
 npm install pinus-robot
 ###app.json配置
@@ -130,7 +130,7 @@ http://masterIp:8889
 管理界面会定时得到后台数据与展示出来。<br/>
 运行界面如下图所示：<br/>
 
-![boardcast result](http://pinus.netease.com/resource/documentImage/perform/boardcast.png) 
+![boardcast result](http://pomelo.netease.com/resource/documentImage/perform/boardcast.png) 
 
 ###注意
 当分布时使用时，各客户端配置的机器的目录是统一的，并且主节点能通过SSH无密码访问到各节点。<br/>

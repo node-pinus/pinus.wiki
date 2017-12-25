@@ -67,7 +67,7 @@ In pinus 0.6, we provide data signature for hybridconnector. The following is ho
 * Thirdly, the client would send the message and the signature which is signed by the private key in the client side to the server
 * Finally, the server would verify the signature with the public key from the client. The detail flow is as following chart:
 
-![rsa](http://pinus.netease.com/resource/documentImage/rsa.png)
+![rsa](http://pomelo.netease.com/resource/documentImage/rsa.png)
 
 ### How to use
 You need to add an option 'encrypt' on both client and server as below:

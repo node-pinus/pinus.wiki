@@ -2,7 +2,7 @@
 
 The startup model diagram of Pinus is as follow:
 
-![start_model](http://pinus.netease.com/resource/documentImage/start_model.png)
+![start_model](http://pomelo.netease.com/resource/documentImage/start_model.png)
 
 ## Startup Entrance
 
@@ -47,5 +47,5 @@ When loading components, different servers load different components according t
 
 Components loading diagram is as follow：
 
-![components_load](http://pinus.netease.com/resource/documentImage/components_load.png)
+![components_load](http://pomelo.netease.com/resource/documentImage/components_load.png)
 

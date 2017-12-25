@@ -2,7 +2,7 @@
 
 pinus启动的模型如下图：
 
-![start_model](http://pinus.netease.com/resource/documentImage/start_model.png)
+![start_model](http://pomelo.netease.com/resource/documentImage/start_model.png)
 
 ### 启动入口
 在使用pinus进行游戏开发时，工程目录下的app.js是整个游戏服务器的启动运行入口。app.js中创建项目，进行默认配置并启动服务器的代码如下：
@@ -44,7 +44,7 @@ app.start();
 
 组件加载情况具体如下图所示：
 
-![components_load](http://pinus.netease.com/resource/documentImage/components_load.png)
+![components_load](http://pomelo.netease.com/resource/documentImage/components_load.png)
 
 ## 服务器启动
 Master服务器首先会加载master组件，在master组件中会启动master服务器。当master服务器启动后，它首先会加载系统的adminConsole模块，然后根据用户servers.json文件的配置和master服务器传入的参数启动其它服务器 。其它服务器的启动过程和master服务器一样，从app.js进入，然后加载对应的组件，最后完成启动。

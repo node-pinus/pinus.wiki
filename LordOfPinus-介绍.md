@@ -10,11 +10,11 @@ LordOfPinus采用了基于分区的场景管理, 一张地图表示一个游戏�
 
 ##LordOfPinus整体架构
 
-<img src="http://pinus.netease.com/resource/documentImage/lordofpinus/lordofpinus-all-arch.png" alt="lordofpinus overall architecture" width="600px"></img>
+<img src="http://pomelo.netease.com/resource/documentImage/lordofpinus/lordofpinus-all-arch.png" alt="lordofpinus overall architecture" width="600px"></img>
 
 如上图所示, LordOfPinus包括两种类型的服务器: game-server和web-server. web-server是基于HTTP的web服务器, 玩家通过web-server实现注册和登录逻辑. 在玩家完成验证之后就会通过websocket连接到game-server集群, 进入实际的游戏场景之中. game-server是LordOfPinus的核心服务器集群, 包括一组前端的websocket服务器, 以及后端的游戏逻辑服务器集群, game-server的架构如下图: 
 
-<img src="http://pinus.netease.com/resource/documentImage/lordofpinus/game-server.png" alt="game server" width="600px"></img>
+<img src="http://pomelo.netease.com/resource/documentImage/lordofpinus/game-server.png" alt="game server" width="600px"></img>
 
 上图中的Client可以是任何支持websocket的客户端, LordOfPinus中自带的客户端是通过HTML5实现的, 不但可以运行在PC的浏览器上, 而且可以运行在其它支持HTML5的终端中（如iPhone, iPad和配置较高的android设备）. 不同平台之间的玩家可以进行对等、实时的互动. 
 

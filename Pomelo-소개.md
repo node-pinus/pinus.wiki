@@ -6,7 +6,7 @@
 다음은 포멜로의 구성입니다:
 
 <center>
- ![pinusFramework](http://pinus.netease.com/resource/documentImage/pinusFramework.png)
+ ![pinusFramework](http://pomelo.netease.com/resource/documentImage/pinusFramework.png)
 </center>
 
 포멜로는 다음과 같은 파트를 포함합니다:

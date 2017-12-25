@@ -7,7 +7,7 @@ Pinus框架旨在帮助游戏开发者快速建立游戏底层模型，让其更
 
 从功能职责上来看，pinus框架结构如下图所示：
 <center>
-![server arch](http://pinus.netease.com/resource/documentImage/pinus-arch.png)
+![server arch](http://pomelo.netease.com/resource/documentImage/pinus-arch.png)
 </center>
 
 * server manager 部分主要负责服务器类型管理，各个进程的创建，管理和监控等。
@@ -21,7 +21,7 @@ Pinus框架提供了一套灵活，快捷的服务器类型系统。通过pinus�
 在pinus框架中，根据服务器的职责不同，服务器主要分为frontend和backend两大类型。二者的关系如下图所示：
 
 <center>
-![server type](http://pinus.netease.com/resource/documentImage/server-type.png)
+![server type](http://pomelo.netease.com/resource/documentImage/server-type.png)
 </center>
  
 其中，frontend负责承载客户端的连接，与客户端之间的所有请求和响应包都会经过frontend。同时，frontend也负责维护客户端session并把请求路由给后端的backend服务器。Backend则负责接收frontend分发过来的请求，实现具体的游戏逻辑，并把消息回推给frontend，再最终发送给客户端。在这两类服务器的基础上，可以派生出各种需要的服务器类型，继而生成各种类型的服务器节点。
@@ -29,7 +29,7 @@ Pinus框架提供了一套灵活，快捷的服务器类型系统。通过pinus�
 其实无论frontend也好，backend也好，从上层来看都是一个服务的容器。开发者可以根据容器的职责特性来选择将代码填充到不同的容器中。例如：可以把处理连接的代码放到frontend容器中以获得提供连接服务的服务器类型，而把场景、聊天等代码放到backend容器中获得提供场景服务和聊天服务的服务器类型，如下图所示。也就是说，frontend和backend对外提供什么服务，完全由开发者填充的代码决定。这样，开发者只需要把精力集中在两件事情上：游戏服务器全局的节点分配，以及每个节点上填充的业务代码即可。配置完成后，由Pinus框架负责将各个服务节点启动并管理起来。
 
 <center>
-![container](http://pinus.netease.com/resource/documentImage/container.png)
+![container](http://pomelo.netease.com/resource/documentImage/container.png)
 </center>
  
 #请求/响应流程
@@ -40,14 +40,14 @@ Pinus框架提供了一套灵活，快捷的服务器类型系统。通过pinus�
 Request消息，包含上行和下行两个消息，服务器处理后会返回响应，pinus框架会仔细维护好请求和响应之间的对应关系；而notify则是单向的，是客户端通知服务器端的消息，服务器处理后无需向客户端返回响应。请求到达服务器后，先会到达客户端所连接的frontend服务器，后者会根据请求的类型和状态信息将请求分发给负责处理该请求的backend服务器，整个流程如下图所示：
 
 <center>
-![request and response](http://pinus.netease.com/resource/documentImage/request-and-response.png) 
+![request and response](http://pomelo.netease.com/resource/documentImage/request-and-response.png) 
 </center>
 
 ##请求处理流程
 当请求路由到目标服务节点后，将进入请求的处理流程。在pinus中，请求的处理逻辑主要由游戏开发者完成。请求的处理代码根据职责划分为两大部分：handler和filter。与游戏业务逻辑相关的代码放在handler中完成；而业务逻辑之外的工作，则可以放在filter中。Filter可以看成是请求流程的扩展点。单个服务器上，请求的处理流程如下图所示：
  
 <center>
-![request flow](http://pinus.netease.com/resource/documentImage/request-flow.png)
+![request flow](http://pomelo.netease.com/resource/documentImage/request-flow.png)
 </center>
 
 Filter分为before和after两类，每类filter都可以注册多个，并按注册的顺序出现在请求的处理流程上。
@@ -122,7 +122,7 @@ Pinus中提供两类channel：具名channel和匿名channel。
 两种channel对上层的表现形式不一样，但底层的推送机制是相似的。Channel的推送过程分为两步：第一步从channel所在的服务器进程将消息推送到玩家客户端所连接的frontend进程；第二步则是通过frontend进程将消息推送到玩家客户端。第一步的推送的实现主要依赖于底层的RPC框架（下一节中介绍）。推送前，会根据玩家所在的frontend服务器id进行分组，一条消息只会往同一个frontend服务器推送一次，不会造成广播消息泛滥的问题。
 
 <center>
-![channel](http://pinus.netease.com/resource/documentImage/channel.png)
+![channel](http://pomelo.netease.com/resource/documentImage/channel.png)
 </center>
 
 #RPC框架
@@ -143,7 +143,7 @@ Pinus的RPC框架中，引入了多层抽象来解决上述的两个问题。
 在RPC客户端，层次结构如下图所示：
 
 <center>
-![rpc client](http://pinus.netease.com/resource/documentImage/rpc-client.png)
+![rpc client](http://pomelo.netease.com/resource/documentImage/rpc-client.png)
 </center>
  
 在最底层，使用mail box的抽象隐藏了底层通讯协议的细节。一个mail box对应一个远程服务器的连接。Mail box对上提供了统一的接口，如：连接，发送，关闭等。Mail box内部则可以提供不同的实现，包括底层的传输协议，消息缓冲队列，传输数据的包装等。开发者可以根据实际需要，实现不同的mail box，来满足不同的底层协议的需求。
@@ -177,7 +177,7 @@ Pinus框架同时也提供了直接调用RPC的入口，如果上层代码明确
 在RPC服务提供端，层次结构相对简单一些，如下图所示：
 
 <center>
-![rpc server](http://pinus.netease.com/resource/documentImage/rpc-server.png)
+![rpc server](http://pomelo.netease.com/resource/documentImage/rpc-server.png)
 </center>
  
 最底下的是acceptor层，主要负责网络监听，消息接收和解析。Acceptor层与mail box层相对应，可以看成是网络协议栈上同一层上的两端，即从mail box层传入的消息与acceptor层上传出的消息应该是同样的内容。所以这两端的实例必须一致，使用同样的底层传输协议，对传输的数据使用同样格式进行封装。在客户端替换了mail box的实现，则在服务提供端也必须替换成对应的acceptor实现。
@@ -198,7 +198,7 @@ app.set和app.get的语义与一般的set和get操作的语义一样，即往上
 组件（component）是纳入服务器生命周期管理的服务单元。组件一般以服务为单位来划分，一个组件负责实现一类具体的服务，如：加载handler代码，开启websocket监听端口等。App作为服务器的主干代码，并不会参与具体的服务逻辑，更多的是充当上下文和驱动者的角色。开发者可以定义自己的组件，加入到服务器的生命周期管理中，从而来对服务器的能力进行扩展。服务器启动和关闭流程主要就是通过app驱动各个组件启动和关闭的过程。大致流程如下图所示：
 
 <center>
-![components](http://pinus.netease.com/resource/documentImage/components.png)
+![components](http://pomelo.netease.com/resource/documentImage/components.png)
 </center>
 
 组件可以根据需要，提供不同的生命周期接口，pinus框架会在生命周期的各个阶段触发相应的回调。组件的生命周期接口类型如下：

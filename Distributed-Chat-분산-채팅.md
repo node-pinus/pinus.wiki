@@ -27,7 +27,7 @@ Its application architecture diagram is as below:
 
 이 애플리케이션 아키텍처 다이어그램은 다음과 같습니다:
 
-![uberchat](http://pinus.netease.com/resource/documentImage/uberchat.png)
+![uberchat](http://pomelo.netease.com/resource/documentImage/uberchat.png)
 
 The server which only contains a single node.js process handle all requests from websocket.
 
@@ -53,7 +53,7 @@ The distributed chat application architecture which we want to build is as follo
 
 우리가 만들기 원하는 분산 채팅 애플리케이션은 다음과 같습니다.
 
- ![multi chat](http://pinus.netease.com/resource/documentImage/multi_chat.png)
+ ![multi chat](http://pomelo.netease.com/resource/documentImage/multi_chat.png)
 
 In this architecture, the front-end servers named connector is responsible for holding connections, the chat server is in charge of processing business logic.
 
@@ -91,7 +91,7 @@ The code structure is shown below:
 
 코드 구조는 다음과 같습니다 :
 
-![chat directory](http://pinus.netease.com/resource/documentImage/chatDir.png)
+![chat directory](http://pomelo.netease.com/resource/documentImage/chatDir.png)
 
 Description:
 
@@ -154,7 +154,7 @@ web server가 시작될 때 web server는 포멜로 클라이언트 코드를 �
 
 web server 실행이 완료하면 http://localhost:3001에 접속하면, 다음 페이지가 브라우져에 나타납니다.
 
-![welcome page](http://pinus.netease.com/resource/documentImage/welcome.png)
+![welcome page](http://pomelo.netease.com/resource/documentImage/welcome.png)
 
 Click the Test Game Server button, the pop of 'game server is ok.' verify the success of the client and server communication.
 
@@ -196,7 +196,7 @@ User enters user name, name of chat room, user joins the chat room.
 입력 페이지는 아래와 같이 보여집니다:
 유저는 이름, 채팅룸 이름을 입력하고, 채팅룸에 조인 합니다. 
 
-![login](http://pinus.netease.com/resource/documentImage/login.png)
+![login](http://pomelo.netease.com/resource/documentImage/login.png)
 
 #### Client
 
@@ -376,7 +376,7 @@ The architecture diagram now is below:
 
 아키텍처 다이어그램은 이제 아래와 같습니다:
  
-![single chat](http://pinus.netease.com/resource/documentImage/single_chat.png)
+![single chat](http://pomelo.netease.com/resource/documentImage/single_chat.png)
 
 If we want to scale up, we just need to modify servers.json.
 스케일을 확장하려면, servers.json만 수정하면 됩니다.
@@ -423,7 +423,7 @@ The architecture diagram after scale up is as follow:
 
 스케일 확장 후 아키텍처 다이어그램은 아래와 같습니다.
 
-![multi chat](http://pinus.netease.com/resource/documentImage/multi_chat.png)
+![multi chat](http://pomelo.netease.com/resource/documentImage/multi_chat.png)
 
 ### Configure router
 When extended to multiple servers, we need to add different routing configurations for different types of servers.The code below is the chat server routing configuration, in order to reduce application's complexity, we just do hash processing on room name, the detailed description of the configuration can refer to[Reference configuration of app.js](https://github.com/node-pinus/pinus/wiki/Reference-configuration-of-app.js)。Specific code is as follow：
