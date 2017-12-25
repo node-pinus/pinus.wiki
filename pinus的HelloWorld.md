@@ -61,9 +61,14 @@ web-server是用[express 3.x](http://expressjs.com)框架搭建的web服务器�
 
 对于我们这个例子来说，由于客户端是web，所以必须启动game-server(游戏服务器)和web-server(web服务器)
 
-启动game-server服务器：
+编译game-server服务器：
 
     $ cd game-server
+    $ npm run build
+
+启动game-server服务器：
+
+    $ cd dist
     $ pinus start
 
 启动web-server服务器：
@@ -96,12 +101,12 @@ web-server是用[express 3.x](http://expressjs.com)框架搭建的web服务器�
 
 可以使用以下两种方式关闭项目：
 
-    $ cd game-server
+    $ cd game-server/dist
     $ pinus stop
 
 或者
 
-    $ cd game-server
+    $ cd game-server/dist
     $ pinus kill
 
 其中`pinus stop`比较优雅，`pinus kill`比较粗暴，安全性低，开发环境下可以使用，产品环境慎用，更详细的pinus命令行用法请参阅[pinus命令行工具使用](pinus命令行工具使用)。
