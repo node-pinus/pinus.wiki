@@ -13,7 +13,7 @@
     $ cd HelloWorld
     $ pinus init
 
-这两种创建方式是等价的，更多关于pinus命令行使用的文档，请参阅[pinus命令行工具使用](pinus命令行工具使用)。在初始化项目的时候，用户需要选择其底层使用的通信协议，分为socket.io和websocket。
+这两种创建方式是等价的，更多关于pinus命令行使用的文档，请参阅[pinus命令行工具使用](pinus命令行工具使用)。在初始化项目的时候，用户需要选择其底层使用的通信协议（**暂时只支持1 websocket模式**），分为socket.io和websocket。
 
 然后，进入到HelloWorld文件夹，安装依赖包：
 
