@@ -38,9 +38,14 @@ logs子目录下存放游戏服务器产生的所有的日志信息。
 
     $ sh npm-install.sh
 
-启动游戏服务器:
+编译游戏服务器:
 
     $ cd game-server
+    $ npm run build
+
+启动游戏服务器:
+
+    $ cd dist
     $ pinus start
 
 启动web服务器:
