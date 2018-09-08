@@ -1,5 +1,5 @@
 为了方便开发者根据自身的需求对pinus原有的功能进行有效的扩展，pinus在0.6版本提供了一种灵活的插件机制。
-##Plugins
+## Plugins
 在pinus 0.6版中，已开发完成组件包括：[pinus-sync-plugin](https://github.com/node-pinus/pinus-sync-plugin)，[pinus-globalchannel-plugin](https://github.com/node-pinus/pinus-globalchannel-plugin)，[pinus-status-plugin](https://github.com/node-pinus/pinus-status-plugin)，[pinus-masterha-plugin](https://github.com/node-pinus/pinus-masterha-plugin)；另外可以参考使用插件机制完成的 [chatofpinus-plugins](https://github.com/py8765/chatofpinus-plugins)。
 
 + [pinus-sync-plugin](https://github.com/node-pinus/pinus-sync-plugin)：提供数据同步服务，将[pinus-sync](https://github.com/node-pinus/pinus-sync)以plugin形式提供使用。
@@ -7,7 +7,7 @@
 + [pinus-status-plugin](https://github.com/node-pinus/pinus-status-plugin)：提供用户状态服务，同时提供对指定用户进行消息推送服务。
 + [pinus-masterha-plugin](https://github.com/node-pinus/pinus-masterha-plugin)：提供master节点高可用服务。
 
-##结构
+## 结构
 插件的结构主要包括两个部分：components和events，其中components是必要的，events则可以根据插件自身所需功能进行配置。如下图所示：
 
 ![plugin](http://pomelo.netease.com/resource/documentImage/plugin.png)
@@ -22,21 +22,22 @@ events是为了开发者可以对pinus中基本事件进行处理，开发者可
 + bind_session: 系统中有用户进行session绑定操作事件，参数为session对象。
 + close_session: 系统中有用户session关闭事件（包括连接断开和连接异常），参数为session对象。
 
-##使用方法
+## 使用方法
 
 pinus中使用plugin的相应API如下：
 
-###API
+### API
 
-####app.use(plugin, opts)
+#### app.use(plugin, opts)
 使用相应的pinus插件
-####Arguments
+#### Arguments
 + plugin - plugin that uses in pinus
 + opts - attach parameters
 
 pinus中使用组件只需要在app.js中进行相应配置即可，具体可以参考如下代码：
 
-```javascript```
+
+```
 var statusPlugin = require('pinus-status-plugin');
 
 app.use(statusPlugin, {
@@ -46,6 +47,7 @@ app.use(statusPlugin, {
  }
 });
 ```
+
 ps: 由于plugin中可以有多个component，所以相应的配置参数也可能为多个，为了区分不同组件的配置参数，在use方法的第二个参数中可以配置多个组件的配置参数，key为相应组件的文件名，value为配置参数。
 
 ##构建方法
@@ -56,15 +58,18 @@ ps: 由于plugin中可以有多个component，所以相应的配置参数也可�
 
 其次，需要在index.js中进行相关配置，由于在plugin中components是必要的，所以必须在index.js中指明components的路径信息，events如果有用到可以进行配置，具体配置参考如下代码：
 
-```javascript```
+```
 module.exports = {
  components: __dirname + '/lib/components/',
  events: __dirname + '/lib/events/'
 };
 ```
+
 最后，就可以进行components和events中相关代码的编写。对于component，需要对外提供相应的构造函数，pinus在加载过程中会将相应的服务器上下文信息和配置参数进行注入，具体可参考如下代码：
 
-```javascript```
+
+```
+
 module.exports = function(app, opts) {
  return new Component(app, opts);
 };
@@ -84,11 +89,13 @@ Component.prototype.afterStart = function(cb) {
 Component.prototype.stop = function(force, cb) {
 // do something on application stop
 };
+
 ```
 
 对于event, 同样需要对外提供其构造函数，pinus会在加载过程中将相应服务器的上下文信息注入，开发者只需根据自身需要编写相应的回调函数即可，具体可参考如下代码：
 
-```javascript```
+
+```
 module.exports = function(app) {
  return new Event(app, opts);
 };
@@ -117,3 +124,4 @@ Event.prototype.close_session = function(session) {
  //do something when session closed
 };
 ```
+
