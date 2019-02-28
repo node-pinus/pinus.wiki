@@ -22,6 +22,9 @@
 * [增加一个admin-module](增加admin-module  "增加一个admin-module")
 * [总结](总结 "chat总结")
 
+--- 
+* [pinus-使用pomelo插件](pinus-使用pomelo插件)
+
 用户指南
 -----------------
 * [pinus风格及惯例约定](风格与约定 "风格与约定")
