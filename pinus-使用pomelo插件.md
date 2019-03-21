@@ -72,7 +72,7 @@ const componentsPath = pomeloStatusPlugin.components
 pomeloStatusPlugin.components = [require(componentsPath+'/status')]
 const eventsPath = pomeloStatusPlugin.events
 pomeloStatusPlugin.events = [require(eventsPath+'/event')]
-
+pomeloStatusPlugin.name = 'pomelo-status-plugin'
 
 
 
