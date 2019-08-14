@@ -21,3 +21,5 @@ manualReloadProxies(app) 这个方法的调用需要保证在 manualReloadRemote
 因为 manualReloadProxies 不会清除 remoter的缓存。manualReloadRemoters这个方法会清除缓存。
 所以这两个方法是成双成对的。 
 如果没有对remoter添加新方法，manualReloadProxies 就不需要调用。
+
+> 经过测试， `manualReloadProxies ` 方法有很大机率造成内存泄漏(也有可能是我们公司项目的特殊性造成的)，线上使用请仔细测试。也可以选择不用这个方法，也就是不支持新添加的rpc方法，特殊情况下可以通过 直接调用 rpcInvoke来替代。
