@@ -11,6 +11,13 @@ nodejs的热更新的原理就是通过 `delete require.cache[x]` 然后重新 `
 4. manualReloadProxies(app)   这个更新rpc代理接口，暂时只支持新添加的方法，不支持新添加的文件，还没有时间搞。
 5. manualReloadCrons(app)    热更新crons。 
 
+
 可以根据自己对应进程的逻辑需要来调用。  
 
 至此，基本可以实现完整的应用不停机热更新。
+
+有一点需要注意
+manualReloadProxies(app) 这个方法的调用需要保证在 manualReloadRemoters(app) 调用之后。
+因为 manualReloadProxies 不会清除 remoter的缓存。manualReloadRemoters这个方法会清除缓存。
+所以这两个方法是成双成对的。 
+如果没有对remoter添加新方法，manualReloadProxies 就不需要调用。
