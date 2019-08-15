@@ -23,3 +23,18 @@ manualReloadProxies(app) 这个方法的调用需要保证在 manualReloadRemote
 如果没有对remoter添加新方法，manualReloadProxies 就不需要调用。
 
 > 经过测试， `manualReloadProxies ` 方法有很大机率造成内存泄漏(也有可能是我们公司项目的特殊性造成的)，线上使用请仔细测试。也可以选择不用这个方法，也就是不支持新添加的rpc方法，特殊情况下可以通过 直接调用 rpcInvoke来替代。
+
+`manualReloadProxies`  的替代方法：
+`proxyConfig` 添加 `dynamicUserProxy:true `参数  `使用动态 rpc.user.servertype  rpc 方法 ,将支持 热更新的 新rpc方法与新rpc文件`
+
+参考设置：
+```
+    app.set('proxyConfig', {
+        mailboxFactory: createTcpMailBox,
+        //    bufferMsg:true
+        // rpc 超时时间
+        timeout: 20 * 1000,
+        dynamicUserProxy: true,
+    });
+```
+
