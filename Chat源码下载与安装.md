@@ -148,43 +148,68 @@ pinus.on('onChat', function(data) {
 * gate完成客户端对connector的查询，在其handler里有其实现的代码，由于在这里，本例中仅仅配置了一台connector服务器，因此直接返回其信息给客户端即可，然后客户端就可以连接到connector了。
 
 ```typescript
-handler.queryEntry = function(msg, session, next) {
-	var uid = msg.uid;
-	// ...
-};
+    async queryEntry(msg:any,Session:FrontendSession){
+        let uid = msg.uid;
+
+        if(!uid){
+            return {code:500}
+        }
+        //获取connector所有服务器
+        let connectors = this.app.getServersByType('connector');
+
+        if(!connectors || connectors.length === 0) {
+            return {code:500};
+        }
+        //获取第一个作为connector服返回，可根据需求进行负载均衡
+        let res = connectors[0]
+
+        return {code:200,host:res.host,port:res.clientPort}
+    }
 ```
 
-* connector接受用户的连接，完成用户的注册及绑定，维护客户端session信息，处理客户端的断开连接，其逻辑代码在connector/handler/entryHandler.js中。大致如下：
+* connector接受用户的连接，完成用户的注册及绑定，维护客户端session信息，处理客户端的断开连接，其逻辑代码在connector/handler/entryHandler.ts中。大致如下：
 
-```javascript
-handler.enter = function(msg, session, next) {
-	var self = this;
-	var rid = msg.rid;
-	var uid = msg.username + '*' + rid
-	var sessionService = self.app.get('sessionService');
+```typescript
+async enter(msg: any, session: FrontendSession) {
+	let self = this;
+        let rid = msg.rid;
+        let uid = msg.username + "*" + msg.rid
+        let sessionService = this.app.get("sessionService");
   // .....
 };
 ```
 
 * chat服务器是执行聊天逻辑的地方，它维护channel信息，一个房间就是一个channel，一个channel里有多个用户，当有用户发起聊天的时候，就会将其内容广播到整个channel。chat服务器还会接受connector的远程调用，完成channel维护中的用户的加入以及离开，因此chat服务器不仅定义了handler，还定义了remote。当有客户端连接到connector上后，connector会向chat发起远程过程调用，chat会将登录的用户，加到对应的channel中，其大致代码为：
 
-```javascript
-// chatHandler.js
-handler.send = function(msg, session, next) {
-	var rid = session.get('rid');
-	var username = session.uid.split('*')[0];
+```typescript
+// chatHandler.ts
+async send(msg: any, session: FrontendSession) {
+        let rid = session.get("rid");
+        let username = session.uid;
+        let channelService = this.app.get("channelService");
 	// .....
 };
 
-// chatRemote.js
-ChatRemote.prototype.add = function(uid, sid, name, flag, cb) {
-	var channel = this.channelService.getChannel(name, flag);
-};
+// chatRemote.ts 
+//ts版本暂时无该代码，参考pomelo
+public async add(uid: string, sid: string, rid: string, flag: boolean) {
+        let channale = this.app.get("channelService").getChannel(rid, flag); //如果没有该房间，flag为true则自动创建
+        let username = uid.split('*')[0];
+        var param = {
+            user: username
+        }
 
-ChatRemote.prototype.kick = function(uid, sid, name) {
-	var channel = this.channelService.getChannel(name, false);
-  // ...
-};
+        channale.pushMessage('onAdd', param);
+
+        if (!!channale)
+            channale.add(uid, sid);
+
+        return this.get(rid, flag)
+    }
+
+public async kick(uid: string, sid: string, name: string) {
+        let channel = this.channelService.getChannel(name, false);
+        //.....
 ```
 * **注意** 在实现具体的Handler的时候，最后需要调用next，其中next的签名为 next(err, resp).如果没有出现错误，那么err为空即可；如果不是request请求，而是notify的话，则一样需要调用next，此时resp参数是不需要的，一般情况下，如果没有错误的话，就直接使用``next(null)``即可。
 
