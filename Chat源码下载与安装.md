@@ -147,7 +147,7 @@ pinus.on('onChat', function(data) {
 
 * gate完成客户端对connector的查询，在其handler里有其实现的代码，由于在这里，本例中仅仅配置了一台connector服务器，因此直接返回其信息给客户端即可，然后客户端就可以连接到connector了。
 
-```javascript
+```typescript
 handler.queryEntry = function(msg, session, next) {
 	var uid = msg.uid;
 	// ...
