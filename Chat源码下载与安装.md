@@ -148,6 +148,7 @@ pinus.on('onChat', function(data) {
 * gate完成客户端对connector的查询，在其handler里有其实现的代码，由于在这里，本例中仅仅配置了一台connector服务器，因此直接返回其信息给客户端即可，然后客户端就可以连接到connector了。
 
 ```typescript
+    //gate.handler.gateHandler.ts
     async queryEntry(msg:any,Session:FrontendSession){
         let uid = msg.uid;
 
@@ -170,6 +171,7 @@ pinus.on('onChat', function(data) {
 * connector接受用户的连接，完成用户的注册及绑定，维护客户端session信息，处理客户端的断开连接，其逻辑代码在connector/handler/entryHandler.ts中。大致如下：
 
 ```typescript
+//connector/handler/entryHandler.ts
 async enter(msg: any, session: FrontendSession) {
 	let self = this;
         let rid = msg.rid;
