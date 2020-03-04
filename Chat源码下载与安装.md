@@ -9,6 +9,10 @@
     $ git clone https://github.com/node-pinus/chatofpinus-websocket.git
     $ git checkout tutorial-starter
 
+下面这个仓库是使用pinus开发一个聊天例子(typescript)，代码解释使用到的代码都在这
+    $ git clone https://github.com/LinDejiang/pinus-chat-example.git
+    $ git checkout master
+
 这个是很简单的应用，其代码结构如下图：
 
 ![源码结构图](images/source.png)
@@ -193,7 +197,7 @@ async send(msg: any, session: FrontendSession) {
 };
 
 // chatRemote.ts 
-//ts版本暂时无该代码，参考pomelo
+//ts版本
 public async add(uid: string, sid: string, rid: string, flag: boolean) {
         let channale = this.app.get("channelService").getChannel(rid, flag); //如果没有该房间，flag为true则自动创建
         let username = uid.split('*')[0];
