@@ -189,13 +189,30 @@ async enter(msg: any, session: FrontendSession) {
 * chat服务器是执行聊天逻辑的地方，它维护channel信息，一个房间就是一个channel，一个channel里有多个用户，当有用户发起聊天的时候，就会将其内容广播到整个channel。chat服务器还会接受connector的远程调用，完成channel维护中的用户的加入以及离开，因此chat服务器不仅定义了handler，还定义了remote。当有客户端连接到connector上后，connector会向chat发起远程过程调用，chat会将登录的用户，加到对应的channel中，其大致代码为：
 
 ```typescript
-// chatHandler.ts
-async send(msg: any, session: FrontendSession) {
-        let rid = session.get("rid");
-        let username = session.uid;
-        let channelService = this.app.get("channelService");
-	// .....
-};
+// entryHandler.ts
+async enter(msg: any, session: FrontendSession) {
+        let self = this;
+        let rid = msg.rid;
+        let uid = msg.username + "*" + msg.rid
+        let sessionService = this.app.get("sessionService");
+
+        if (!!sessionService.getByUid(uid)) {
+            return { code: 500, msg: "不存在" }
+        }
+
+        session.bind(uid, null);
+        session.set('rid', rid)
+        session.push('rid', (err) => {
+            if (err)
+                console.error('set rid for session service failed! error is : %j', err);
+        })
+
+        session.on('closed', this.onUserLeave.bind(null, self.app))
+        
+        let users = await self.app.rpc.game.gameRemote.add(session, uid, self.app.get("serverId"), rid, true);
+
+        return { code: 200, users: users };
+    }
 
 // chatRemote.ts 
 //ts版本
