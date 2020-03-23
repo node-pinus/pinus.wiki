@@ -124,43 +124,43 @@ API参考
 
 * **Javascript**
 
-   * websocket version: [pinusnode/pinus-jsclient-websocket](https://github.com/pinusnode/pinus-jsclient-websocket) 
+   * websocket version: [NetEase/pomelo-jsclient-websocket](https://github.com/NetEase/pomelo-jsclient-websocket) 
 
-   * socket.io version: [pinusnode/pinus-jsclient-socket.io](https://github.com/pinusnode/pinus-jsclient-socket.io) 
+   * socket.io version: [NetEase/pomelo-jsclient-socket.io](https://github.com/NetEase/pomelo-jsclient-socket.io) 
 
 * **C**
 
-   * socket vesion: [node-pinus/libpinus](https://github.com/node-pinus/libpinus/)
+   * socket vesion: [NetEase/libpomelo](https://github.com/NetEase/libpomelo/)
 
 * **iOS**
 
-   * socket.io version: [node-pinus / pinus-iosclient](https://github.com/node-pinus/pinus-iosclient)
+   * socket.io version: [NetEase / pomelo-iosclient](https://github.com/NetEase/pomelo-iosclient)
 
-   * socket version: [ETiV / PinusClient-iOS-WebSocket](https://github.com/ETiV/PinusClient-iOS-WebSocket)
+   * socket version: [ETiV / PomeloClient-iOS-WebSocket](https://github.com/ETiV/PomeloClient-iOS-WebSocket)
 
-   * websocket :[GeforceLee / Websocket-Pinus](https://github.com/GeforceLee/Websocket-Pinus)
+   * websocket :[GeforceLee / Websocket-Pomelo](https://github.com/GeforceLee/Websocket-Pomelo)
 
 * **Android & Java**
 
-   * [node-pinus / pinus-androidclient](https://github.com/node-pinus/pinus-androidclient)
+   * [NetEase / pomelo-androidclient](https://github.com/NetEase/pomelo-androidclient)
 
-   * [jzsues / pinus-websocket-java-client](https://github.com/jzsues/pinus-websocket-java-client)
+   * [jzsues / pomelo-websocket-java-client](https://github.com/jzsues/pomelo-websocket-java-client)
 
 * **unity3d**
 
-   * socket.io version: [node-pinus / pinus-unityclient](https://github.com/node-pinus/pinus-unityclient)
+   * socket.io version: [NetEase / pomelo-unityclient](https://github.com/NetEase/pomelo-unityclient)
 
-   * socket version: [node-pinus / pinus-unityclient-socket](https://github.com/node-pinus/pinus-unityclient-socket)
+   * socket version: [NetEase / pomelo-unityclient-socket](https://github.com/NetEase/pomelo-unityclient-socket)
 
 * **flash**
 
-   * socket.io version: [stokegames / pinus-flashclient](https://github.com/stokegames/pinus-flashclient)
+   * socket.io version: [stokegames / pomelo-flashclient](https://github.com/stokegames/pomelo-flashclient)
 
-   * socket version: [D-Deo / pinus-flash-tcp](https://github.com/D-Deo/pinus-flash-tcp)
+   * socket version: [D-Deo / pomelo-flash-tcp](https://github.com/D-Deo/pomelo-flash-tcp)
 
 * **cocos2dx**
 
-  * c++: [node-pinus / pinus-cocos2dchat](https://github.com/node-pinus/pinus-cocos2dchat)
+  * c++: [NetEase / pomelo-cocos2dchat](https://github.com/NetEase/pomelo-cocos2dchat)
 
 成功案例
 --------------
