@@ -152,6 +152,9 @@ API参考
 
    * socket version: [NetEase / pomelo-unityclient-socket](https://github.com/NetEase/pomelo-unityclient-socket)
 
+   * unity chat of pomelo 示例 [doctording/pomelo_unity_chat_demo](https://github.com/doctording/pomelo_unity_chat_demo)
+
+
 * **flash**
 
    * socket.io version: [stokegames / pomelo-flashclient](https://github.com/stokegames/pomelo-flashclient)
