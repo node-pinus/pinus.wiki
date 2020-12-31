@@ -9,7 +9,7 @@ pinus-robot 模块通过沙箱的方式执行用户自定义的JS脚本. 运行�
 # 模块结构
 模块内部运行结构如下：
 
-![](https://raw.github.com/palmtoy/ImageBucket/master/Pinus/Robot/1.jpg)
+![](https://raw.github.com/palmtoy/ImageBucket/master/Pomelo/Robot/1.jpg)
 
 "Master"负责收集所有"Client"的运行数据并展示统计结果. <br/>
 "Client"负责在多个沙箱("User")中运行自定义脚本, 同时向"Master"汇报运行数据. 
