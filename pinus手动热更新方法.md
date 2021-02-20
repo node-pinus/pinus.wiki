@@ -1,7 +1,7 @@
 
 nodejs的热更新的原理就是通过 `delete require.cache[x]` 然后重新 `require`
 
-现在pinus提供框架了 handler  remoter crons的热更新方法，
+现在pinus框架提供了 handler  remoter crons的热更新方法，
 
 热更新流程大概是这样：
 
