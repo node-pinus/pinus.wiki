@@ -5,7 +5,7 @@ nodejs的热更新的原理就是通过 `delete require.cache[x]` 然后重新 `
 
 热更新流程大概是这样：
 
-1. 先 delete 应用自己的 cache
+1. 先 delete 应用自己的 cache  (https://github.com/node-pinus/pinus/issues/155)
 2. manualReloadHandlers(app) 热更新 handler
 3. manualReloadRemoters(app)  热更新 rpc handler
 4. manualReloadProxies(app)   这个更新rpc代理接口，暂时只支持新添加的方法，不支持新添加的文件，还没有时间搞。
