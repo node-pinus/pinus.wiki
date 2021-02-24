@@ -146,6 +146,8 @@ API参考
 
    * [jzsues / pomelo-websocket-java-client](https://github.com/jzsues/pomelo-websocket-java-client)
 
+   * [fanyingmao / pomelo-android-websocket-demo](https://github.com/fanyingmao/pomelo-android-websocket-demo)
+
 * **unity3d**
 
    * socket.io version: [NetEase / pomelo-unityclient](https://github.com/NetEase/pomelo-unityclient)
