@@ -64,6 +64,9 @@ pinus使用参考手册
 
 实战
 ----------------
+可运行的
+https://github.com/yangfch3/lordofpomelo
+
 
 *  treasures
   - [treasures实战](Treasures-介绍)
