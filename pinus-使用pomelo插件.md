@@ -88,4 +88,6 @@ app.use(pomeloStatusPlugin)
 
 PS: 以上代码手写，未经过测试。理论上应该没问题。
 
+> 麻烦测试过的大佬更新下这一页
+
 
