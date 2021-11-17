@@ -14,11 +14,11 @@ var Filter = function (<args>) {
   // ....
 };
 
-Filter.prototype.before = function(msg, session, next) {
+Filter.prototype.before = function(routeRecord, msg, session, next) {
 	// ...
 }
 
-Filter.prototype.after = function(err, msg, session, resp, next) {
+Filter.prototype.after = function(err, routeRecord, msg, session, resp, next) {
  // ...
 }
 
@@ -45,7 +45,7 @@ module.exports = function() {
 var Filter = function() {
 };
 
-Filter.prototype.before = function (msg, session, next) {
+Filter.prototype.before = function (routeRecord, msg, session, next) {
   if (msg.content.indexOf('fuck') !== -1) {
     session.__abuse__ = true;
     msg.content = msg.content.replace('fuck', '****');
@@ -54,7 +54,7 @@ Filter.prototype.before = function (msg, session, next) {
   next();
 };
 
-Filter.prototype.after = function (err, msg, session, resp, next) {
+Filter.prototype.after = function (err, routeRecord, msg, session, resp, next) {
   if (session.__abuse__) {
     var user_info = session.uid.split('*');
     console.log('abuse:' + user_info[0] + " at room " + user_info[1]);
