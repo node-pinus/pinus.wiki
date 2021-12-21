@@ -1,3 +1,10 @@
+
+#### pomelo的wiki
+
+https://github.com/NetEase/pomelo/wiki
+
+---
+
 起步
 --------
 *  [欢迎使用pinus](欢迎使用pinus "欢迎使用pinus")
