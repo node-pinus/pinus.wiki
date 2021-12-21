@@ -2,6 +2,23 @@
 
 **[中文文档](wiki/Home-in-Chinese)**
 
+--- 
+* [pinus-使用pomelo插件](pinus-使用pomelo插件)
+
+* [pinus配置使用pm2启动并配置log4js不写日志文件](pinus配置使用pm2启动并配置log4js不写日志文件)
+
+* [pinus手动热更新方法](pinus手动热更新方法)
+
+
+---
+
+## 其它内容请移步pomelo的wiki
+
+https://github.com/NetEase/pomelo/wiki
+
+---
+
+
 Getting Started
 -----------
 
