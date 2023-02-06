@@ -7,7 +7,7 @@
 
 <center>
 
-![runtime architecture of MMO](http://pomelo.netease.com/resource/documentImage/mmoArchitecture.png)
+![runtime architecture of MMO](https://user-images.githubusercontent.com/12741016/216950350-aa589dc0-6e73-4c09-9f40-8b6c04053525.jpg)
 
 </center>
 
@@ -29,7 +29,7 @@ pinus框架的组成如图所示：
 
 <center>
 
- ![pinus framework](http://pomelo.netease.com/resource/documentImage/pinus-arch.png)
+ ![pinus framework](https://user-images.githubusercontent.com/12741016/216950554-4067f859-48a7-465b-993e-555e00139072.jpg)
 
 </center>
 
@@ -78,7 +78,7 @@ pinus的架构设计目标
 
 <center>
 
-![server abstractions](http://pomelo.netease.com/resource/documentImage/serverAbstraction.png)
+![server abstractions](https://user-images.githubusercontent.com/12741016/216950673-3c67368d-0b64-4ab2-86e4-c11e6f4810c7.jpg)
 
 </center>
  
@@ -106,7 +106,7 @@ pinus的架构设计目标
 
 <center>
 
-![directory structure](http://pomelo.netease.com/resource/documentImage/directory.png)
+![directory structure 目录结构](https://user-images.githubusercontent.com/12741016/216950938-603a748f-90e0-4d6d-9665-4a407f3bbb34.jpg)
 
 </center>
 
@@ -140,7 +140,7 @@ pinus的架构设计目标
  
 <center>
 
-![request example](http://pomelo.netease.com/resource/documentImage/request.png)
+![request example 请求示例](https://user-images.githubusercontent.com/12741016/216951050-4cf9a710-f775-4b8a-b13d-c3e1183f0d58.jpg)
 
 </center>
 
@@ -155,7 +155,7 @@ pinus的框架里还实现了对request的filter机制，广播/组播机制，�
  
 <center>
 
-![rpc invocation](http://pomelo.netease.com/resource/documentImage/rpcInterface.png)
+![rpc invocation](https://user-images.githubusercontent.com/12741016/216951120-7d4f05c7-9d8b-4cd0-ae5a-dea22229eccc.jpg)
 
 </center>
 
@@ -177,7 +177,7 @@ component是pinus的核心，pinus的核心功能都是由component完成，开�
 以下是component的生命周期图：
 <center>
 
-![components](http://pomelo.netease.com/resource/documentImage/components.png)
+![components](https://user-images.githubusercontent.com/12741016/216951195-27e1ef92-6879-4f4e-8024-79cd826c510e.jpg)
 
 </center>
 
