@@ -1,3 +1,7 @@
+## 本wiki是完全从从pomelo复制过来的,做了关键字替换 `pomelo`->`pinus`
+
+
+
 <br/>
 
 **[中文文档](wiki/Home-in-Chinese)**
