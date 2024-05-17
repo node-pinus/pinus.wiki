@@ -65,7 +65,7 @@ For this example, because the client platform is web, so you have to start both 
 Start game-server server by:
 
     $ cd game-server
-    $ pinus start
+    $ pinus start #这里有问题，建议看项目的readme.md文件
 
 Start web-server server by:
 
