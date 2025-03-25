@@ -86,6 +86,24 @@ app.use(pomeloStatusPlugin)
 ```
 
 
+# pomelo-data-plugin接入
+app.ts类中导入
+`
+const pomeloDataPlugin = require('pomelo-data-plugin');
+pomeloDataPlugin.components = [require(pomeloDataPlugin.components+"/watcher.js")];
+pomeloDataPlugin.name = "pomelo-data-plugin";
+`
+
+设置pomelo-data-plugin
+`
+app.use(pomeloDataPlugin,{
+    dir:__dirname+"/config/",
+    idx:"id",
+    interval:3000,
+});
+`
+
+
 PS: 以上代码手写，未经过测试。理论上应该没问题。
 
 > 麻烦测试过的大佬更新下这一页
